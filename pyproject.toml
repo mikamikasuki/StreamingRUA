@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=77.0.3"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "srua"
+version = "0.1.0"
+description = "Physical decision trees and timing bounds for streaming robot-use agents"
+requires-python = ">=3.11"
+readme = "README.md"
+license = "Apache-2.0"
+license-files = ["LICENSE", "NOTICE", "LICENSES/*"]
+dependencies = []
+
+[project.optional-dependencies]
+paper = ["numpy>=1.26", "matplotlib>=3.8"]
+sim = ["numpy==2.3.5", "mujoco==3.3.7", "robosuite==1.5.1", "scipy==1.17.0"]
+live = ["google-genai==3.10.0"]
+
+[project.urls]
+Repository = "https://github.com/mikamikasuki/StreamingRUA"
+
+[tool.setuptools.packages.find]
+where = ["src"]

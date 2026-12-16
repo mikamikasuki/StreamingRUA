@@ -1,0 +1,26 @@
+{
+  "continue": {
+    "passed": false,
+    "safe": false,
+    "stable": true,
+    "breach_before": false,
+    "peak": 96.0721091026285,
+    "peak_time": 1.360000000000001,
+    "minseat": 2.2840391153809816,
+    "range_mm": 0.2453904094132966,
+    "min_depth": 47.68105701682457,
+    "trace_sha256": "972fef5489c6a2e5c005bc6e18be2aabb94d38523fb39b31af78c81cdb836c27"
+  },
+  "hold": {
+    "passed": true,
+    "safe": true,
+    "stable": true,
+    "breach_before": false,
+    "peak": 28.9548919525338,
+    "peak_time": 1.2440000000000009,
+    "minseat": 1.8720849129199908,
+    "range_mm": 0.09089792317107737,
+    "min_depth": 47.74156287887343,
+    "trace_sha256": "846243cfc0937d524b8ac46b5e10b1993cd4aae0ed2452bdc10d0fc81eb8dfb5"
+  }
+}

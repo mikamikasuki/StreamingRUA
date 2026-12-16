@@ -1,0 +1,26 @@
+{
+  "successes": {
+    "L": [["approach L", "catch L"]],
+    "C": [["approach pair", "catch C"]],
+    "R": [["approach pair", "catch R"]]
+  },
+  "streams": {
+    "early": [
+      {"goal": "L", "reports": ["L", "L"]},
+      {"goal": "C", "reports": ["pair", "C"]},
+      {"goal": "R", "reports": ["pair", "R"]}
+    ],
+    "late": [
+      {"goal": "L", "reports": [null, "L"]},
+      {"goal": "C", "reports": [null, "C"]},
+      {"goal": "R", "reports": [null, "R"]}
+    ]
+  },
+  "grades": {"10": true, "20": true, "30": false, "40": true},
+  "step": 10,
+  "motion": {
+    "dt": 0.1, "speed": 1, "acceleration": 5,
+    "positions": [0, 0, 0, 0],
+    "targets": {"near": {"4": 0.04}, "far": {"4": 0.2}}
+  }
+}

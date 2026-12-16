@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Cite this software and identify the commit used for the results."
+title: "SRUA — Physical choice trees and timing bounds for streaming robot-use agents"
+type: software
+version: 0.1.0
+authors:
+  - name: "mikamikasuki"
+repository-code: "https://github.com/mikamikasuki/StreamingRUA"
+license: Apache-2.0
+keywords:
+  - streaming robot-use agents
+  - value of information
+  - physical reachability
+  - MuJoCo
