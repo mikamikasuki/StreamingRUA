@@ -36,7 +36,7 @@ python3 reproduce.py --core
 
 This checks the input hashes, solves the example trees with exact rational arithmetic, recomputes exclusion times from measured trajectories and tests the event evaluator.
 
-GitHub Actions runs the offline core and pytest regression suites on Python 3.11 and 3.12 for pushes to `main` and pull requests. These checks require no model credentials or simulator; full simulation sweeps and live API experiments are outside CI.
+GitHub Actions runs the offline core and pytest regression suites on Python 3.11 and 3.12 for pushes to `main` and pull requests. The core runs before installing optional dependencies; pytest also checks the Gemini adapter using mocked sessions. No model credentials, live API requests or simulator are needed. Full simulation sweeps and live API experiments are outside CI.
 
 For the statistical analysis, figures and three headless MuJoCo experiments, use Python 3.12. The following commands use a POSIX shell.
 
