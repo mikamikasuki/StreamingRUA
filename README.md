@@ -21,6 +21,8 @@ This repository reproduces every result in the paper and lets you apply its meth
 
 *System architecture and experimental pipeline. Left: a streaming RUA keeps acting while reports arrive; a stepwise RUA waits for each call. Middle: live sessions with Gemini Live Robotics ER 2 and GPT-6.3 Astra, mapped from wall-clock time to simulated time, with paired actuator-access interventions. Right: MuJoCo insertion and four-parcel catch tasks with physical information deadlines.*
 
+**In progress:** We are building an interactive platform and algorithm for real-time control and task replanning on top of the paper's physical choice tree, reachable-set test R(h) and continuation value J(H_t). When an instruction changes mid-motion, the algorithm optimizes real-time control and task replanning, trading the probability of meeting the new request against the delay it costs. The platform turns the paper's results into a practical application, with release planned for late December 2026.
+
 **What this work establishes**
 - **A model of streaming control.** A physical choice tree records which goals a single motion keeps jointly reachable, giving an exact value of information that depends on *when* a report arrives, not only on what it says.
 - **Timing can reverse rankings.** Moving one of three parcels flips the ranking of two report streams whose posteriors are identical at every date (2/3 vs 5/9).
