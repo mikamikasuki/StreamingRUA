@@ -10,7 +10,7 @@ This repository reproduces every result in the paper and lets you apply its meth
 
 ![Streaming vs stepwise robot-use agents and the experimental pipeline](figures/architecture.png)
 
-*Left: a streaming RUA keeps acting while reports arrive; a stepwise RUA waits for each call. Middle: live sessions with Gemini Live Robotics ER 2 and GPT-6.3 Astra, mapped from wall-clock time to simulated time, with paired actuator-access interventions. Right: MuJoCo insertion and four-parcel catch tasks with physical information deadlines.*
+*System architecture and experimental pipeline. Left: a streaming RUA keeps acting while reports arrive; a stepwise RUA waits for each call. Middle: live sessions with Gemini Live Robotics ER 2 and GPT-6.3 Astra, mapped from wall-clock time to simulated time, with paired actuator-access interventions. Right: MuJoCo insertion and four-parcel catch tasks with physical information deadlines.*
 
 **What this work establishes**
 - **A model of streaming control.** A physical choice tree records which goals a single motion keeps jointly reachable, giving an exact value of information that depends on *when* a report arrives, not only on what it says.
