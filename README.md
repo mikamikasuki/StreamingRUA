@@ -1,6 +1,6 @@
 # StreamingRUA
 
-[![CI](https://github.com/mikamikasuki/StreamingRUA/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/mikamikasuki/StreamingRUA/actions/workflows/ci.yml)
+[![CI](https://github.com/mikamikasuki/StreamingRUA/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/mikamikasuki/StreamingRUA/actions/workflows/ci.yml) [![Python](https://img.shields.io/badge/Python-3.11%2B-blue?logo=python&logoColor=white)](https://github.com/mikamikasuki/StreamingRUA/blob/main/pyproject.toml) [![License](https://img.shields.io/badge/License-Apache--2.0-blue.svg)](LICENSE) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25306657.svg)](https://doi.org/10.5281/zenodo.25306657)
 
 **Robot-use agents are going streaming. Physics decides what their answers are worth.**
 
