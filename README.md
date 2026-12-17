@@ -23,7 +23,7 @@ This repository reproduces every result in the paper and lets you apply its meth
 
 **In progress:** We are building an interactive platform and algorithm for real-time control and task replanning on top of the paper's physical choice tree, reachable-set test R(h) and continuation value J(H_t). When an instruction changes mid-motion, the algorithm optimizes real-time control and task replanning, trading the probability of meeting the new request against the delay it costs. The platform turns the paper's results into a practical application, with release planned for late December 2026.
 
-**What this work establishes**
+**What the paper establishes**
 - **A model of streaming control.** A physical choice tree records which goals a single motion keeps jointly reachable, giving an exact value of information that depends on *when* a report arrives, not only on what it says.
 - **Timing can reverse rankings.** Moving one of three parcels flips the ranking of two report streams whose posteriors are identical at every date (2/3 vs 5/9).
 - **A tight delay bound.** A one-decision delay costs at most 1 − 2/(1+√n) of optimal success; a simulated Panda attains it for 4, 9 and 16 goals on all 48 held-out placements.
