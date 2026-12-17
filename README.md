@@ -1,10 +1,24 @@
 # StreamingRUA
 
-**When a robot receives a correction, which actions can it still take?**
+# StreamingRUA
 
-A moving arm may hear the right answer after it has lost the ability to act on it. Even an early answer can cause trouble if the controller must switch immediately. StreamingRUA provides tools to measure both effects in Streaming Robot-Use Agents (SRUAs), where model inference, new observations and physical execution overlap.
+**Robot-use agents are going streaming. Physics decides what their answers are worth.**
 
-Research software for *Just Because You’re Too Late: How Physics Shapes the Value of Information in Streaming Robot-Use Agents*.
+Inspired by OpenAI Skydive, where a model operates a simulated robot live through on-screen controls, StreamingRUA studies the next generation of embodied agents: **Streaming Robot-Use Agents (SRUAs)**, in which sensing, model inference and physical motion overlap instead of taking turns. Most LLM robotics work still assumes a stepwise loop: observe, call the model, act. In a streaming loop the arm keeps moving while the model thinks, so a correct answer can arrive after the robot has already lost the option it would have chosen. This repository moves the question from "is the model right?" to "is the model right in time?"
+
+📄 **Paper:** [Just Because You're Too Late: How Physics Shapes the Value of Information in Streaming Robot-Use Agents](https://zenodo.org/records/25306657)
+
+This repository reproduces every result in the paper and lets you apply its method to your own robot or task.
+
+![Streaming vs stepwise robot-use agents and the experimental pipeline](figures/architecture.png)
+
+*Left: a streaming RUA keeps acting while reports arrive; a stepwise RUA waits for each call. Middle: live sessions with Gemini Live Robotics ER 2 and GPT-6.3 Astra, mapped from wall-clock time to simulated time, with paired actuator-access interventions. Right: MuJoCo insertion and four-parcel catch tasks with physical information deadlines.*
+
+**What this work establishes**
+- **A model of streaming control.** A physical choice tree records which goals a single motion keeps jointly reachable, giving an exact value of information that depends on *when* a report arrives, not only on what it says.
+- **Timing can reverse rankings.** Moving one of three parcels flips the ranking of two report streams whose posteriors are identical at every date (2/3 vs 5/9).
+- **A tight delay bound.** A one-decision delay costs at most 1 − 2/(1+√n) of optimal success; a simulated Panda attains it for 4, 9 and 16 goals on all 48 held-out placements.
+- **Live tests with frontier streaming models.** Prespecified, sealed analyses with real API latency, run on GPT-6.3 Astra and Gemini Live Robotics ER 2.
 
 ![Measured text response budgets, distributions of first exclusions, and the effect of waiting ten milliseconds on a four-parcel catch](figures/overview.png)
 
