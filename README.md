@@ -1,6 +1,12 @@
 # StreamingRUA
 
-[![CI](https://github.com/mikamikasuki/StreamingRUA/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/mikamikasuki/StreamingRUA/actions/workflows/ci.yml) [![Python](https://img.shields.io/badge/Python-3.11%2B-blue?logo=python&logoColor=white)](https://github.com/mikamikasuki/StreamingRUA/blob/main/pyproject.toml) [![License](https://img.shields.io/badge/License-Apache--2.0-blue.svg)](LICENSE) [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25306657-blue)](https://doi.org/10.5281/zenodo.25306657)
+<p align="center">
+  <a href="https://github.com/mikamikasuki/StreamingRUA/actions/workflows/ci.yml"><img src="https://github.com/mikamikasuki/StreamingRUA/actions/workflows/ci.yml/badge.svg?branch=main" alt="CI"></a>
+  <a href="https://github.com/mikamikasuki/StreamingRUA/blob/main/pyproject.toml"><img src="https://img.shields.io/badge/Python-3.11%2B-blue?logo=python&logoColor=white" alt="Python"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-Apache--2.0-blue.svg" alt="License"></a>
+  <a href="https://doi.org/10.5281/zenodo.25306657"><img src="https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25306657-blue" alt="DOI"></a>
+</p>
+
 
 **Robot-use agents are going streaming. Physics decides what their answers are worth.**
 
