@@ -1,7 +1,5 @@
 # StreamingRUA
 
-# StreamingRUA
-
 **Robot-use agents are going streaming. Physics decides what their answers are worth.**
 
 Inspired by OpenAI Skydive, where a model operates a simulated robot live through on-screen controls, StreamingRUA studies the next generation of embodied agents: **Streaming Robot-Use Agents (SRUAs)**, in which sensing, model inference and physical motion overlap instead of taking turns. Most LLM robotics work still assumes a stepwise loop: observe, call the model, act. In a streaming loop the arm keeps moving while the model thinks, so a correct answer can arrive after the robot has already lost the option it would have chosen. This repository moves the question from "is the model right?" to "is the model right in time?"
