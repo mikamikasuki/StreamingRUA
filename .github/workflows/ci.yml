@@ -26,8 +26,10 @@ jobs:
           python-version: ${{ matrix.python-version }}
       - name: Reproduce core results without optional dependencies
         run: python reproduce.py --core
-      - name: Install package and pytest
-        run: python -m pip install . pytest
+      - name: Install package, Gemini SDK and pytest
+        run: python -m pip install '.[live]' pytest
+      - name: Verify Gemini SDK is available
+        run: python -c 'from google.genai import types'
       - name: Run package tests
         run: python -m pytest -q -ra tests
       - name: Run event evaluator tests
