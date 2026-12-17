@@ -1,5 +1,7 @@
 # StreamingRUA
 
+[![CI](https://github.com/mikamikasuki/StreamingRUA/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/mikamikasuki/StreamingRUA/actions/workflows/ci.yml) [![Python](https://img.shields.io/badge/Python-3.11%2B-blue?logo=python&logoColor=white)](https://github.com/mikamikasuki/StreamingRUA/blob/main/pyproject.toml) [![License](https://img.shields.io/badge/License-Apache--2.0-blue.svg)](LICENSE) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25306657.svg)](https://doi.org/10.5281/zenodo.25306657)
+
 **Robot-use agents are going streaming. Physics decides what their answers are worth.**
 
 Inspired by OpenAI Skydive, where a model operates a simulated robot live through on-screen controls, StreamingRUA studies the next generation of embodied agents: **Streaming Robot-Use Agents (SRUAs)**, in which sensing, model inference and physical motion overlap instead of taking turns. Most LLM robotics work still assumes a stepwise loop: observe, call the model, act. In a streaming loop the arm keeps moving while the model thinks, so a correct answer can arrive after the robot has already lost the option it would have chosen. This repository moves the question from "is the model right?" to "is the model right in time?"
@@ -33,6 +35,8 @@ python3 reproduce.py --core
 ```
 
 This checks the input hashes, solves the example trees with exact rational arithmetic, recomputes exclusion times from measured trajectories and tests the event evaluator.
+
+GitHub Actions runs the offline core and pytest regression suites on Python 3.11 and 3.12 for pushes to `main` and pull requests. The core runs before installing optional dependencies; pytest also checks the Gemini adapter using mocked sessions. No model credentials, live API requests or simulator are needed. Full simulation sweeps and live API experiments are outside CI.
 
 For the statistical analysis, figures and three headless MuJoCo experiments, use Python 3.12. The following commands use a POSIX shell.
 
