@@ -47,6 +47,7 @@ def main():
     run("examples/forecast.py")
     run("scripts/closure.py")
     if not args.core:
+        run("scripts/paper_numbers.py")
         run("scripts/analyze.py")
         run("scripts/window_figure.py")
         run("scripts/overview.py")

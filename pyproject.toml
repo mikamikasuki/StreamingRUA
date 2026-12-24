@@ -3,21 +3,25 @@ requires = ["setuptools>=77.0.3"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "srua"
-version = "0.1.0"
-description = "Physical decision trees and timing bounds for streaming robot-use agents"
+name = "streamingrua"
+version = "0.2.0"
+description = "Streaming robot-use agents: control for robots that move while a language model is still answering"
+authors = [{ name = "Ruotong Wang" }]
+keywords = ["robotics", "llm", "streaming", "robot-use-agent", "full-duplex", "real-time-control", "embodied-ai", "latency", "reachability", "mpc"]
 requires-python = ">=3.11"
 readme = "README.md"
 license = "Apache-2.0"
 license-files = ["LICENSE", "NOTICE", "LICENSES/*"]
-dependencies = []
+dependencies = ["numpy>=1.26"]
 
 [project.optional-dependencies]
 paper = ["numpy>=1.26", "matplotlib>=3.8"]
 sim = ["numpy==2.3.5", "mujoco==3.3.7", "robosuite==1.5.1", "scipy==1.17.0"]
+fetch = ["gymnasium==1.4.0", "gymnasium-robotics==1.4.3", "mujoco==4.2.0", "scipy>=1.14", "scikit-learn>=1.5", "pillow>=10"]
 live = ["google-genai==3.10.0"]
 
 [project.urls]
+Paper = "https://arxiv.org/abs/2612.37232"
 Repository = "https://github.com/mikamikasuki/StreamingRUA"
 
 [tool.setuptools.packages.find]

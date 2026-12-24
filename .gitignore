@@ -13,6 +13,7 @@ dist/
 .cache/
 results/
 *.npz
+!data/streaming/*.npz
 *.npy
 runs/
 local/

@@ -1,14 +1,35 @@
 cff-version: 1.2.0
-message: "Cite this software and identify the commit used for the results."
-title: "SRUA — Physical choice trees and timing bounds for streaming robot-use agents"
+message: "If you use StreamingRUA, please cite the paper."
+title: "StreamingRUA: Physical Choices Are All You Need for Streaming Robot-Use Agents"
+abstract: "A theory and controller for streaming robot-use agents: robots that move while a large language model is still deciding what to do."
 type: software
-version: 0.1.0
+version: 0.2.0
 authors:
-  - name: "mikamikasuki"
+  - family-names: Wang
+    given-names: Ruotong
+    alias: mikamikasuki
+    affiliation: "Rutgers University"
 repository-code: "https://github.com/mikamikasuki/StreamingRUA"
 license: Apache-2.0
 keywords:
   - streaming robot-use agents
-  - value of information
-  - physical reachability
-  - MuJoCo
+  - large language models
+  - full-duplex language models
+  - real-time robot control
+  - language model latency
+  - embodied AI
+  - reachability
+  - physical choices
+preferred-citation:
+  type: article
+  title: "StreamingRUA: Physical Choices Are All You Need for Streaming Robot-Use Agents"
+  authors:
+    - family-names: Wang
+      given-names: Ruotong
+      affiliation: "Rutgers University"
+  journal: "arXiv preprint arXiv:2612.37232"
+  year: 2026
+  url: "https://arxiv.org/abs/2612.37232"
+  identifiers:
+    - type: other
+      value: "arXiv:2612.37232"

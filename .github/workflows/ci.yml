@@ -35,3 +35,7 @@ jobs:
       - name: Run event evaluator tests
         working-directory: experiments/events
         run: python -m pytest -q -ra
+      - name: Recompute the numbers of the paper
+        run: python scripts/paper_numbers.py
+      - name: Run the quick start
+        run: python examples/streaming.py

@@ -1,0 +1,3073 @@
+layout,kind,schedule,controller,commands,distance_m,completed
+0,changing,pursuit_stream,pursuit,23:D,0.07581,0
+0,changing,pursuit_stream,rolling_mpc,23:D,0.07974,0
+0,changing,pursuit_stream,streamingrua,23:D,0.07463,0
+0,changing,mpc_stream,pursuit,15:A 22:D,0.06281,0
+0,changing,mpc_stream,rolling_mpc,15:A 22:D,0.05726,0
+0,changing,mpc_stream,streamingrua,15:A 22:D,0.05023,0
+0,changing,streamingrua_stream,pursuit,15:A 23:D,0.07581,0
+0,changing,streamingrua_stream,rolling_mpc,15:A 23:D,0.07974,0
+0,changing,streamingrua_stream,streamingrua,15:A 23:D,0.07463,0
+0,changing,pursuit_stream_500ms_sooner,pursuit,21:D,0.04993,1
+0,changing,pursuit_stream_500ms_sooner,rolling_mpc,21:D,0.03584,1
+0,changing,pursuit_stream_500ms_sooner,streamingrua,21:D,0.02942,1
+0,changing,mpc_stream_500ms_sooner,pursuit,13:A 20:D,0.03725,1
+0,changing,mpc_stream_500ms_sooner,rolling_mpc,13:A 20:D,0.03584,1
+0,changing,mpc_stream_500ms_sooner,streamingrua,13:A 20:D,0.02942,1
+0,changing,streamingrua_stream_500ms_sooner,pursuit,13:A 21:D,0.04993,1
+0,changing,streamingrua_stream_500ms_sooner,rolling_mpc,13:A 21:D,0.03584,1
+0,changing,streamingrua_stream_500ms_sooner,streamingrua,13:A 21:D,0.02942,1
+0,changing,final_at_tick_21,pursuit,21:D,0.04993,1
+0,changing,final_at_tick_21,rolling_mpc,21:D,0.03584,1
+0,changing,final_at_tick_21,streamingrua,21:D,0.02942,1
+0,changing,word_end,pursuit,5:A 18:D,0.01293,1
+0,changing,word_end,rolling_mpc,5:A 18:D,0.03584,1
+0,changing,word_end,streamingrua,5:A 18:D,0.02942,1
+1,changing,pursuit_stream,pursuit,23:B,0.08314,0
+1,changing,pursuit_stream,rolling_mpc,23:B,0.08063,0
+1,changing,pursuit_stream,streamingrua,23:B,0.08063,0
+1,changing,mpc_stream,pursuit,25:B,0.11644,0
+1,changing,mpc_stream,rolling_mpc,25:B,0.10712,0
+1,changing,mpc_stream,streamingrua,25:B,0.10712,0
+1,changing,streamingrua_stream,pursuit,26:B,0.1337,0
+1,changing,streamingrua_stream,rolling_mpc,26:B,0.12036,0
+1,changing,streamingrua_stream,streamingrua,26:B,0.12036,0
+1,changing,pursuit_stream_500ms_sooner,pursuit,21:B,0.05249,0
+1,changing,pursuit_stream_500ms_sooner,rolling_mpc,21:B,0.07174,0
+1,changing,pursuit_stream_500ms_sooner,streamingrua,21:B,0.07174,0
+1,changing,mpc_stream_500ms_sooner,pursuit,23:B,0.08314,0
+1,changing,mpc_stream_500ms_sooner,rolling_mpc,23:B,0.08063,0
+1,changing,mpc_stream_500ms_sooner,streamingrua,23:B,0.08063,0
+1,changing,streamingrua_stream_500ms_sooner,pursuit,24:B,0.09952,0
+1,changing,streamingrua_stream_500ms_sooner,rolling_mpc,24:B,0.09388,0
+1,changing,streamingrua_stream_500ms_sooner,streamingrua,24:B,0.09388,0
+1,changing,final_at_tick_21,pursuit,21:B,0.05249,0
+1,changing,final_at_tick_21,rolling_mpc,21:B,0.07174,0
+1,changing,final_at_tick_21,streamingrua,21:B,0.07174,0
+1,changing,word_end,pursuit,6:A 17:B,0.00087,1
+1,changing,word_end,rolling_mpc,6:A 17:B,0.02375,1
+1,changing,word_end,streamingrua,6:A 17:B,0.02375,1
+2,changing,pursuit_stream,pursuit,25:B,0.11155,0
+2,changing,pursuit_stream,rolling_mpc,25:B,0.09716,0
+2,changing,pursuit_stream,streamingrua,25:B,0.09716,0
+2,changing,mpc_stream,pursuit,15:A 23:B,0.07678,0
+2,changing,mpc_stream,rolling_mpc,15:A 23:B,0.07313,0
+2,changing,mpc_stream,streamingrua,15:A 23:B,0.07069,0
+2,changing,streamingrua_stream,pursuit,15:A 25:B,0.11155,0
+2,changing,streamingrua_stream,rolling_mpc,15:A 25:B,0.09716,0
+2,changing,streamingrua_stream,streamingrua,15:A 25:B,0.09716,0
+2,changing,pursuit_stream_500ms_sooner,pursuit,23:B,0.07678,0
+2,changing,pursuit_stream_500ms_sooner,rolling_mpc,23:B,0.07313,0
+2,changing,pursuit_stream_500ms_sooner,streamingrua,23:B,0.07069,0
+2,changing,mpc_stream_500ms_sooner,pursuit,14:A 21:B,0.04584,1
+2,changing,mpc_stream_500ms_sooner,rolling_mpc,14:A 21:B,0.07316,0
+2,changing,mpc_stream_500ms_sooner,streamingrua,14:A 21:B,0.02394,1
+2,changing,streamingrua_stream_500ms_sooner,pursuit,13:A 23:B,0.07678,0
+2,changing,streamingrua_stream_500ms_sooner,rolling_mpc,13:A 23:B,0.07313,0
+2,changing,streamingrua_stream_500ms_sooner,streamingrua,13:A 23:B,0.07069,0
+2,changing,final_at_tick_21,pursuit,21:B,0.04584,1
+2,changing,final_at_tick_21,rolling_mpc,21:B,0.07316,0
+2,changing,final_at_tick_21,streamingrua,21:B,0.02394,1
+2,changing,word_end,pursuit,5:A 19:B,0.01925,1
+2,changing,word_end,rolling_mpc,5:A 19:B,0.07316,0
+2,changing,word_end,streamingrua,5:A 19:B,0.02394,1
+3,changing,pursuit_stream,pursuit,16:A 23:C,0.24858,0
+3,changing,pursuit_stream,rolling_mpc,16:A 23:C,0.10351,0
+3,changing,pursuit_stream,streamingrua,16:A 23:C,0.10367,0
+3,changing,mpc_stream,pursuit,15:A 23:C,0.24858,0
+3,changing,mpc_stream,rolling_mpc,15:A 23:C,0.10351,0
+3,changing,mpc_stream,streamingrua,15:A 23:C,0.10367,0
+3,changing,streamingrua_stream,pursuit,15:A 23:C,0.24858,0
+3,changing,streamingrua_stream,rolling_mpc,15:A 23:C,0.10351,0
+3,changing,streamingrua_stream,streamingrua,15:A 23:C,0.10367,0
+3,changing,pursuit_stream_500ms_sooner,pursuit,14:A 21:C,0.24032,0
+3,changing,pursuit_stream_500ms_sooner,rolling_mpc,14:A 21:C,0.05358,0
+3,changing,pursuit_stream_500ms_sooner,streamingrua,14:A 21:C,0.0539,0
+3,changing,mpc_stream_500ms_sooner,pursuit,13:A 21:C,0.24032,0
+3,changing,mpc_stream_500ms_sooner,rolling_mpc,13:A 21:C,0.05358,0
+3,changing,mpc_stream_500ms_sooner,streamingrua,13:A 21:C,0.0539,0
+3,changing,streamingrua_stream_500ms_sooner,pursuit,13:A 21:C,0.24032,0
+3,changing,streamingrua_stream_500ms_sooner,rolling_mpc,13:A 21:C,0.05358,0
+3,changing,streamingrua_stream_500ms_sooner,streamingrua,13:A 21:C,0.0539,0
+3,changing,final_at_tick_21,pursuit,21:C,0.24032,0
+3,changing,final_at_tick_21,rolling_mpc,21:C,0.05358,0
+3,changing,final_at_tick_21,streamingrua,21:C,0.0539,0
+3,changing,word_end,pursuit,5:A 19:C,0.2387,0
+3,changing,word_end,rolling_mpc,5:A 19:C,0.03175,1
+3,changing,word_end,streamingrua,5:A 19:C,0.03226,1
+4,changing,pursuit_stream,pursuit,20:A 24:C,0.25691,0
+4,changing,pursuit_stream,rolling_mpc,20:A 24:C,0.11909,0
+4,changing,pursuit_stream,streamingrua,20:A 24:C,0.12054,0
+4,changing,mpc_stream,pursuit,15:A,0.36435,0
+4,changing,mpc_stream,rolling_mpc,15:A,0.34633,0
+4,changing,mpc_stream,streamingrua,15:A,0.34633,0
+4,changing,streamingrua_stream,pursuit,16:A,0.36435,0
+4,changing,streamingrua_stream,rolling_mpc,16:A,0.34633,0
+4,changing,streamingrua_stream,streamingrua,16:A,0.34633,0
+4,changing,pursuit_stream_500ms_sooner,pursuit,18:A 22:C,0.22936,0
+4,changing,pursuit_stream_500ms_sooner,rolling_mpc,18:A 22:C,0.06579,0
+4,changing,pursuit_stream_500ms_sooner,streamingrua,18:A 22:C,0.06963,0
+4,changing,mpc_stream_500ms_sooner,pursuit,14:A,0.36435,0
+4,changing,mpc_stream_500ms_sooner,rolling_mpc,14:A,0.34633,0
+4,changing,mpc_stream_500ms_sooner,streamingrua,14:A,0.34633,0
+4,changing,streamingrua_stream_500ms_sooner,pursuit,14:A,0.36435,0
+4,changing,streamingrua_stream_500ms_sooner,rolling_mpc,14:A,0.34633,0
+4,changing,streamingrua_stream_500ms_sooner,streamingrua,14:A,0.34633,0
+4,changing,final_at_tick_21,pursuit,21:C,0.21561,0
+4,changing,final_at_tick_21,rolling_mpc,21:C,0.03945,1
+4,changing,final_at_tick_21,streamingrua,21:C,0.04557,1
+4,changing,word_end,pursuit,5:A 17:C,0.16071,0
+4,changing,word_end,rolling_mpc,5:A 17:C,0.03098,1
+4,changing,word_end,streamingrua,5:A 17:C,0.03098,1
+5,progressive,pursuit_stream,pursuit,26:D,0.11057,0
+5,progressive,pursuit_stream,rolling_mpc,26:D,0.11262,0
+5,progressive,pursuit_stream,streamingrua,26:D,0.11262,0
+5,progressive,mpc_stream,pursuit,26:D,0.11057,0
+5,progressive,mpc_stream,rolling_mpc,26:D,0.11262,0
+5,progressive,mpc_stream,streamingrua,26:D,0.11262,0
+5,progressive,streamingrua_stream,pursuit,25:D,0.09741,0
+5,progressive,streamingrua_stream,rolling_mpc,25:D,0.09974,0
+5,progressive,streamingrua_stream,streamingrua,25:D,0.09974,0
+5,progressive,pursuit_stream_500ms_sooner,pursuit,24:D,0.08433,0
+5,progressive,pursuit_stream_500ms_sooner,rolling_mpc,24:D,0.08696,0
+5,progressive,pursuit_stream_500ms_sooner,streamingrua,24:D,0.08696,0
+5,progressive,mpc_stream_500ms_sooner,pursuit,24:D,0.08433,0
+5,progressive,mpc_stream_500ms_sooner,rolling_mpc,24:D,0.08696,0
+5,progressive,mpc_stream_500ms_sooner,streamingrua,24:D,0.08696,0
+5,progressive,streamingrua_stream_500ms_sooner,pursuit,23:D,0.07135,0
+5,progressive,streamingrua_stream_500ms_sooner,rolling_mpc,23:D,0.07434,0
+5,progressive,streamingrua_stream_500ms_sooner,streamingrua,23:D,0.07434,0
+5,progressive,final_at_tick_21,pursuit,21:D,0.04584,1
+5,progressive,final_at_tick_21,rolling_mpc,21:D,0.03035,1
+5,progressive,final_at_tick_21,streamingrua,21:D,0.03035,1
+5,progressive,word_end,pursuit,5:A 21:D,0.04584,1
+5,progressive,word_end,rolling_mpc,5:A 21:D,0.03035,1
+5,progressive,word_end,streamingrua,5:A 21:D,0.03035,1
+6,progressive,pursuit_stream,pursuit,,0.36675,0
+6,progressive,pursuit_stream,rolling_mpc,,0.34969,0
+6,progressive,pursuit_stream,streamingrua,,0.35148,0
+6,progressive,mpc_stream,pursuit,19:A 24:C,0.25596,0
+6,progressive,mpc_stream,rolling_mpc,19:A 24:C,0.12737,0
+6,progressive,mpc_stream,streamingrua,19:A 24:C,0.12941,0
+6,progressive,streamingrua_stream,pursuit,23:A 26:C,0.28206,0
+6,progressive,streamingrua_stream,rolling_mpc,23:A 26:C,0.18076,0
+6,progressive,streamingrua_stream,streamingrua,23:A 26:C,0.18278,0
+6,progressive,pursuit_stream_500ms_sooner,pursuit,,0.36675,0
+6,progressive,pursuit_stream_500ms_sooner,rolling_mpc,,0.34969,0
+6,progressive,pursuit_stream_500ms_sooner,streamingrua,,0.35148,0
+6,progressive,mpc_stream_500ms_sooner,pursuit,17:A 22:C,0.23051,0
+6,progressive,mpc_stream_500ms_sooner,rolling_mpc,17:A 22:C,0.07499,0
+6,progressive,mpc_stream_500ms_sooner,streamingrua,17:A 22:C,0.07702,0
+6,progressive,streamingrua_stream_500ms_sooner,pursuit,21:A 24:C,0.25596,0
+6,progressive,streamingrua_stream_500ms_sooner,rolling_mpc,21:A 24:C,0.12737,0
+6,progressive,streamingrua_stream_500ms_sooner,streamingrua,21:A 24:C,0.12941,0
+6,progressive,final_at_tick_21,pursuit,21:C,0.21762,0
+6,progressive,final_at_tick_21,rolling_mpc,21:C,0.0489,1
+6,progressive,final_at_tick_21,streamingrua,21:C,0.05091,0
+6,progressive,word_end,pursuit,5:A 21:C,0.21762,0
+6,progressive,word_end,rolling_mpc,5:A 21:C,0.0489,1
+6,progressive,word_end,streamingrua,5:A 21:C,0.05091,0
+7,progressive,pursuit_stream,pursuit,19:A 26:D,0.09998,0
+7,progressive,pursuit_stream,rolling_mpc,19:A 26:D,0.10115,0
+7,progressive,pursuit_stream,streamingrua,19:A 26:D,0.10115,0
+7,progressive,mpc_stream,pursuit,23:A,0.18336,0
+7,progressive,mpc_stream,rolling_mpc,23:A,0.18349,0
+7,progressive,mpc_stream,streamingrua,23:A,0.18349,0
+7,progressive,streamingrua_stream,pursuit,,0.18336,0
+7,progressive,streamingrua_stream,rolling_mpc,,0.18349,0
+7,progressive,streamingrua_stream,streamingrua,,0.18349,0
+7,progressive,pursuit_stream_500ms_sooner,pursuit,17:A 24:D,0.07347,0
+7,progressive,pursuit_stream_500ms_sooner,rolling_mpc,17:A 24:D,0.08777,0
+7,progressive,pursuit_stream_500ms_sooner,streamingrua,17:A 24:D,0.08777,0
+7,progressive,mpc_stream_500ms_sooner,pursuit,21:A,0.18336,0
+7,progressive,mpc_stream_500ms_sooner,rolling_mpc,21:A,0.18349,0
+7,progressive,mpc_stream_500ms_sooner,streamingrua,21:A,0.18349,0
+7,progressive,streamingrua_stream_500ms_sooner,pursuit,,0.18336,0
+7,progressive,streamingrua_stream_500ms_sooner,rolling_mpc,,0.18349,0
+7,progressive,streamingrua_stream_500ms_sooner,streamingrua,,0.18349,0
+7,progressive,final_at_tick_21,pursuit,21:D,0.03399,1
+7,progressive,final_at_tick_21,rolling_mpc,21:D,0.08779,0
+7,progressive,final_at_tick_21,streamingrua,21:D,0.08779,0
+7,progressive,word_end,pursuit,6:A 20:D,0.02105,1
+7,progressive,word_end,rolling_mpc,6:A 20:D,0.08813,0
+7,progressive,word_end,streamingrua,6:A 20:D,0.08779,0
+8,progressive,pursuit_stream,pursuit,29:B,0.19412,0
+8,progressive,pursuit_stream,rolling_mpc,29:B,0.16735,0
+8,progressive,pursuit_stream,streamingrua,29:B,0.16713,0
+8,progressive,mpc_stream,pursuit,26:B,0.14067,0
+8,progressive,mpc_stream,rolling_mpc,26:B,0.11928,0
+8,progressive,mpc_stream,streamingrua,26:B,0.11928,0
+8,progressive,streamingrua_stream,pursuit,23:A,0.24763,0
+8,progressive,streamingrua_stream,rolling_mpc,23:A,0.23845,0
+8,progressive,streamingrua_stream,streamingrua,23:A,0.2381,0
+8,progressive,pursuit_stream_500ms_sooner,pursuit,27:B,0.15845,0
+8,progressive,pursuit_stream_500ms_sooner,rolling_mpc,27:B,0.13247,0
+8,progressive,pursuit_stream_500ms_sooner,streamingrua,27:B,0.13247,0
+8,progressive,mpc_stream_500ms_sooner,pursuit,24:B,0.10556,0
+8,progressive,mpc_stream_500ms_sooner,rolling_mpc,24:B,0.09286,0
+8,progressive,mpc_stream_500ms_sooner,streamingrua,24:B,0.09286,0
+8,progressive,streamingrua_stream_500ms_sooner,pursuit,21:A,0.24763,0
+8,progressive,streamingrua_stream_500ms_sooner,rolling_mpc,21:A,0.23845,0
+8,progressive,streamingrua_stream_500ms_sooner,streamingrua,21:A,0.2381,0
+8,progressive,final_at_tick_21,pursuit,21:B,0.05747,0
+8,progressive,final_at_tick_21,rolling_mpc,21:B,0.08363,0
+8,progressive,final_at_tick_21,streamingrua,21:B,0.08363,0
+8,progressive,word_end,pursuit,5:A 21:B,0.05747,0
+8,progressive,word_end,rolling_mpc,5:A 21:B,0.08363,0
+8,progressive,word_end,streamingrua,5:A 21:B,0.08363,0
+9,progressive,pursuit_stream,pursuit,23:A 25:B,0.11825,0
+9,progressive,pursuit_stream,rolling_mpc,23:A 25:B,0.11222,0
+9,progressive,pursuit_stream,streamingrua,23:A 25:B,0.11222,0
+9,progressive,mpc_stream,pursuit,20:A 27:B,0.15417,0
+9,progressive,mpc_stream,rolling_mpc,20:A 27:B,0.1387,0
+9,progressive,mpc_stream,streamingrua,20:A 27:B,0.1387,0
+9,progressive,streamingrua_stream,pursuit,14:A,0.23617,0
+9,progressive,streamingrua_stream,rolling_mpc,14:A,0.22755,0
+9,progressive,streamingrua_stream,streamingrua,14:A,0.22755,0
+9,progressive,pursuit_stream_500ms_sooner,pursuit,21:A 23:B,0.08566,0
+9,progressive,pursuit_stream_500ms_sooner,rolling_mpc,21:A 23:B,0.07735,0
+9,progressive,pursuit_stream_500ms_sooner,streamingrua,21:A 23:B,0.0767,0
+9,progressive,mpc_stream_500ms_sooner,pursuit,18:A 25:B,0.11825,0
+9,progressive,mpc_stream_500ms_sooner,rolling_mpc,18:A 25:B,0.11222,0
+9,progressive,mpc_stream_500ms_sooner,streamingrua,18:A 25:B,0.11222,0
+9,progressive,streamingrua_stream_500ms_sooner,pursuit,12:A,0.23617,0
+9,progressive,streamingrua_stream_500ms_sooner,rolling_mpc,12:A,0.22755,0
+9,progressive,streamingrua_stream_500ms_sooner,streamingrua,12:A,0.22755,0
+9,progressive,final_at_tick_21,pursuit,21:B,0.05832,0
+9,progressive,final_at_tick_21,rolling_mpc,21:B,0.02442,1
+9,progressive,final_at_tick_21,streamingrua,21:B,0.02377,1
+9,progressive,word_end,pursuit,5:A 21:B,0.05832,0
+9,progressive,word_end,rolling_mpc,5:A 21:B,0.02442,1
+9,progressive,word_end,streamingrua,5:A 21:B,0.02377,1
+10,repeated,pursuit_stream,pursuit,18:A,0.36027,0
+10,repeated,pursuit_stream,rolling_mpc,18:A,0.34374,0
+10,repeated,pursuit_stream,streamingrua,18:A,0.34374,0
+10,repeated,mpc_stream,pursuit,18:A 25:C,0.25735,0
+10,repeated,mpc_stream,rolling_mpc,18:A 25:C,0.14117,0
+10,repeated,mpc_stream,streamingrua,18:A 25:C,0.14117,0
+10,repeated,streamingrua_stream,pursuit,25:D,0.33759,0
+10,repeated,streamingrua_stream,rolling_mpc,25:D,0.31414,0
+10,repeated,streamingrua_stream,streamingrua,25:D,0.31414,0
+10,repeated,pursuit_stream_500ms_sooner,pursuit,16:A,0.36027,0
+10,repeated,pursuit_stream_500ms_sooner,rolling_mpc,16:A,0.34374,0
+10,repeated,pursuit_stream_500ms_sooner,streamingrua,16:A,0.34374,0
+10,repeated,mpc_stream_500ms_sooner,pursuit,16:A 23:C,0.23525,0
+10,repeated,mpc_stream_500ms_sooner,rolling_mpc,16:A 23:C,0.08251,0
+10,repeated,mpc_stream_500ms_sooner,streamingrua,16:A 23:C,0.08251,0
+10,repeated,streamingrua_stream_500ms_sooner,pursuit,23:D,0.3334,0
+10,repeated,streamingrua_stream_500ms_sooner,rolling_mpc,23:D,0.31011,0
+10,repeated,streamingrua_stream_500ms_sooner,streamingrua,23:D,0.31011,0
+10,repeated,final_at_tick_21,pursuit,21:C,0.21231,0
+10,repeated,final_at_tick_21,rolling_mpc,21:C,0.02457,1
+10,repeated,final_at_tick_21,streamingrua,21:C,0.02457,1
+10,repeated,word_end,pursuit,5:A 15:D 21:C,0.22156,0
+10,repeated,word_end,rolling_mpc,5:A 15:D 21:C,0.02457,1
+10,repeated,word_end,streamingrua,5:A 15:D 21:C,0.02457,1
+11,repeated,pursuit_stream,pursuit,25:B,0.29796,0
+11,repeated,pursuit_stream,rolling_mpc,25:B,0.30783,0
+11,repeated,pursuit_stream,streamingrua,25:B,0.30783,0
+11,repeated,mpc_stream,pursuit,19:A,0.20348,0
+11,repeated,mpc_stream,rolling_mpc,19:A,0.20239,0
+11,repeated,mpc_stream,streamingrua,19:A,0.20239,0
+11,repeated,streamingrua_stream,pursuit,23:A 25:D,0.10624,0
+11,repeated,streamingrua_stream,rolling_mpc,23:A 25:D,0.10689,0
+11,repeated,streamingrua_stream,streamingrua,23:A 25:D,0.10689,0
+11,repeated,pursuit_stream_500ms_sooner,pursuit,23:B,0.32843,0
+11,repeated,pursuit_stream_500ms_sooner,rolling_mpc,23:B,0.34461,0
+11,repeated,pursuit_stream_500ms_sooner,streamingrua,23:B,0.34545,0
+11,repeated,mpc_stream_500ms_sooner,pursuit,17:A,0.20348,0
+11,repeated,mpc_stream_500ms_sooner,rolling_mpc,17:A,0.20239,0
+11,repeated,mpc_stream_500ms_sooner,streamingrua,17:A,0.20239,0
+11,repeated,streamingrua_stream_500ms_sooner,pursuit,21:A 23:D,0.0796,0
+11,repeated,streamingrua_stream_500ms_sooner,rolling_mpc,21:A 23:D,0.09254,0
+11,repeated,streamingrua_stream_500ms_sooner,streamingrua,21:A 23:D,0.09341,0
+11,repeated,final_at_tick_21,pursuit,21:D,0.05091,0
+11,repeated,final_at_tick_21,rolling_mpc,21:D,0.09255,0
+11,repeated,final_at_tick_21,streamingrua,21:D,0.09341,0
+11,repeated,word_end,pursuit,6:A 15:B 20:D,0.10665,0
+11,repeated,word_end,rolling_mpc,6:A 15:B 20:D,0.0935,0
+11,repeated,word_end,streamingrua,6:A 15:B 20:D,0.09341,0
+12,repeated,pursuit_stream,pursuit,24:B 27:C,0.27033,0
+12,repeated,pursuit_stream,rolling_mpc,24:B 27:C,0.1876,0
+12,repeated,pursuit_stream,streamingrua,24:B 27:C,0.1876,0
+12,repeated,mpc_stream,pursuit,26:B,0.34221,0
+12,repeated,mpc_stream,rolling_mpc,26:B,0.30179,0
+12,repeated,mpc_stream,streamingrua,26:B,0.30179,0
+12,repeated,streamingrua_stream,pursuit,24:B 28:C,0.28046,0
+12,repeated,streamingrua_stream,rolling_mpc,24:B 28:C,0.21245,0
+12,repeated,streamingrua_stream,streamingrua,24:B 28:C,0.21245,0
+12,repeated,pursuit_stream_500ms_sooner,pursuit,22:B 25:C,0.2542,0
+12,repeated,pursuit_stream_500ms_sooner,rolling_mpc,22:B 25:C,0.1639,0
+12,repeated,pursuit_stream_500ms_sooner,streamingrua,22:B 25:C,0.16407,0
+12,repeated,mpc_stream_500ms_sooner,pursuit,24:B,0.33894,0
+12,repeated,mpc_stream_500ms_sooner,rolling_mpc,24:B,0.31971,0
+12,repeated,mpc_stream_500ms_sooner,streamingrua,24:B,0.31971,0
+12,repeated,streamingrua_stream_500ms_sooner,pursuit,22:B 26:C,0.26378,0
+12,repeated,streamingrua_stream_500ms_sooner,rolling_mpc,22:B 26:C,0.18984,0
+12,repeated,streamingrua_stream_500ms_sooner,streamingrua,22:B 26:C,0.19004,0
+12,repeated,final_at_tick_21,pursuit,21:C,0.23636,0
+12,repeated,final_at_tick_21,rolling_mpc,21:C,0.04243,1
+12,repeated,final_at_tick_21,streamingrua,21:C,0.04249,1
+12,repeated,word_end,pursuit,5:A 14:B 21:C,0.14019,0
+12,repeated,word_end,rolling_mpc,5:A 14:B 21:C,0.02462,1
+12,repeated,word_end,streamingrua,5:A 14:B 21:C,0.04249,1
+13,repeated,pursuit_stream,pursuit,18:A,0.25656,0
+13,repeated,pursuit_stream,rolling_mpc,18:A,0.24756,0
+13,repeated,pursuit_stream,streamingrua,18:A,0.24938,0
+13,repeated,mpc_stream,pursuit,25:A,0.25656,0
+13,repeated,mpc_stream,rolling_mpc,25:A,0.24756,0
+13,repeated,mpc_stream,streamingrua,25:A,0.24938,0
+13,repeated,streamingrua_stream,pursuit,20:C 26:B,0.23218,0
+13,repeated,streamingrua_stream,rolling_mpc,20:C 26:B,0.16466,0
+13,repeated,streamingrua_stream,streamingrua,20:C 26:B,0.16194,0
+13,repeated,pursuit_stream_500ms_sooner,pursuit,16:A,0.25656,0
+13,repeated,pursuit_stream_500ms_sooner,rolling_mpc,16:A,0.24756,0
+13,repeated,pursuit_stream_500ms_sooner,streamingrua,16:A,0.24938,0
+13,repeated,mpc_stream_500ms_sooner,pursuit,23:A,0.25656,0
+13,repeated,mpc_stream_500ms_sooner,rolling_mpc,23:A,0.24756,0
+13,repeated,mpc_stream_500ms_sooner,streamingrua,23:A,0.24938,0
+13,repeated,streamingrua_stream_500ms_sooner,pursuit,18:C 24:B,0.20449,0
+13,repeated,streamingrua_stream_500ms_sooner,rolling_mpc,18:C 24:B,0.17722,0
+13,repeated,streamingrua_stream_500ms_sooner,streamingrua,18:C 24:B,0.10443,0
+13,repeated,final_at_tick_21,pursuit,21:B,0.08273,0
+13,repeated,final_at_tick_21,rolling_mpc,21:B,0.02501,1
+13,repeated,final_at_tick_21,streamingrua,21:B,0.02386,1
+13,repeated,word_end,pursuit,5:A 15:C 21:B,0.16418,0
+13,repeated,word_end,rolling_mpc,5:A 15:C 21:B,0.09704,0
+13,repeated,word_end,streamingrua,5:A 15:C 21:B,0.02394,1
+14,none,pursuit_stream,pursuit,15:A,0.00192,1
+14,none,pursuit_stream,rolling_mpc,15:A,0.02228,1
+14,none,pursuit_stream,streamingrua,15:A,0.02228,1
+14,none,mpc_stream,pursuit,15:A,0.00192,1
+14,none,mpc_stream,rolling_mpc,15:A,0.02228,1
+14,none,mpc_stream,streamingrua,15:A,0.02228,1
+14,none,streamingrua_stream,pursuit,15:A,0.00192,1
+14,none,streamingrua_stream,rolling_mpc,15:A,0.02228,1
+14,none,streamingrua_stream,streamingrua,15:A,0.02228,1
+14,none,pursuit_stream_500ms_sooner,pursuit,13:A,0.00192,1
+14,none,pursuit_stream_500ms_sooner,rolling_mpc,13:A,0.02228,1
+14,none,pursuit_stream_500ms_sooner,streamingrua,13:A,0.02228,1
+14,none,mpc_stream_500ms_sooner,pursuit,13:A,0.00192,1
+14,none,mpc_stream_500ms_sooner,rolling_mpc,13:A,0.02228,1
+14,none,mpc_stream_500ms_sooner,streamingrua,13:A,0.02228,1
+14,none,streamingrua_stream_500ms_sooner,pursuit,14:A,0.00192,1
+14,none,streamingrua_stream_500ms_sooner,rolling_mpc,14:A,0.02228,1
+14,none,streamingrua_stream_500ms_sooner,streamingrua,14:A,0.02228,1
+14,none,final_at_tick_21,pursuit,21:A,0.00192,1
+14,none,final_at_tick_21,rolling_mpc,21:A,0.02228,1
+14,none,final_at_tick_21,streamingrua,21:A,0.02228,1
+14,none,word_end,pursuit,5:A,0.00192,1
+14,none,word_end,rolling_mpc,5:A,0.02228,1
+14,none,word_end,streamingrua,5:A,0.02228,1
+15,none,pursuit_stream,pursuit,15:A,0.00158,1
+15,none,pursuit_stream,rolling_mpc,15:A,0.02146,1
+15,none,pursuit_stream,streamingrua,15:A,0.02146,1
+15,none,mpc_stream,pursuit,15:A,0.00158,1
+15,none,mpc_stream,rolling_mpc,15:A,0.02146,1
+15,none,mpc_stream,streamingrua,15:A,0.02146,1
+15,none,streamingrua_stream,pursuit,21:A,0.00158,1
+15,none,streamingrua_stream,rolling_mpc,21:A,0.02146,1
+15,none,streamingrua_stream,streamingrua,21:A,0.02146,1
+15,none,pursuit_stream_500ms_sooner,pursuit,13:A,0.00158,1
+15,none,pursuit_stream_500ms_sooner,rolling_mpc,13:A,0.02146,1
+15,none,pursuit_stream_500ms_sooner,streamingrua,13:A,0.02146,1
+15,none,mpc_stream_500ms_sooner,pursuit,13:A,0.00158,1
+15,none,mpc_stream_500ms_sooner,rolling_mpc,13:A,0.02146,1
+15,none,mpc_stream_500ms_sooner,streamingrua,13:A,0.02146,1
+15,none,streamingrua_stream_500ms_sooner,pursuit,19:A,0.00158,1
+15,none,streamingrua_stream_500ms_sooner,rolling_mpc,19:A,0.02146,1
+15,none,streamingrua_stream_500ms_sooner,streamingrua,19:A,0.02146,1
+15,none,final_at_tick_21,pursuit,21:A,0.00158,1
+15,none,final_at_tick_21,rolling_mpc,21:A,0.02146,1
+15,none,final_at_tick_21,streamingrua,21:A,0.02146,1
+15,none,word_end,pursuit,5:A,0.00158,1
+15,none,word_end,rolling_mpc,5:A,0.02146,1
+15,none,word_end,streamingrua,5:A,0.02146,1
+16,changing,pursuit_stream,pursuit,22:D,0.06138,0
+16,changing,pursuit_stream,rolling_mpc,22:D,0.09601,0
+16,changing,pursuit_stream,streamingrua,22:D,0.0971,0
+16,changing,mpc_stream,pursuit,24:D,0.08814,0
+16,changing,mpc_stream,rolling_mpc,24:D,0.096,0
+16,changing,mpc_stream,streamingrua,24:D,0.09709,0
+16,changing,streamingrua_stream,pursuit,22:D,0.06138,0
+16,changing,streamingrua_stream,rolling_mpc,22:D,0.09601,0
+16,changing,streamingrua_stream,streamingrua,22:D,0.0971,0
+16,changing,pursuit_stream_500ms_sooner,pursuit,20:D,0.03566,1
+16,changing,pursuit_stream_500ms_sooner,rolling_mpc,20:D,0.09621,0
+16,changing,pursuit_stream_500ms_sooner,streamingrua,20:D,0.0971,0
+16,changing,mpc_stream_500ms_sooner,pursuit,22:D,0.06138,0
+16,changing,mpc_stream_500ms_sooner,rolling_mpc,22:D,0.09601,0
+16,changing,mpc_stream_500ms_sooner,streamingrua,22:D,0.0971,0
+16,changing,streamingrua_stream_500ms_sooner,pursuit,20:D,0.03566,1
+16,changing,streamingrua_stream_500ms_sooner,rolling_mpc,20:D,0.09621,0
+16,changing,streamingrua_stream_500ms_sooner,streamingrua,20:D,0.0971,0
+16,changing,final_at_tick_21,pursuit,21:D,0.0486,1
+16,changing,final_at_tick_21,rolling_mpc,21:D,0.09601,0
+16,changing,final_at_tick_21,streamingrua,21:D,0.0971,0
+16,changing,word_end,pursuit,5:A 17:D,0.00211,1
+16,changing,word_end,rolling_mpc,5:A 17:D,0.02663,1
+16,changing,word_end,streamingrua,5:A 17:D,0.02565,1
+17,changing,pursuit_stream,pursuit,24:C,0.25118,0
+17,changing,pursuit_stream,rolling_mpc,24:C,0.1184,0
+17,changing,pursuit_stream,streamingrua,24:C,0.11914,0
+17,changing,mpc_stream,pursuit,22:C,0.24152,0
+17,changing,mpc_stream,rolling_mpc,22:C,0.06227,0
+17,changing,mpc_stream,streamingrua,22:C,0.06985,0
+17,changing,streamingrua_stream,pursuit,14:A,0.36674,0
+17,changing,streamingrua_stream,rolling_mpc,14:A,0.34869,0
+17,changing,streamingrua_stream,streamingrua,14:A,0.34873,0
+17,changing,pursuit_stream_500ms_sooner,pursuit,22:C,0.24152,0
+17,changing,pursuit_stream_500ms_sooner,rolling_mpc,22:C,0.06227,0
+17,changing,pursuit_stream_500ms_sooner,streamingrua,22:C,0.06985,0
+17,changing,mpc_stream_500ms_sooner,pursuit,20:C,0.24006,0
+17,changing,mpc_stream_500ms_sooner,rolling_mpc,20:C,0.02378,1
+17,changing,mpc_stream_500ms_sooner,streamingrua,20:C,0.02574,1
+17,changing,streamingrua_stream_500ms_sooner,pursuit,12:A,0.36674,0
+17,changing,streamingrua_stream_500ms_sooner,rolling_mpc,12:A,0.34869,0
+17,changing,streamingrua_stream_500ms_sooner,streamingrua,12:A,0.34873,0
+17,changing,final_at_tick_21,pursuit,21:C,0.24028,0
+17,changing,final_at_tick_21,rolling_mpc,21:C,0.03593,1
+17,changing,final_at_tick_21,streamingrua,21:C,0.04786,1
+17,changing,word_end,pursuit,5:A 18:C,0.18056,0
+17,changing,word_end,rolling_mpc,5:A 18:C,0.02378,1
+17,changing,word_end,streamingrua,5:A 18:C,0.02378,1
+18,changing,pursuit_stream,pursuit,15:A 23:B,0.09826,0
+18,changing,pursuit_stream,rolling_mpc,15:A 23:B,0.0978,0
+18,changing,pursuit_stream,streamingrua,15:A 23:B,0.07699,0
+18,changing,mpc_stream,pursuit,15:A 25:B,0.12911,0
+18,changing,mpc_stream,rolling_mpc,15:A 25:B,0.12429,0
+18,changing,mpc_stream,streamingrua,15:A 25:B,0.12429,0
+18,changing,streamingrua_stream,pursuit,16:A 23:B,0.09826,0
+18,changing,streamingrua_stream,rolling_mpc,16:A 23:B,0.0978,0
+18,changing,streamingrua_stream,streamingrua,16:A 23:B,0.07699,0
+18,changing,pursuit_stream_500ms_sooner,pursuit,13:A 21:B,0.06932,0
+18,changing,pursuit_stream_500ms_sooner,rolling_mpc,13:A 21:B,0.08714,0
+18,changing,pursuit_stream_500ms_sooner,streamingrua,13:A 21:B,0.02405,1
+18,changing,mpc_stream_500ms_sooner,pursuit,13:A 23:B,0.09826,0
+18,changing,mpc_stream_500ms_sooner,rolling_mpc,13:A 23:B,0.0978,0
+18,changing,mpc_stream_500ms_sooner,streamingrua,13:A 23:B,0.07699,0
+18,changing,streamingrua_stream_500ms_sooner,pursuit,14:A 21:B,0.06932,0
+18,changing,streamingrua_stream_500ms_sooner,rolling_mpc,14:A 21:B,0.08714,0
+18,changing,streamingrua_stream_500ms_sooner,streamingrua,14:A 21:B,0.02405,1
+18,changing,final_at_tick_21,pursuit,21:B,0.06932,0
+18,changing,final_at_tick_21,rolling_mpc,21:B,0.08714,0
+18,changing,final_at_tick_21,streamingrua,21:B,0.02405,1
+18,changing,word_end,pursuit,5:A 19:B,0.04356,1
+18,changing,word_end,rolling_mpc,5:A 19:B,0.08714,0
+18,changing,word_end,streamingrua,5:A 19:B,0.02405,1
+19,changing,pursuit_stream,pursuit,22:C,0.20756,0
+19,changing,pursuit_stream,rolling_mpc,22:C,0.04835,1
+19,changing,pursuit_stream,streamingrua,22:C,0.04528,1
+19,changing,mpc_stream,pursuit,15:A 22:C,0.20756,0
+19,changing,mpc_stream,rolling_mpc,15:A 22:C,0.04835,1
+19,changing,mpc_stream,streamingrua,15:A 22:C,0.04528,1
+19,changing,streamingrua_stream,pursuit,14:A 23:C,0.22193,0
+19,changing,streamingrua_stream,rolling_mpc,14:A 23:C,0.08049,0
+19,changing,streamingrua_stream,streamingrua,14:A 23:C,0.07764,0
+19,changing,pursuit_stream_500ms_sooner,pursuit,20:C,0.18045,0
+19,changing,pursuit_stream_500ms_sooner,rolling_mpc,20:C,0.01878,1
+19,changing,pursuit_stream_500ms_sooner,streamingrua,20:C,0.01878,1
+19,changing,mpc_stream_500ms_sooner,pursuit,13:A 20:C,0.18045,0
+19,changing,mpc_stream_500ms_sooner,rolling_mpc,13:A 20:C,0.01878,1
+19,changing,mpc_stream_500ms_sooner,streamingrua,13:A 20:C,0.01878,1
+19,changing,streamingrua_stream_500ms_sooner,pursuit,11:A 21:C,0.19365,0
+19,changing,streamingrua_stream_500ms_sooner,rolling_mpc,11:A 21:C,0.02186,1
+19,changing,streamingrua_stream_500ms_sooner,streamingrua,11:A 21:C,0.01878,1
+19,changing,final_at_tick_21,pursuit,21:C,0.19365,0
+19,changing,final_at_tick_21,rolling_mpc,21:C,0.02186,1
+19,changing,final_at_tick_21,streamingrua,21:C,0.01878,1
+19,changing,word_end,pursuit,5:A 17:C,0.1406,0
+19,changing,word_end,rolling_mpc,5:A 17:C,0.01878,1
+19,changing,word_end,streamingrua,5:A 17:C,0.01878,1
+20,changing,pursuit_stream,pursuit,14:A 24:B,0.1055,0
+20,changing,pursuit_stream,rolling_mpc,14:A 24:B,0.09903,0
+20,changing,pursuit_stream,streamingrua,14:A 24:B,0.09903,0
+20,changing,mpc_stream,pursuit,15:A 23:B,0.08872,0
+20,changing,mpc_stream,rolling_mpc,15:A 23:B,0.08579,0
+20,changing,mpc_stream,streamingrua,15:A 23:B,0.08579,0
+20,changing,streamingrua_stream,pursuit,15:A 23:B,0.08872,0
+20,changing,streamingrua_stream,rolling_mpc,15:A 23:B,0.08579,0
+20,changing,streamingrua_stream,streamingrua,15:A 23:B,0.08579,0
+20,changing,pursuit_stream_500ms_sooner,pursuit,12:A 22:B,0.07279,0
+20,changing,pursuit_stream_500ms_sooner,rolling_mpc,12:A 22:B,0.08018,0
+20,changing,pursuit_stream_500ms_sooner,streamingrua,12:A 22:B,0.08018,0
+20,changing,mpc_stream_500ms_sooner,pursuit,13:A 22:B,0.07279,0
+20,changing,mpc_stream_500ms_sooner,rolling_mpc,13:A 22:B,0.08018,0
+20,changing,mpc_stream_500ms_sooner,streamingrua,13:A 22:B,0.08018,0
+20,changing,streamingrua_stream_500ms_sooner,pursuit,13:A 21:B,0.05837,0
+20,changing,streamingrua_stream_500ms_sooner,rolling_mpc,13:A 21:B,0.0802,0
+20,changing,streamingrua_stream_500ms_sooner,streamingrua,13:A 21:B,0.0802,0
+20,changing,final_at_tick_21,pursuit,21:B,0.05837,0
+20,changing,final_at_tick_21,rolling_mpc,21:B,0.0802,0
+20,changing,final_at_tick_21,streamingrua,21:B,0.0802,0
+20,changing,word_end,pursuit,5:A 19:B,0.03186,1
+20,changing,word_end,rolling_mpc,5:A 19:B,0.0802,0
+20,changing,word_end,streamingrua,5:A 19:B,0.0802,0
+21,progressive,pursuit_stream,pursuit,13:A,0.36066,0
+21,progressive,pursuit_stream,rolling_mpc,13:A,0.3391,0
+21,progressive,pursuit_stream,streamingrua,13:A,0.3391,0
+21,progressive,mpc_stream,pursuit,13:A 26:C,0.26997,0
+21,progressive,mpc_stream,rolling_mpc,13:A 26:C,0.16564,0
+21,progressive,mpc_stream,streamingrua,13:A 26:C,0.16564,0
+21,progressive,streamingrua_stream,pursuit,13:A,0.36066,0
+21,progressive,streamingrua_stream,rolling_mpc,13:A,0.3391,0
+21,progressive,streamingrua_stream,streamingrua,13:A,0.3391,0
+21,progressive,pursuit_stream_500ms_sooner,pursuit,11:A,0.36066,0
+21,progressive,pursuit_stream_500ms_sooner,rolling_mpc,11:A,0.3391,0
+21,progressive,pursuit_stream_500ms_sooner,streamingrua,11:A,0.3391,0
+21,progressive,mpc_stream_500ms_sooner,pursuit,11:A 24:C,0.24058,0
+21,progressive,mpc_stream_500ms_sooner,rolling_mpc,11:A 24:C,0.10755,0
+21,progressive,mpc_stream_500ms_sooner,streamingrua,11:A 24:C,0.10755,0
+21,progressive,streamingrua_stream_500ms_sooner,pursuit,11:A,0.36066,0
+21,progressive,streamingrua_stream_500ms_sooner,rolling_mpc,11:A,0.3391,0
+21,progressive,streamingrua_stream_500ms_sooner,streamingrua,11:A,0.3391,0
+21,progressive,final_at_tick_21,pursuit,21:C,0.20042,0
+21,progressive,final_at_tick_21,rolling_mpc,21:C,0.02463,1
+21,progressive,final_at_tick_21,streamingrua,21:C,0.02463,1
+21,progressive,word_end,pursuit,5:A 21:C,0.20042,0
+21,progressive,word_end,rolling_mpc,5:A 21:C,0.02463,1
+21,progressive,word_end,streamingrua,5:A 21:C,0.02463,1
+22,progressive,pursuit_stream,pursuit,26:C,0.27598,0
+22,progressive,pursuit_stream,rolling_mpc,26:C,0.17439,0
+22,progressive,pursuit_stream,streamingrua,26:C,0.17439,0
+22,progressive,mpc_stream,pursuit,24:A,0.36552,0
+22,progressive,mpc_stream,rolling_mpc,24:A,0.34709,0
+22,progressive,mpc_stream,streamingrua,24:A,0.3471,0
+22,progressive,streamingrua_stream,pursuit,,0.36552,0
+22,progressive,streamingrua_stream,rolling_mpc,,0.34709,0
+22,progressive,streamingrua_stream,streamingrua,,0.3471,0
+22,progressive,pursuit_stream_500ms_sooner,pursuit,24:C,0.24617,0
+22,progressive,pursuit_stream_500ms_sooner,rolling_mpc,24:C,0.11597,0
+22,progressive,pursuit_stream_500ms_sooner,streamingrua,24:C,0.11598,0
+22,progressive,mpc_stream_500ms_sooner,pursuit,22:A,0.36552,0
+22,progressive,mpc_stream_500ms_sooner,rolling_mpc,22:A,0.34709,0
+22,progressive,mpc_stream_500ms_sooner,streamingrua,22:A,0.3471,0
+22,progressive,streamingrua_stream_500ms_sooner,pursuit,,0.36552,0
+22,progressive,streamingrua_stream_500ms_sooner,rolling_mpc,,0.34709,0
+22,progressive,streamingrua_stream_500ms_sooner,streamingrua,,0.3471,0
+22,progressive,final_at_tick_21,pursuit,21:C,0.23076,0
+22,progressive,final_at_tick_21,rolling_mpc,21:C,0.03071,1
+22,progressive,final_at_tick_21,streamingrua,21:C,0.04782,1
+22,progressive,word_end,pursuit,6:A 21:C,0.23076,0
+22,progressive,word_end,rolling_mpc,6:A 21:C,0.03071,1
+22,progressive,word_end,streamingrua,6:A 21:C,0.04782,1
+23,progressive,pursuit_stream,pursuit,19:A 26:B,0.14951,0
+23,progressive,pursuit_stream,rolling_mpc,19:A 26:B,0.13352,0
+23,progressive,pursuit_stream,streamingrua,19:A 26:B,0.13353,0
+23,progressive,mpc_stream,pursuit,24:A,0.24941,0
+23,progressive,mpc_stream,rolling_mpc,24:A,0.2416,0
+23,progressive,mpc_stream,streamingrua,24:A,0.24068,0
+23,progressive,streamingrua_stream,pursuit,19:A 26:B,0.14951,0
+23,progressive,streamingrua_stream,rolling_mpc,19:A 26:B,0.13352,0
+23,progressive,streamingrua_stream,streamingrua,19:A 26:B,0.13353,0
+23,progressive,pursuit_stream_500ms_sooner,pursuit,17:A 24:B,0.11285,0
+23,progressive,pursuit_stream_500ms_sooner,rolling_mpc,17:A 24:B,0.10705,0
+23,progressive,pursuit_stream_500ms_sooner,streamingrua,17:A 24:B,0.10705,0
+23,progressive,mpc_stream_500ms_sooner,pursuit,22:A,0.24941,0
+23,progressive,mpc_stream_500ms_sooner,rolling_mpc,22:A,0.2416,0
+23,progressive,mpc_stream_500ms_sooner,streamingrua,22:A,0.24068,0
+23,progressive,streamingrua_stream_500ms_sooner,pursuit,17:A 24:B,0.11285,0
+23,progressive,streamingrua_stream_500ms_sooner,rolling_mpc,17:A 24:B,0.10705,0
+23,progressive,streamingrua_stream_500ms_sooner,streamingrua,17:A 24:B,0.10705,0
+23,progressive,final_at_tick_21,pursuit,21:B,0.06623,0
+23,progressive,final_at_tick_21,rolling_mpc,21:B,0.07855,0
+23,progressive,final_at_tick_21,streamingrua,21:B,0.07855,0
+23,progressive,word_end,pursuit,5:A 20:B,0.053,0
+23,progressive,word_end,rolling_mpc,5:A 20:B,0.07855,0
+23,progressive,word_end,streamingrua,5:A 20:B,0.07855,0
+24,progressive,pursuit_stream,pursuit,26:C,0.27714,0
+24,progressive,pursuit_stream,rolling_mpc,26:C,0.17671,0
+24,progressive,pursuit_stream,streamingrua,26:C,0.17679,0
+24,progressive,mpc_stream,pursuit,19:A 25:C,0.2626,0
+24,progressive,mpc_stream,rolling_mpc,19:A 25:C,0.1475,0
+24,progressive,mpc_stream,streamingrua,19:A 25:C,0.14758,0
+24,progressive,streamingrua_stream,pursuit,30:C,0.33816,0
+24,progressive,streamingrua_stream,rolling_mpc,30:C,0.29289,0
+24,progressive,streamingrua_stream,streamingrua,30:C,0.29297,0
+24,progressive,pursuit_stream_500ms_sooner,pursuit,24:C,0.2487,0
+24,progressive,pursuit_stream_500ms_sooner,rolling_mpc,24:C,0.11834,0
+24,progressive,pursuit_stream_500ms_sooner,streamingrua,24:C,0.11842,0
+24,progressive,mpc_stream_500ms_sooner,pursuit,17:A 23:C,0.24167,0
+24,progressive,mpc_stream_500ms_sooner,rolling_mpc,17:A 23:C,0.08931,0
+24,progressive,mpc_stream_500ms_sooner,streamingrua,17:A 23:C,0.08977,0
+24,progressive,streamingrua_stream_500ms_sooner,pursuit,28:C,0.30765,0
+24,progressive,streamingrua_stream_500ms_sooner,rolling_mpc,28:C,0.23505,0
+24,progressive,streamingrua_stream_500ms_sooner,streamingrua,28:C,0.23512,0
+24,progressive,final_at_tick_21,pursuit,21:C,0.23418,0
+24,progressive,final_at_tick_21,rolling_mpc,21:C,0.03333,1
+24,progressive,final_at_tick_21,streamingrua,21:C,0.04208,1
+24,progressive,word_end,pursuit,5:A 20:C,0.23341,0
+24,progressive,word_end,rolling_mpc,5:A 20:C,0.02069,1
+24,progressive,word_end,streamingrua,5:A 20:C,0.03137,1
+25,progressive,pursuit_stream,pursuit,26:D,0.10694,0
+25,progressive,pursuit_stream,rolling_mpc,26:D,0.11112,0
+25,progressive,pursuit_stream,streamingrua,26:D,0.10982,0
+25,progressive,mpc_stream,pursuit,25:A,0.19244,0
+25,progressive,mpc_stream,rolling_mpc,25:A,0.19481,0
+25,progressive,mpc_stream,streamingrua,25:A,0.19406,0
+25,progressive,streamingrua_stream,pursuit,27:D,0.12001,0
+25,progressive,streamingrua_stream,rolling_mpc,27:D,0.1238,0
+25,progressive,streamingrua_stream,streamingrua,27:D,0.12264,0
+25,progressive,pursuit_stream_500ms_sooner,pursuit,24:D,0.08104,0
+25,progressive,pursuit_stream_500ms_sooner,rolling_mpc,24:D,0.08627,0
+25,progressive,pursuit_stream_500ms_sooner,streamingrua,24:D,0.0846,0
+25,progressive,mpc_stream_500ms_sooner,pursuit,23:A,0.19244,0
+25,progressive,mpc_stream_500ms_sooner,rolling_mpc,23:A,0.19481,0
+25,progressive,mpc_stream_500ms_sooner,streamingrua,23:A,0.19406,0
+25,progressive,streamingrua_stream_500ms_sooner,pursuit,24:D,0.08104,0
+25,progressive,streamingrua_stream_500ms_sooner,rolling_mpc,24:D,0.08627,0
+25,progressive,streamingrua_stream_500ms_sooner,streamingrua,24:D,0.0846,0
+25,progressive,final_at_tick_21,pursuit,21:D,0.04326,1
+25,progressive,final_at_tick_21,rolling_mpc,21:D,0.04647,1
+25,progressive,final_at_tick_21,streamingrua,21:D,0.08304,0
+25,progressive,word_end,pursuit,6:A 20:D,0.03114,1
+25,progressive,word_end,rolling_mpc,6:A 20:D,0.03403,1
+25,progressive,word_end,streamingrua,6:A 20:D,0.08304,0
+26,repeated,pursuit_stream,pursuit,24:D 29:B,0.24938,0
+26,repeated,pursuit_stream,rolling_mpc,24:D 29:B,0.24752,0
+26,repeated,pursuit_stream,streamingrua,24:D 29:B,0.2361,0
+26,repeated,mpc_stream,pursuit,24:A 29:B,0.19151,0
+26,repeated,mpc_stream,rolling_mpc,24:A 29:B,0.18121,0
+26,repeated,mpc_stream,streamingrua,24:A 29:B,0.18121,0
+26,repeated,streamingrua_stream,pursuit,19:D 26:B,0.23584,0
+26,repeated,streamingrua_stream,rolling_mpc,19:D 26:B,0.23528,0
+26,repeated,streamingrua_stream,streamingrua,19:D 26:B,0.15654,0
+26,repeated,pursuit_stream_500ms_sooner,pursuit,22:D 27:B,0.22401,0
+26,repeated,pursuit_stream_500ms_sooner,rolling_mpc,22:D 27:B,0.23533,0
+26,repeated,pursuit_stream_500ms_sooner,streamingrua,22:D 27:B,0.18305,0
+26,repeated,mpc_stream_500ms_sooner,pursuit,22:A 27:B,0.15947,0
+26,repeated,mpc_stream_500ms_sooner,rolling_mpc,22:A 27:B,0.1547,0
+26,repeated,mpc_stream_500ms_sooner,streamingrua,22:A 27:B,0.1547,0
+26,repeated,streamingrua_stream_500ms_sooner,pursuit,17:D 24:B,0.20906,0
+26,repeated,streamingrua_stream_500ms_sooner,rolling_mpc,17:D 24:B,0.18227,0
+26,repeated,streamingrua_stream_500ms_sooner,streamingrua,17:D 24:B,0.18226,0
+26,repeated,final_at_tick_21,pursuit,21:B,0.0742,0
+26,repeated,final_at_tick_21,rolling_mpc,21:B,0.10283,0
+26,repeated,final_at_tick_21,streamingrua,21:B,0.02417,1
+26,repeated,word_end,pursuit,5:A 14:D 21:B,0.169,0
+26,repeated,word_end,rolling_mpc,5:A 14:D 21:B,0.10285,0
+26,repeated,word_end,streamingrua,5:A 14:D 21:B,0.10283,0
+27,repeated,pursuit_stream,pursuit,13:A 19:D 27:B,0.26451,0
+27,repeated,pursuit_stream,rolling_mpc,13:A 19:D 27:B,0.1829,0
+27,repeated,pursuit_stream,streamingrua,13:A 19:D 27:B,0.18292,0
+27,repeated,mpc_stream,pursuit,19:D 26:B,0.2363,0
+27,repeated,mpc_stream,rolling_mpc,19:D 26:B,0.15639,0
+27,repeated,mpc_stream,streamingrua,19:D 26:B,0.15641,0
+27,repeated,streamingrua_stream,pursuit,19:D 26:B,0.2363,0
+27,repeated,streamingrua_stream,rolling_mpc,19:D 26:B,0.15639,0
+27,repeated,streamingrua_stream,streamingrua,19:D 26:B,0.15641,0
+27,repeated,pursuit_stream_500ms_sooner,pursuit,11:A 17:D 25:B,0.23441,0
+27,repeated,pursuit_stream_500ms_sooner,rolling_mpc,11:A 17:D 25:B,0.1865,0
+27,repeated,pursuit_stream_500ms_sooner,streamingrua,11:A 17:D 25:B,0.18651,0
+27,repeated,mpc_stream_500ms_sooner,pursuit,17:D 24:B,0.20713,0
+27,repeated,mpc_stream_500ms_sooner,rolling_mpc,17:D 24:B,0.16,0
+27,repeated,mpc_stream_500ms_sooner,streamingrua,17:D 24:B,0.16,0
+27,repeated,streamingrua_stream_500ms_sooner,pursuit,17:D 24:B,0.20713,0
+27,repeated,streamingrua_stream_500ms_sooner,rolling_mpc,17:D 24:B,0.16,0
+27,repeated,streamingrua_stream_500ms_sooner,streamingrua,17:D 24:B,0.16,0
+27,repeated,final_at_tick_21,pursuit,21:B,0.07141,0
+27,repeated,final_at_tick_21,rolling_mpc,21:B,0.02395,1
+27,repeated,final_at_tick_21,streamingrua,21:B,0.02395,1
+27,repeated,word_end,pursuit,5:A 14:D 21:B,0.1669,0
+27,repeated,word_end,rolling_mpc,5:A 14:D 21:B,0.08052,0
+27,repeated,word_end,streamingrua,5:A 14:D 21:B,0.0805,0
+28,repeated,pursuit_stream,pursuit,25:B,0.29251,0
+28,repeated,pursuit_stream,rolling_mpc,25:B,0.30424,0
+28,repeated,pursuit_stream,streamingrua,25:B,0.30424,0
+28,repeated,mpc_stream,pursuit,23:B 26:D,0.15364,0
+28,repeated,mpc_stream,rolling_mpc,23:B 26:D,0.17146,0
+28,repeated,mpc_stream,streamingrua,23:B 26:D,0.17219,0
+28,repeated,streamingrua_stream,pursuit,18:A,0.19588,0
+28,repeated,streamingrua_stream,rolling_mpc,18:A,0.19483,0
+28,repeated,streamingrua_stream,streamingrua,18:A,0.19483,0
+28,repeated,pursuit_stream_500ms_sooner,pursuit,23:B,0.3242,0
+28,repeated,pursuit_stream_500ms_sooner,rolling_mpc,23:B,0.34457,0
+28,repeated,pursuit_stream_500ms_sooner,streamingrua,23:B,0.34527,0
+28,repeated,mpc_stream_500ms_sooner,pursuit,21:B 24:D,0.12725,0
+28,repeated,mpc_stream_500ms_sooner,rolling_mpc,21:B 24:D,0.16939,0
+28,repeated,mpc_stream_500ms_sooner,streamingrua,21:B 24:D,0.17012,0
+28,repeated,streamingrua_stream_500ms_sooner,pursuit,16:A,0.19588,0
+28,repeated,streamingrua_stream_500ms_sooner,rolling_mpc,16:A,0.19483,0
+28,repeated,streamingrua_stream_500ms_sooner,streamingrua,16:A,0.19483,0
+28,repeated,final_at_tick_21,pursuit,21:D,0.0478,1
+28,repeated,final_at_tick_21,rolling_mpc,21:D,0.09054,0
+28,repeated,final_at_tick_21,streamingrua,21:D,0.09126,0
+28,repeated,word_end,pursuit,6:A 15:B 20:D,0.10062,0
+28,repeated,word_end,rolling_mpc,6:A 15:B 20:D,0.09126,0
+28,repeated,word_end,streamingrua,6:A 15:B 20:D,0.09126,0
+29,repeated,pursuit_stream,pursuit,27:B,0.15703,0
+29,repeated,pursuit_stream,rolling_mpc,27:B,0.14436,0
+29,repeated,pursuit_stream,streamingrua,27:B,0.14436,0
+29,repeated,mpc_stream,pursuit,25:A,0.24111,0
+29,repeated,mpc_stream,rolling_mpc,25:A,0.23288,0
+29,repeated,mpc_stream,streamingrua,25:A,0.23288,0
+29,repeated,streamingrua_stream,pursuit,24:D 28:B,0.21716,0
+29,repeated,streamingrua_stream,rolling_mpc,24:D 28:B,0.20924,0
+29,repeated,streamingrua_stream,streamingrua,24:D 28:B,0.20924,0
+29,repeated,pursuit_stream_500ms_sooner,pursuit,25:B,0.12256,0
+29,repeated,pursuit_stream_500ms_sooner,rolling_mpc,25:B,0.11787,0
+29,repeated,pursuit_stream_500ms_sooner,streamingrua,25:B,0.11787,0
+29,repeated,mpc_stream_500ms_sooner,pursuit,23:A,0.24111,0
+29,repeated,mpc_stream_500ms_sooner,rolling_mpc,23:A,0.23288,0
+29,repeated,mpc_stream_500ms_sooner,streamingrua,23:A,0.23288,0
+29,repeated,streamingrua_stream_500ms_sooner,pursuit,22:D 26:B,0.18647,0
+29,repeated,streamingrua_stream_500ms_sooner,rolling_mpc,22:D 26:B,0.1562,0
+29,repeated,streamingrua_stream_500ms_sooner,streamingrua,22:D 26:B,0.1562,0
+29,repeated,final_at_tick_21,pursuit,21:B,0.06415,0
+29,repeated,final_at_tick_21,rolling_mpc,21:B,0.02377,1
+29,repeated,final_at_tick_21,streamingrua,21:B,0.02377,1
+29,repeated,word_end,pursuit,6:A 15:D 21:B,0.14527,0
+29,repeated,word_end,rolling_mpc,6:A 15:D 21:B,0.07965,0
+29,repeated,word_end,streamingrua,6:A 15:D 21:B,0.07963,0
+30,none,pursuit_stream,pursuit,15:A,0.00134,1
+30,none,pursuit_stream,rolling_mpc,15:A,0.01813,1
+30,none,pursuit_stream,streamingrua,15:A,0.01813,1
+30,none,mpc_stream,pursuit,17:A,0.00134,1
+30,none,mpc_stream,rolling_mpc,17:A,0.01813,1
+30,none,mpc_stream,streamingrua,17:A,0.01813,1
+30,none,streamingrua_stream,pursuit,15:A,0.00134,1
+30,none,streamingrua_stream,rolling_mpc,15:A,0.01813,1
+30,none,streamingrua_stream,streamingrua,15:A,0.01813,1
+30,none,pursuit_stream_500ms_sooner,pursuit,14:A,0.00134,1
+30,none,pursuit_stream_500ms_sooner,rolling_mpc,14:A,0.01813,1
+30,none,pursuit_stream_500ms_sooner,streamingrua,14:A,0.01813,1
+30,none,mpc_stream_500ms_sooner,pursuit,15:A,0.00134,1
+30,none,mpc_stream_500ms_sooner,rolling_mpc,15:A,0.01813,1
+30,none,mpc_stream_500ms_sooner,streamingrua,15:A,0.01813,1
+30,none,streamingrua_stream_500ms_sooner,pursuit,13:A,0.00134,1
+30,none,streamingrua_stream_500ms_sooner,rolling_mpc,13:A,0.01813,1
+30,none,streamingrua_stream_500ms_sooner,streamingrua,13:A,0.01813,1
+30,none,final_at_tick_21,pursuit,21:A,0.00134,1
+30,none,final_at_tick_21,rolling_mpc,21:A,0.01813,1
+30,none,final_at_tick_21,streamingrua,21:A,0.01813,1
+30,none,word_end,pursuit,5:A,0.00134,1
+30,none,word_end,rolling_mpc,5:A,0.01813,1
+30,none,word_end,streamingrua,5:A,0.01813,1
+31,none,pursuit_stream,pursuit,19:A,0.0018,1
+31,none,pursuit_stream,rolling_mpc,19:A,0.02497,1
+31,none,pursuit_stream,streamingrua,19:A,0.02497,1
+31,none,mpc_stream,pursuit,15:A,0.0018,1
+31,none,mpc_stream,rolling_mpc,15:A,0.02497,1
+31,none,mpc_stream,streamingrua,15:A,0.02497,1
+31,none,streamingrua_stream,pursuit,19:A,0.0018,1
+31,none,streamingrua_stream,rolling_mpc,19:A,0.02497,1
+31,none,streamingrua_stream,streamingrua,19:A,0.02497,1
+31,none,pursuit_stream_500ms_sooner,pursuit,17:A,0.0018,1
+31,none,pursuit_stream_500ms_sooner,rolling_mpc,17:A,0.02497,1
+31,none,pursuit_stream_500ms_sooner,streamingrua,17:A,0.02497,1
+31,none,mpc_stream_500ms_sooner,pursuit,13:A,0.0018,1
+31,none,mpc_stream_500ms_sooner,rolling_mpc,13:A,0.02497,1
+31,none,mpc_stream_500ms_sooner,streamingrua,13:A,0.02497,1
+31,none,streamingrua_stream_500ms_sooner,pursuit,17:A,0.0018,1
+31,none,streamingrua_stream_500ms_sooner,rolling_mpc,17:A,0.02497,1
+31,none,streamingrua_stream_500ms_sooner,streamingrua,17:A,0.02497,1
+31,none,final_at_tick_21,pursuit,21:A,0.0018,1
+31,none,final_at_tick_21,rolling_mpc,21:A,0.02497,1
+31,none,final_at_tick_21,streamingrua,21:A,0.02497,1
+31,none,word_end,pursuit,6:A,0.0018,1
+31,none,word_end,rolling_mpc,6:A,0.02497,1
+31,none,word_end,streamingrua,6:A,0.02497,1
+32,changing,pursuit_stream,pursuit,14:A 22:C,0.20107,0
+32,changing,pursuit_stream,rolling_mpc,14:A 22:C,0.04903,1
+32,changing,pursuit_stream,streamingrua,14:A 22:C,0.04666,1
+32,changing,mpc_stream,pursuit,21:A,0.35151,0
+32,changing,mpc_stream,rolling_mpc,21:A,0.33897,0
+32,changing,mpc_stream,streamingrua,21:A,0.33702,0
+32,changing,streamingrua_stream,pursuit,25:C,0.24384,0
+32,changing,streamingrua_stream,rolling_mpc,25:C,0.13641,0
+32,changing,streamingrua_stream,streamingrua,25:C,0.1342,0
+32,changing,pursuit_stream_500ms_sooner,pursuit,12:A 21:C,0.18801,0
+32,changing,pursuit_stream_500ms_sooner,rolling_mpc,12:A 21:C,0.02269,1
+32,changing,pursuit_stream_500ms_sooner,streamingrua,12:A 21:C,0.02033,1
+32,changing,mpc_stream_500ms_sooner,pursuit,19:A,0.35151,0
+32,changing,mpc_stream_500ms_sooner,rolling_mpc,19:A,0.33897,0
+32,changing,mpc_stream_500ms_sooner,streamingrua,19:A,0.33702,0
+32,changing,streamingrua_stream_500ms_sooner,pursuit,23:C,0.21469,0
+32,changing,streamingrua_stream_500ms_sooner,rolling_mpc,23:C,0.0782,0
+32,changing,streamingrua_stream_500ms_sooner,streamingrua,23:C,0.07593,0
+32,changing,final_at_tick_21,pursuit,21:C,0.18801,0
+32,changing,final_at_tick_21,rolling_mpc,21:C,0.02269,1
+32,changing,final_at_tick_21,streamingrua,21:C,0.02033,1
+32,changing,word_end,pursuit,5:A 17:C,0.13585,0
+32,changing,word_end,rolling_mpc,5:A 17:C,0.02033,1
+32,changing,word_end,streamingrua,5:A 17:C,0.02033,1
+33,changing,pursuit_stream,pursuit,14:A 22:C,0.22369,0
+33,changing,pursuit_stream,rolling_mpc,14:A 22:C,0.06264,0
+33,changing,pursuit_stream,streamingrua,14:A 22:C,0.06659,0
+33,changing,mpc_stream,pursuit,14:A 22:C,0.22369,0
+33,changing,mpc_stream,rolling_mpc,14:A 22:C,0.06264,0
+33,changing,mpc_stream,streamingrua,14:A 22:C,0.06659,0
+33,changing,streamingrua_stream,pursuit,20:A 24:C,0.24925,0
+33,changing,streamingrua_stream,rolling_mpc,20:A 24:C,0.11529,0
+33,changing,streamingrua_stream,streamingrua,20:A 24:C,0.11899,0
+33,changing,pursuit_stream_500ms_sooner,pursuit,13:A 20:C,0.19767,0
+33,changing,pursuit_stream_500ms_sooner,rolling_mpc,13:A 20:C,0.02407,1
+33,changing,pursuit_stream_500ms_sooner,streamingrua,13:A 20:C,0.02505,1
+33,changing,mpc_stream_500ms_sooner,pursuit,12:A 20:C,0.19767,0
+33,changing,mpc_stream_500ms_sooner,rolling_mpc,12:A 20:C,0.02407,1
+33,changing,mpc_stream_500ms_sooner,streamingrua,12:A 20:C,0.02505,1
+33,changing,streamingrua_stream_500ms_sooner,pursuit,18:A 22:C,0.22369,0
+33,changing,streamingrua_stream_500ms_sooner,rolling_mpc,18:A 22:C,0.06264,0
+33,changing,streamingrua_stream_500ms_sooner,streamingrua,18:A 22:C,0.06659,0
+33,changing,final_at_tick_21,pursuit,21:C,0.2107,0
+33,changing,final_at_tick_21,rolling_mpc,21:C,0.0363,1
+33,changing,final_at_tick_21,streamingrua,21:C,0.04049,1
+33,changing,word_end,pursuit,5:A 17:C,0.15806,0
+33,changing,word_end,rolling_mpc,5:A 17:C,0.02127,1
+33,changing,word_end,streamingrua,5:A 17:C,0.02238,1
+34,changing,pursuit_stream,pursuit,14:A,0.24661,0
+34,changing,pursuit_stream,rolling_mpc,14:A,0.23431,0
+34,changing,pursuit_stream,streamingrua,14:A,0.23629,0
+34,changing,mpc_stream,pursuit,15:A 24:B,0.10565,0
+34,changing,mpc_stream,rolling_mpc,15:A 24:B,0.0978,0
+34,changing,mpc_stream,streamingrua,15:A 24:B,0.09779,0
+34,changing,streamingrua_stream,pursuit,21:A,0.24661,0
+34,changing,streamingrua_stream,rolling_mpc,21:A,0.23431,0
+34,changing,streamingrua_stream,streamingrua,21:A,0.23629,0
+34,changing,pursuit_stream_500ms_sooner,pursuit,12:A,0.24661,0
+34,changing,pursuit_stream_500ms_sooner,rolling_mpc,12:A,0.23431,0
+34,changing,pursuit_stream_500ms_sooner,streamingrua,12:A,0.23629,0
+34,changing,mpc_stream_500ms_sooner,pursuit,13:A 22:B,0.07274,0
+34,changing,mpc_stream_500ms_sooner,rolling_mpc,13:A 22:B,0.07455,0
+34,changing,mpc_stream_500ms_sooner,streamingrua,13:A 22:B,0.0509,0
+34,changing,streamingrua_stream_500ms_sooner,pursuit,19:A,0.24661,0
+34,changing,streamingrua_stream_500ms_sooner,rolling_mpc,19:A,0.23431,0
+34,changing,streamingrua_stream_500ms_sooner,streamingrua,19:A,0.23629,0
+34,changing,final_at_tick_21,pursuit,21:B,0.05725,0
+34,changing,final_at_tick_21,rolling_mpc,21:B,0.07456,0
+34,changing,final_at_tick_21,streamingrua,21:B,0.02444,1
+34,changing,word_end,pursuit,6:A 18:B,0.01573,1
+34,changing,word_end,rolling_mpc,6:A 18:B,0.07456,0
+34,changing,word_end,streamingrua,6:A 18:B,0.02444,1
+35,changing,pursuit_stream,pursuit,13:A 23:C,0.24322,0
+35,changing,pursuit_stream,rolling_mpc,13:A 23:C,0.09668,0
+35,changing,pursuit_stream,streamingrua,13:A 23:C,0.09736,0
+35,changing,mpc_stream,pursuit,13:A 27:C,0.30196,0
+35,changing,mpc_stream,rolling_mpc,13:A 27:C,0.21457,0
+35,changing,mpc_stream,streamingrua,13:A 27:C,0.21457,0
+35,changing,streamingrua_stream,pursuit,21:A 23:C,0.24322,0
+35,changing,streamingrua_stream,rolling_mpc,21:A 23:C,0.09668,0
+35,changing,streamingrua_stream,streamingrua,21:A 23:C,0.09736,0
+35,changing,pursuit_stream_500ms_sooner,pursuit,11:A 21:C,0.23201,0
+35,changing,pursuit_stream_500ms_sooner,rolling_mpc,11:A 21:C,0.03821,1
+35,changing,pursuit_stream_500ms_sooner,streamingrua,11:A 21:C,0.05185,0
+35,changing,mpc_stream_500ms_sooner,pursuit,11:A 25:C,0.27074,0
+35,changing,mpc_stream_500ms_sooner,rolling_mpc,11:A 25:C,0.15596,0
+35,changing,mpc_stream_500ms_sooner,streamingrua,11:A 25:C,0.15596,0
+35,changing,streamingrua_stream_500ms_sooner,pursuit,19:A 21:C,0.23201,0
+35,changing,streamingrua_stream_500ms_sooner,rolling_mpc,19:A 21:C,0.03821,1
+35,changing,streamingrua_stream_500ms_sooner,streamingrua,19:A 21:C,0.05185,0
+35,changing,final_at_tick_21,pursuit,21:C,0.23201,0
+35,changing,final_at_tick_21,rolling_mpc,21:C,0.03821,1
+35,changing,final_at_tick_21,streamingrua,21:C,0.05185,0
+35,changing,word_end,pursuit,5:A 18:C,0.22201,0
+35,changing,word_end,rolling_mpc,5:A 18:C,0.02478,1
+35,changing,word_end,streamingrua,5:A 18:C,0.02478,1
+36,changing,pursuit_stream,pursuit,22:A,0.24724,0
+36,changing,pursuit_stream,rolling_mpc,22:A,0.23497,0
+36,changing,pursuit_stream,streamingrua,22:A,0.23681,0
+36,changing,mpc_stream,pursuit,25:B,0.12307,0
+36,changing,mpc_stream,rolling_mpc,25:B,0.10958,0
+36,changing,mpc_stream,streamingrua,25:B,0.10957,0
+36,changing,streamingrua_stream,pursuit,14:A 22:B,0.0738,0
+36,changing,streamingrua_stream,rolling_mpc,14:A 22:B,0.06987,0
+36,changing,streamingrua_stream,streamingrua,14:A 22:B,0.0505,0
+36,changing,pursuit_stream_500ms_sooner,pursuit,20:A,0.24724,0
+36,changing,pursuit_stream_500ms_sooner,rolling_mpc,20:A,0.23497,0
+36,changing,pursuit_stream_500ms_sooner,streamingrua,20:A,0.23681,0
+36,changing,mpc_stream_500ms_sooner,pursuit,23:B,0.08921,0
+36,changing,mpc_stream_500ms_sooner,rolling_mpc,23:B,0.08311,0
+36,changing,mpc_stream_500ms_sooner,streamingrua,23:B,0.07698,0
+36,changing,streamingrua_stream_500ms_sooner,pursuit,13:A 20:B,0.04272,1
+36,changing,streamingrua_stream_500ms_sooner,rolling_mpc,13:A 20:B,0.06314,0
+36,changing,streamingrua_stream_500ms_sooner,streamingrua,13:A 20:B,0.02402,1
+36,changing,final_at_tick_21,pursuit,21:B,0.0584,0
+36,changing,final_at_tick_21,rolling_mpc,21:B,0.06314,0
+36,changing,final_at_tick_21,streamingrua,21:B,0.02402,1
+36,changing,word_end,pursuit,5:A 17:B,0.00208,1
+36,changing,word_end,rolling_mpc,5:A 17:B,0.02402,1
+36,changing,word_end,streamingrua,5:A 17:B,0.02402,1
+37,progressive,pursuit_stream,pursuit,,0.37226,0
+37,progressive,pursuit_stream,rolling_mpc,,0.35287,0
+37,progressive,pursuit_stream,streamingrua,,0.35286,0
+37,progressive,mpc_stream,pursuit,,0.37226,0
+37,progressive,mpc_stream,rolling_mpc,,0.35287,0
+37,progressive,mpc_stream,streamingrua,,0.35286,0
+37,progressive,streamingrua_stream,pursuit,,0.37226,0
+37,progressive,streamingrua_stream,rolling_mpc,,0.35287,0
+37,progressive,streamingrua_stream,streamingrua,,0.35286,0
+37,progressive,pursuit_stream_500ms_sooner,pursuit,,0.37226,0
+37,progressive,pursuit_stream_500ms_sooner,rolling_mpc,,0.35287,0
+37,progressive,pursuit_stream_500ms_sooner,streamingrua,,0.35286,0
+37,progressive,mpc_stream_500ms_sooner,pursuit,,0.37226,0
+37,progressive,mpc_stream_500ms_sooner,rolling_mpc,,0.35287,0
+37,progressive,mpc_stream_500ms_sooner,streamingrua,,0.35286,0
+37,progressive,streamingrua_stream_500ms_sooner,pursuit,,0.37226,0
+37,progressive,streamingrua_stream_500ms_sooner,rolling_mpc,,0.35287,0
+37,progressive,streamingrua_stream_500ms_sooner,streamingrua,,0.35286,0
+37,progressive,final_at_tick_21,pursuit,21:C,0.24762,0
+37,progressive,final_at_tick_21,rolling_mpc,21:C,0.04914,1
+37,progressive,final_at_tick_21,streamingrua,21:C,0.04966,1
+37,progressive,word_end,pursuit,5:A 21:C,0.24762,0
+37,progressive,word_end,rolling_mpc,5:A 21:C,0.04914,1
+37,progressive,word_end,streamingrua,5:A 21:C,0.04966,1
+38,progressive,pursuit_stream,pursuit,14:A,0.25275,0
+38,progressive,pursuit_stream,rolling_mpc,14:A,0.24555,0
+38,progressive,pursuit_stream,streamingrua,14:A,0.24555,0
+38,progressive,mpc_stream,pursuit,12:A,0.25275,0
+38,progressive,mpc_stream,rolling_mpc,12:A,0.24555,0
+38,progressive,mpc_stream,streamingrua,12:A,0.24555,0
+38,progressive,streamingrua_stream,pursuit,13:A 25:B,0.13734,0
+38,progressive,streamingrua_stream,rolling_mpc,13:A 25:B,0.13443,0
+38,progressive,streamingrua_stream,streamingrua,13:A 25:B,0.13012,0
+38,progressive,pursuit_stream_500ms_sooner,pursuit,12:A,0.25275,0
+38,progressive,pursuit_stream_500ms_sooner,rolling_mpc,12:A,0.24555,0
+38,progressive,pursuit_stream_500ms_sooner,streamingrua,12:A,0.24555,0
+38,progressive,mpc_stream_500ms_sooner,pursuit,10:A,0.25275,0
+38,progressive,mpc_stream_500ms_sooner,rolling_mpc,10:A,0.24555,0
+38,progressive,mpc_stream_500ms_sooner,streamingrua,10:A,0.24555,0
+38,progressive,streamingrua_stream_500ms_sooner,pursuit,11:A 23:B,0.10846,0
+38,progressive,streamingrua_stream_500ms_sooner,rolling_mpc,11:A 23:B,0.10793,0
+38,progressive,streamingrua_stream_500ms_sooner,streamingrua,11:A 23:B,0.07712,0
+38,progressive,final_at_tick_21,pursuit,21:B,0.08067,0
+38,progressive,final_at_tick_21,rolling_mpc,21:B,0.10338,0
+38,progressive,final_at_tick_21,streamingrua,21:B,0.02422,1
+38,progressive,word_end,pursuit,5:A 20:B,0.06752,0
+38,progressive,word_end,rolling_mpc,5:A 20:B,0.10345,0
+38,progressive,word_end,streamingrua,5:A 20:B,0.02422,1
+39,progressive,pursuit_stream,pursuit,,0.23842,0
+39,progressive,pursuit_stream,rolling_mpc,,0.23141,0
+39,progressive,pursuit_stream,streamingrua,,0.2295,0
+39,progressive,mpc_stream,pursuit,,0.23842,0
+39,progressive,mpc_stream,rolling_mpc,,0.23141,0
+39,progressive,mpc_stream,streamingrua,,0.2295,0
+39,progressive,streamingrua_stream,pursuit,24:A 26:B,0.13551,0
+39,progressive,streamingrua_stream,rolling_mpc,24:A 26:B,0.13016,0
+39,progressive,streamingrua_stream,streamingrua,24:A 26:B,0.13016,0
+39,progressive,pursuit_stream_500ms_sooner,pursuit,,0.23842,0
+39,progressive,pursuit_stream_500ms_sooner,rolling_mpc,,0.23141,0
+39,progressive,pursuit_stream_500ms_sooner,streamingrua,,0.2295,0
+39,progressive,mpc_stream_500ms_sooner,pursuit,,0.23842,0
+39,progressive,mpc_stream_500ms_sooner,rolling_mpc,,0.23141,0
+39,progressive,mpc_stream_500ms_sooner,streamingrua,,0.2295,0
+39,progressive,streamingrua_stream_500ms_sooner,pursuit,22:A 24:B,0.10405,0
+39,progressive,streamingrua_stream_500ms_sooner,rolling_mpc,22:A 24:B,0.10366,0
+39,progressive,streamingrua_stream_500ms_sooner,streamingrua,22:A 24:B,0.10321,0
+39,progressive,final_at_tick_21,pursuit,21:B,0.06332,0
+39,progressive,final_at_tick_21,rolling_mpc,21:B,0.07266,0
+39,progressive,final_at_tick_21,streamingrua,21:B,0.02381,1
+39,progressive,word_end,pursuit,5:A 21:B,0.06332,0
+39,progressive,word_end,rolling_mpc,5:A 21:B,0.07266,0
+39,progressive,word_end,streamingrua,5:A 21:B,0.02381,1
+40,progressive,pursuit_stream,pursuit,,0.25416,0
+40,progressive,pursuit_stream,rolling_mpc,,0.2465,0
+40,progressive,pursuit_stream,streamingrua,,0.24451,0
+40,progressive,mpc_stream,pursuit,25:B,0.13184,0
+40,progressive,mpc_stream,rolling_mpc,25:B,0.12169,0
+40,progressive,mpc_stream,streamingrua,25:B,0.1217,0
+40,progressive,streamingrua_stream,pursuit,24:A 26:B,0.14898,0
+40,progressive,streamingrua_stream,rolling_mpc,24:A 26:B,0.13492,0
+40,progressive,streamingrua_stream,streamingrua,24:A 26:B,0.13493,0
+40,progressive,pursuit_stream_500ms_sooner,pursuit,,0.25416,0
+40,progressive,pursuit_stream_500ms_sooner,rolling_mpc,,0.2465,0
+40,progressive,pursuit_stream_500ms_sooner,streamingrua,,0.24451,0
+40,progressive,mpc_stream_500ms_sooner,pursuit,23:B,0.099,0
+40,progressive,mpc_stream_500ms_sooner,rolling_mpc,23:B,0.09522,0
+40,progressive,mpc_stream_500ms_sooner,streamingrua,23:B,0.07736,0
+40,progressive,streamingrua_stream_500ms_sooner,pursuit,22:A 24:B,0.11502,0
+40,progressive,streamingrua_stream_500ms_sooner,rolling_mpc,22:A 24:B,0.10846,0
+40,progressive,streamingrua_stream_500ms_sooner,streamingrua,22:A 24:B,0.10385,0
+40,progressive,final_at_tick_21,pursuit,21:B,0.06837,0
+40,progressive,final_at_tick_21,rolling_mpc,21:B,0.08442,0
+40,progressive,final_at_tick_21,streamingrua,21:B,0.02441,1
+40,progressive,word_end,pursuit,5:A 21:B,0.06837,0
+40,progressive,word_end,rolling_mpc,5:A 21:B,0.08442,0
+40,progressive,word_end,streamingrua,5:A 21:B,0.02441,1
+41,progressive,pursuit_stream,pursuit,24:D,0.07533,0
+41,progressive,pursuit_stream,rolling_mpc,24:D,0.07881,0
+41,progressive,pursuit_stream,streamingrua,24:D,0.07881,0
+41,progressive,mpc_stream,pursuit,24:A 26:D,0.10125,0
+41,progressive,mpc_stream,rolling_mpc,24:A 26:D,0.10401,0
+41,progressive,mpc_stream,streamingrua,24:A 26:D,0.10401,0
+41,progressive,streamingrua_stream,pursuit,23:A,0.18461,0
+41,progressive,streamingrua_stream,rolling_mpc,23:A,0.18622,0
+41,progressive,streamingrua_stream,streamingrua,23:A,0.18622,0
+41,progressive,pursuit_stream_500ms_sooner,pursuit,22:D,0.04991,1
+41,progressive,pursuit_stream_500ms_sooner,rolling_mpc,22:D,0.05359,0
+41,progressive,pursuit_stream_500ms_sooner,streamingrua,22:D,0.05359,0
+41,progressive,mpc_stream_500ms_sooner,pursuit,22:A 24:D,0.07533,0
+41,progressive,mpc_stream_500ms_sooner,rolling_mpc,22:A 24:D,0.07881,0
+41,progressive,mpc_stream_500ms_sooner,streamingrua,22:A 24:D,0.07881,0
+41,progressive,streamingrua_stream_500ms_sooner,pursuit,22:A,0.18461,0
+41,progressive,streamingrua_stream_500ms_sooner,rolling_mpc,22:A,0.18622,0
+41,progressive,streamingrua_stream_500ms_sooner,streamingrua,22:A,0.18622,0
+41,progressive,final_at_tick_21,pursuit,21:D,0.0375,1
+41,progressive,final_at_tick_21,rolling_mpc,21:D,0.03361,1
+41,progressive,final_at_tick_21,streamingrua,21:D,0.03361,1
+41,progressive,word_end,pursuit,5:A 21:D,0.0375,1
+41,progressive,word_end,rolling_mpc,5:A 21:D,0.03361,1
+41,progressive,word_end,streamingrua,5:A 21:D,0.03361,1
+42,repeated,pursuit_stream,pursuit,19:B 25:D,0.17568,0
+42,repeated,pursuit_stream,rolling_mpc,19:B 25:D,0.19092,0
+42,repeated,pursuit_stream,streamingrua,19:B 25:D,0.19149,0
+42,repeated,mpc_stream,pursuit,24:A 28:D,0.13534,0
+42,repeated,mpc_stream,rolling_mpc,24:A 28:D,0.13595,0
+42,repeated,mpc_stream,streamingrua,24:A 28:D,0.13595,0
+42,repeated,streamingrua_stream,pursuit,19:B 25:D,0.17568,0
+42,repeated,streamingrua_stream,rolling_mpc,19:B 25:D,0.19092,0
+42,repeated,streamingrua_stream,streamingrua,19:B 25:D,0.19149,0
+42,repeated,pursuit_stream_500ms_sooner,pursuit,17:B 23:D,0.14951,0
+42,repeated,pursuit_stream_500ms_sooner,rolling_mpc,17:B 23:D,0.1383,0
+42,repeated,pursuit_stream_500ms_sooner,streamingrua,17:B 23:D,0.13823,0
+42,repeated,mpc_stream_500ms_sooner,pursuit,22:A 26:D,0.10894,0
+42,repeated,mpc_stream_500ms_sooner,rolling_mpc,22:A 26:D,0.10969,0
+42,repeated,mpc_stream_500ms_sooner,streamingrua,22:A 26:D,0.10969,0
+42,repeated,streamingrua_stream_500ms_sooner,pursuit,17:B 23:D,0.14951,0
+42,repeated,streamingrua_stream_500ms_sooner,rolling_mpc,17:B 23:D,0.1383,0
+42,repeated,streamingrua_stream_500ms_sooner,streamingrua,17:B 23:D,0.13823,0
+42,repeated,final_at_tick_21,pursuit,21:D,0.04375,1
+42,repeated,final_at_tick_21,rolling_mpc,21:D,0.08536,0
+42,repeated,final_at_tick_21,streamingrua,21:D,0.08592,0
+42,repeated,word_end,pursuit,5:A 15:B 21:D,0.12256,0
+42,repeated,word_end,rolling_mpc,5:A 15:B 21:D,0.08602,0
+42,repeated,word_end,streamingrua,5:A 15:B 21:D,0.08592,0
+43,repeated,pursuit_stream,pursuit,23:D,0.35664,0
+43,repeated,pursuit_stream,rolling_mpc,23:D,0.32907,0
+43,repeated,pursuit_stream,streamingrua,23:D,0.32901,0
+43,repeated,mpc_stream,pursuit,23:A,0.25703,0
+43,repeated,mpc_stream,rolling_mpc,23:A,0.24907,0
+43,repeated,mpc_stream,streamingrua,23:A,0.24907,0
+43,repeated,streamingrua_stream,pursuit,23:D 26:B,0.18673,0
+43,repeated,streamingrua_stream,rolling_mpc,23:D 26:B,0.15672,0
+43,repeated,streamingrua_stream,streamingrua,23:D 26:B,0.15666,0
+43,repeated,pursuit_stream_500ms_sooner,pursuit,21:D,0.38231,0
+43,repeated,pursuit_stream_500ms_sooner,rolling_mpc,21:D,0.32906,0
+43,repeated,pursuit_stream_500ms_sooner,streamingrua,21:D,0.329,0
+43,repeated,mpc_stream_500ms_sooner,pursuit,21:A,0.25703,0
+43,repeated,mpc_stream_500ms_sooner,rolling_mpc,21:A,0.24907,0
+43,repeated,mpc_stream_500ms_sooner,streamingrua,21:A,0.24907,0
+43,repeated,streamingrua_stream_500ms_sooner,pursuit,21:D 24:B,0.15923,0
+43,repeated,streamingrua_stream_500ms_sooner,rolling_mpc,21:D 24:B,0.1037,0
+43,repeated,streamingrua_stream_500ms_sooner,streamingrua,21:D 24:B,0.10364,0
+43,repeated,final_at_tick_21,pursuit,21:B,0.07719,0
+43,repeated,final_at_tick_21,rolling_mpc,21:B,0.02428,1
+43,repeated,final_at_tick_21,streamingrua,21:B,0.02422,1
+43,repeated,word_end,pursuit,5:A 14:D 20:B,0.14594,0
+43,repeated,word_end,rolling_mpc,5:A 14:D 20:B,0.10046,0
+43,repeated,word_end,streamingrua,5:A 14:D 20:B,0.10044,0
+44,repeated,pursuit_stream,pursuit,27:C,0.12644,0
+44,repeated,pursuit_stream,rolling_mpc,27:C,0.17502,0
+44,repeated,pursuit_stream,streamingrua,27:C,0.17486,0
+44,repeated,mpc_stream,pursuit,19:A,0.19143,0
+44,repeated,mpc_stream,rolling_mpc,19:A,0.19021,0
+44,repeated,mpc_stream,streamingrua,19:A,0.19021,0
+44,repeated,streamingrua_stream,pursuit,25:C,0.11178,0
+44,repeated,streamingrua_stream,rolling_mpc,25:C,0.20185,0
+44,repeated,streamingrua_stream,streamingrua,25:C,0.20219,0
+44,repeated,pursuit_stream_500ms_sooner,pursuit,25:C,0.11178,0
+44,repeated,pursuit_stream_500ms_sooner,rolling_mpc,25:C,0.20185,0
+44,repeated,pursuit_stream_500ms_sooner,streamingrua,25:C,0.20219,0
+44,repeated,mpc_stream_500ms_sooner,pursuit,17:A,0.19143,0
+44,repeated,mpc_stream_500ms_sooner,rolling_mpc,17:A,0.19021,0
+44,repeated,mpc_stream_500ms_sooner,streamingrua,17:A,0.19021,0
+44,repeated,streamingrua_stream_500ms_sooner,pursuit,23:C,0.11993,0
+44,repeated,streamingrua_stream_500ms_sooner,rolling_mpc,23:C,0.24921,0
+44,repeated,streamingrua_stream_500ms_sooner,streamingrua,23:C,0.24954,0
+44,repeated,final_at_tick_21,pursuit,21:D,0.04171,1
+44,repeated,final_at_tick_21,rolling_mpc,21:D,0.02513,1
+44,repeated,final_at_tick_21,streamingrua,21:D,0.09679,0
+44,repeated,word_end,pursuit,6:A 15:C 20:D,0.00122,1
+44,repeated,word_end,rolling_mpc,6:A 15:C 20:D,0.02554,1
+44,repeated,word_end,streamingrua,6:A 15:C 20:D,0.09685,0
+45,repeated,pursuit_stream,pursuit,26:B,0.13806,0
+45,repeated,pursuit_stream,rolling_mpc,26:B,0.12788,0
+45,repeated,pursuit_stream,streamingrua,26:B,0.12788,0
+45,repeated,mpc_stream,pursuit,18:A 25:D,0.31851,0
+45,repeated,mpc_stream,rolling_mpc,18:A 25:D,0.3159,0
+45,repeated,mpc_stream,streamingrua,18:A 25:D,0.3159,0
+45,repeated,streamingrua_stream,pursuit,25:D,0.31851,0
+45,repeated,streamingrua_stream,rolling_mpc,25:D,0.3159,0
+45,repeated,streamingrua_stream,streamingrua,25:D,0.3159,0
+45,repeated,pursuit_stream_500ms_sooner,pursuit,24:B,0.10472,0
+45,repeated,pursuit_stream_500ms_sooner,rolling_mpc,24:B,0.10139,0
+45,repeated,pursuit_stream_500ms_sooner,streamingrua,24:B,0.10139,0
+45,repeated,mpc_stream_500ms_sooner,pursuit,16:A 23:D,0.34326,0
+45,repeated,mpc_stream_500ms_sooner,rolling_mpc,16:A 23:D,0.33047,0
+45,repeated,mpc_stream_500ms_sooner,streamingrua,16:A 23:D,0.33003,0
+45,repeated,streamingrua_stream_500ms_sooner,pursuit,23:D,0.34326,0
+45,repeated,streamingrua_stream_500ms_sooner,rolling_mpc,23:D,0.33047,0
+45,repeated,streamingrua_stream_500ms_sooner,streamingrua,23:D,0.33003,0
+45,repeated,final_at_tick_21,pursuit,21:B,0.05928,0
+45,repeated,final_at_tick_21,rolling_mpc,21:B,0.02424,1
+45,repeated,final_at_tick_21,streamingrua,21:B,0.02377,1
+45,repeated,word_end,pursuit,5:A 15:D 20:B,0.11553,0
+45,repeated,word_end,rolling_mpc,5:A 15:D 20:B,0.07975,0
+45,repeated,word_end,streamingrua,5:A 15:D 20:B,0.07975,0
+46,none,pursuit_stream,pursuit,13:A,0.00083,1
+46,none,pursuit_stream,rolling_mpc,13:A,0.0256,1
+46,none,pursuit_stream,streamingrua,13:A,0.02559,1
+46,none,mpc_stream,pursuit,,0.00083,1
+46,none,mpc_stream,rolling_mpc,,0.0256,1
+46,none,mpc_stream,streamingrua,,0.02559,1
+46,none,streamingrua_stream,pursuit,16:A,0.00083,1
+46,none,streamingrua_stream,rolling_mpc,16:A,0.0256,1
+46,none,streamingrua_stream,streamingrua,16:A,0.02559,1
+46,none,pursuit_stream_500ms_sooner,pursuit,11:A,0.00083,1
+46,none,pursuit_stream_500ms_sooner,rolling_mpc,11:A,0.0256,1
+46,none,pursuit_stream_500ms_sooner,streamingrua,11:A,0.02559,1
+46,none,mpc_stream_500ms_sooner,pursuit,,0.00083,1
+46,none,mpc_stream_500ms_sooner,rolling_mpc,,0.0256,1
+46,none,mpc_stream_500ms_sooner,streamingrua,,0.02559,1
+46,none,streamingrua_stream_500ms_sooner,pursuit,14:A,0.00083,1
+46,none,streamingrua_stream_500ms_sooner,rolling_mpc,14:A,0.0256,1
+46,none,streamingrua_stream_500ms_sooner,streamingrua,14:A,0.02559,1
+46,none,final_at_tick_21,pursuit,21:A,0.00083,1
+46,none,final_at_tick_21,rolling_mpc,21:A,0.0256,1
+46,none,final_at_tick_21,streamingrua,21:A,0.02559,1
+46,none,word_end,pursuit,5:A,0.00083,1
+46,none,word_end,rolling_mpc,5:A,0.0256,1
+46,none,word_end,streamingrua,5:A,0.02559,1
+47,none,pursuit_stream,pursuit,,0.0012,1
+47,none,pursuit_stream,rolling_mpc,,0.02084,1
+47,none,pursuit_stream,streamingrua,,0.01736,1
+47,none,mpc_stream,pursuit,15:A,0.0012,1
+47,none,mpc_stream,rolling_mpc,15:A,0.02084,1
+47,none,mpc_stream,streamingrua,15:A,0.01736,1
+47,none,streamingrua_stream,pursuit,13:A,0.0012,1
+47,none,streamingrua_stream,rolling_mpc,13:A,0.02084,1
+47,none,streamingrua_stream,streamingrua,13:A,0.01736,1
+47,none,pursuit_stream_500ms_sooner,pursuit,,0.0012,1
+47,none,pursuit_stream_500ms_sooner,rolling_mpc,,0.02084,1
+47,none,pursuit_stream_500ms_sooner,streamingrua,,0.01736,1
+47,none,mpc_stream_500ms_sooner,pursuit,13:A,0.0012,1
+47,none,mpc_stream_500ms_sooner,rolling_mpc,13:A,0.02084,1
+47,none,mpc_stream_500ms_sooner,streamingrua,13:A,0.01736,1
+47,none,streamingrua_stream_500ms_sooner,pursuit,11:A,0.0012,1
+47,none,streamingrua_stream_500ms_sooner,rolling_mpc,11:A,0.02084,1
+47,none,streamingrua_stream_500ms_sooner,streamingrua,11:A,0.01736,1
+47,none,final_at_tick_21,pursuit,21:A,0.0012,1
+47,none,final_at_tick_21,rolling_mpc,21:A,0.02084,1
+47,none,final_at_tick_21,streamingrua,21:A,0.01736,1
+47,none,word_end,pursuit,5:A,0.0012,1
+47,none,word_end,rolling_mpc,5:A,0.02084,1
+47,none,word_end,streamingrua,5:A,0.01736,1
+48,changing,pursuit_stream,pursuit,21:A 25:B,0.13101,0
+48,changing,pursuit_stream,rolling_mpc,21:A 25:B,0.12965,0
+48,changing,pursuit_stream,streamingrua,21:A 25:B,0.12965,0
+48,changing,mpc_stream,pursuit,15:A 22:B,0.08962,0
+48,changing,mpc_stream,rolling_mpc,15:A 22:B,0.05022,0
+48,changing,mpc_stream,streamingrua,15:A 22:B,0.05022,0
+48,changing,streamingrua_stream,pursuit,21:A 26:B,0.14646,0
+48,changing,streamingrua_stream,rolling_mpc,21:A 26:B,0.14296,0
+48,changing,streamingrua_stream,streamingrua,21:A 26:B,0.14296,0
+48,changing,pursuit_stream_500ms_sooner,pursuit,19:A 23:B,0.10289,0
+48,changing,pursuit_stream_500ms_sooner,rolling_mpc,19:A 23:B,0.07668,0
+48,changing,pursuit_stream_500ms_sooner,streamingrua,19:A 23:B,0.07668,0
+48,changing,mpc_stream_500ms_sooner,pursuit,13:A 21:B,0.07636,0
+48,changing,mpc_stream_500ms_sooner,rolling_mpc,13:A 21:B,0.0238,1
+48,changing,mpc_stream_500ms_sooner,streamingrua,13:A 21:B,0.0238,1
+48,changing,streamingrua_stream_500ms_sooner,pursuit,19:A 24:B,0.1164,0
+48,changing,streamingrua_stream_500ms_sooner,rolling_mpc,19:A 24:B,0.10315,0
+48,changing,streamingrua_stream_500ms_sooner,streamingrua,19:A 24:B,0.10315,0
+48,changing,final_at_tick_21,pursuit,21:B,0.07636,0
+48,changing,final_at_tick_21,rolling_mpc,21:B,0.0238,1
+48,changing,final_at_tick_21,streamingrua,21:B,0.0238,1
+48,changing,word_end,pursuit,5:A 18:B,0.03657,1
+48,changing,word_end,rolling_mpc,5:A 18:B,0.0238,1
+48,changing,word_end,streamingrua,5:A 18:B,0.0238,1
+49,changing,pursuit_stream,pursuit,26:C,0.27828,0
+49,changing,pursuit_stream,rolling_mpc,26:C,0.17464,0
+49,changing,pursuit_stream,streamingrua,26:C,0.17464,0
+49,changing,mpc_stream,pursuit,15:A 22:C,0.24228,0
+49,changing,mpc_stream,rolling_mpc,15:A 22:C,0.06827,0
+49,changing,mpc_stream,streamingrua,15:A 22:C,0.06827,0
+49,changing,streamingrua_stream,pursuit,25:C,0.26545,0
+49,changing,streamingrua_stream,rolling_mpc,25:C,0.14637,0
+49,changing,streamingrua_stream,streamingrua,25:C,0.14637,0
+49,changing,pursuit_stream_500ms_sooner,pursuit,24:C,0.25355,0
+49,changing,pursuit_stream_500ms_sooner,rolling_mpc,24:C,0.11961,0
+49,changing,pursuit_stream_500ms_sooner,streamingrua,24:C,0.11961,0
+49,changing,mpc_stream_500ms_sooner,pursuit,13:A 21:C,0.24209,0
+49,changing,mpc_stream_500ms_sooner,rolling_mpc,13:A 21:C,0.04366,1
+49,changing,mpc_stream_500ms_sooner,streamingrua,13:A 21:C,0.04366,1
+49,changing,streamingrua_stream_500ms_sooner,pursuit,23:C,0.24512,0
+49,changing,streamingrua_stream_500ms_sooner,rolling_mpc,23:C,0.09378,0
+49,changing,streamingrua_stream_500ms_sooner,streamingrua,23:C,0.09378,0
+49,changing,final_at_tick_21,pursuit,21:C,0.24209,0
+49,changing,final_at_tick_21,rolling_mpc,21:C,0.04366,1
+49,changing,final_at_tick_21,streamingrua,21:C,0.04366,1
+49,changing,word_end,pursuit,5:A 18:C,0.18088,0
+49,changing,word_end,rolling_mpc,5:A 18:C,0.02223,1
+49,changing,word_end,streamingrua,5:A 18:C,0.02819,1
+50,changing,pursuit_stream,pursuit,15:A,0.37238,0
+50,changing,pursuit_stream,rolling_mpc,15:A,0.35357,0
+50,changing,pursuit_stream,streamingrua,15:A,0.35358,0
+50,changing,mpc_stream,pursuit,21:A 23:C,0.24246,0
+50,changing,mpc_stream,rolling_mpc,21:A 23:C,0.09436,0
+50,changing,mpc_stream,streamingrua,21:A 23:C,0.09751,0
+50,changing,streamingrua_stream,pursuit,31:C,0.35696,0
+50,changing,streamingrua_stream,rolling_mpc,31:C,0.32538,0
+50,changing,streamingrua_stream,streamingrua,31:C,0.32538,0
+50,changing,pursuit_stream_500ms_sooner,pursuit,14:A,0.37238,0
+50,changing,pursuit_stream_500ms_sooner,rolling_mpc,14:A,0.35357,0
+50,changing,pursuit_stream_500ms_sooner,streamingrua,14:A,0.35358,0
+50,changing,mpc_stream_500ms_sooner,pursuit,19:A 21:C,0.23367,0
+50,changing,mpc_stream_500ms_sooner,rolling_mpc,19:A 21:C,0.03947,1
+50,changing,mpc_stream_500ms_sooner,streamingrua,19:A 21:C,0.05085,0
+50,changing,streamingrua_stream_500ms_sooner,pursuit,29:C,0.33056,0
+50,changing,streamingrua_stream_500ms_sooner,rolling_mpc,29:C,0.26825,0
+50,changing,streamingrua_stream_500ms_sooner,streamingrua,29:C,0.26825,0
+50,changing,final_at_tick_21,pursuit,21:C,0.23367,0
+50,changing,final_at_tick_21,rolling_mpc,21:C,0.03947,1
+50,changing,final_at_tick_21,streamingrua,21:C,0.05085,0
+50,changing,word_end,pursuit,5:A 18:C,0.22374,0
+50,changing,word_end,rolling_mpc,5:A 18:C,0.0243,1
+50,changing,word_end,streamingrua,5:A 18:C,0.0243,1
+51,changing,pursuit_stream,pursuit,15:A 22:B,0.08261,0
+51,changing,pursuit_stream,rolling_mpc,15:A 22:B,0.0837,0
+51,changing,pursuit_stream,streamingrua,15:A 22:B,0.05003,0
+51,changing,mpc_stream,pursuit,20:A 22:B,0.08261,0
+51,changing,mpc_stream,rolling_mpc,20:A 22:B,0.0837,0
+51,changing,mpc_stream,streamingrua,20:A 22:B,0.05003,0
+51,changing,streamingrua_stream,pursuit,15:A 22:B,0.08261,0
+51,changing,streamingrua_stream,rolling_mpc,15:A 22:B,0.0837,0
+51,changing,streamingrua_stream,streamingrua,15:A 22:B,0.05003,0
+51,changing,pursuit_stream_500ms_sooner,pursuit,14:A 20:B,0.05397,0
+51,changing,pursuit_stream_500ms_sooner,rolling_mpc,14:A 20:B,0.08245,0
+51,changing,pursuit_stream_500ms_sooner,streamingrua,14:A 20:B,0.02357,1
+51,changing,mpc_stream_500ms_sooner,pursuit,18:A 20:B,0.05397,0
+51,changing,mpc_stream_500ms_sooner,rolling_mpc,18:A 20:B,0.08245,0
+51,changing,mpc_stream_500ms_sooner,streamingrua,18:A 20:B,0.02357,1
+51,changing,streamingrua_stream_500ms_sooner,pursuit,13:A 20:B,0.05397,0
+51,changing,streamingrua_stream_500ms_sooner,rolling_mpc,13:A 20:B,0.08245,0
+51,changing,streamingrua_stream_500ms_sooner,streamingrua,13:A 20:B,0.02357,1
+51,changing,final_at_tick_21,pursuit,21:B,0.06807,0
+51,changing,final_at_tick_21,rolling_mpc,21:B,0.08245,0
+51,changing,final_at_tick_21,streamingrua,21:B,0.02357,1
+51,changing,word_end,pursuit,5:A 17:B,0.01633,1
+51,changing,word_end,rolling_mpc,5:A 17:B,0.02357,1
+51,changing,word_end,streamingrua,5:A 17:B,0.02357,1
+52,changing,pursuit_stream,pursuit,21:A,0.25401,0
+52,changing,pursuit_stream,rolling_mpc,21:A,0.24658,0
+52,changing,pursuit_stream,streamingrua,21:A,0.24671,0
+52,changing,mpc_stream,pursuit,22:B,0.09383,0
+52,changing,mpc_stream,rolling_mpc,22:B,0.09417,0
+52,changing,mpc_stream,streamingrua,22:B,0.05071,0
+52,changing,streamingrua_stream,pursuit,22:B,0.09383,0
+52,changing,streamingrua_stream,rolling_mpc,22:B,0.09417,0
+52,changing,streamingrua_stream,streamingrua,22:B,0.05071,0
+52,changing,pursuit_stream_500ms_sooner,pursuit,19:A,0.25401,0
+52,changing,pursuit_stream_500ms_sooner,rolling_mpc,19:A,0.24658,0
+52,changing,pursuit_stream_500ms_sooner,streamingrua,19:A,0.24671,0
+52,changing,mpc_stream_500ms_sooner,pursuit,20:B,0.06723,0
+52,changing,mpc_stream_500ms_sooner,rolling_mpc,20:B,0.09082,0
+52,changing,mpc_stream_500ms_sooner,streamingrua,20:B,0.02428,1
+52,changing,streamingrua_stream_500ms_sooner,pursuit,20:B,0.06723,0
+52,changing,streamingrua_stream_500ms_sooner,rolling_mpc,20:B,0.09082,0
+52,changing,streamingrua_stream_500ms_sooner,streamingrua,20:B,0.02428,1
+52,changing,final_at_tick_21,pursuit,21:B,0.08057,0
+52,changing,final_at_tick_21,rolling_mpc,21:B,0.09082,0
+52,changing,final_at_tick_21,streamingrua,21:B,0.02428,1
+52,changing,word_end,pursuit,6:A 17:B,0.02708,1
+52,changing,word_end,rolling_mpc,6:A 17:B,0.02428,1
+52,changing,word_end,streamingrua,6:A 17:B,0.02428,1
+53,progressive,pursuit_stream,pursuit,6:A 26:D,0.09541,0
+53,progressive,pursuit_stream,rolling_mpc,6:A 26:D,0.09652,0
+53,progressive,pursuit_stream,streamingrua,6:A 26:D,0.09652,0
+53,progressive,mpc_stream,pursuit,23:A,0.17697,0
+53,progressive,mpc_stream,rolling_mpc,23:A,0.17726,0
+53,progressive,mpc_stream,streamingrua,23:A,0.17726,0
+53,progressive,streamingrua_stream,pursuit,26:A,0.17697,0
+53,progressive,streamingrua_stream,rolling_mpc,26:A,0.17726,0
+53,progressive,streamingrua_stream,streamingrua,26:A,0.17726,0
+53,progressive,pursuit_stream_500ms_sooner,pursuit,4:A 24:D,0.06922,0
+53,progressive,pursuit_stream_500ms_sooner,rolling_mpc,4:A 24:D,0.07064,0
+53,progressive,pursuit_stream_500ms_sooner,streamingrua,4:A 24:D,0.07075,0
+53,progressive,mpc_stream_500ms_sooner,pursuit,21:A,0.17697,0
+53,progressive,mpc_stream_500ms_sooner,rolling_mpc,21:A,0.17726,0
+53,progressive,mpc_stream_500ms_sooner,streamingrua,21:A,0.17726,0
+53,progressive,streamingrua_stream_500ms_sooner,pursuit,24:A,0.17697,0
+53,progressive,streamingrua_stream_500ms_sooner,rolling_mpc,24:A,0.17726,0
+53,progressive,streamingrua_stream_500ms_sooner,streamingrua,24:A,0.17726,0
+53,progressive,final_at_tick_21,pursuit,21:D,0.03065,1
+53,progressive,final_at_tick_21,rolling_mpc,21:D,0.02629,1
+53,progressive,final_at_tick_21,streamingrua,21:D,0.07076,0
+53,progressive,word_end,pursuit,5:A 20:D,0.01819,1
+53,progressive,word_end,rolling_mpc,5:A 20:D,0.02629,1
+53,progressive,word_end,streamingrua,5:A 20:D,0.07076,0
+54,progressive,pursuit_stream,pursuit,13:A 27:B,0.15928,0
+54,progressive,pursuit_stream,rolling_mpc,13:A 27:B,0.14596,0
+54,progressive,pursuit_stream,streamingrua,13:A 27:B,0.14596,0
+54,progressive,mpc_stream,pursuit,,0.24712,0
+54,progressive,mpc_stream,rolling_mpc,,0.23811,0
+54,progressive,mpc_stream,streamingrua,,0.2381,0
+54,progressive,streamingrua_stream,pursuit,26:B,0.14226,0
+54,progressive,streamingrua_stream,rolling_mpc,26:B,0.13273,0
+54,progressive,streamingrua_stream,streamingrua,26:B,0.13273,0
+54,progressive,pursuit_stream_500ms_sooner,pursuit,11:A 25:B,0.12555,0
+54,progressive,pursuit_stream_500ms_sooner,rolling_mpc,11:A 25:B,0.11949,0
+54,progressive,pursuit_stream_500ms_sooner,streamingrua,11:A 25:B,0.11949,0
+54,progressive,mpc_stream_500ms_sooner,pursuit,,0.24712,0
+54,progressive,mpc_stream_500ms_sooner,rolling_mpc,,0.23811,0
+54,progressive,mpc_stream_500ms_sooner,streamingrua,,0.2381,0
+54,progressive,streamingrua_stream_500ms_sooner,pursuit,24:B,0.10932,0
+54,progressive,streamingrua_stream_500ms_sooner,rolling_mpc,24:B,0.10418,0
+54,progressive,streamingrua_stream_500ms_sooner,streamingrua,24:B,0.10346,0
+54,progressive,final_at_tick_21,pursuit,21:B,0.06442,0
+54,progressive,final_at_tick_21,rolling_mpc,21:B,0.02475,1
+54,progressive,final_at_tick_21,streamingrua,21:B,0.02403,1
+54,progressive,word_end,pursuit,5:A 21:B,0.06442,0
+54,progressive,word_end,rolling_mpc,5:A 21:B,0.02475,1
+54,progressive,word_end,streamingrua,5:A 21:B,0.02403,1
+55,progressive,pursuit_stream,pursuit,19:A 25:D,0.10944,0
+55,progressive,pursuit_stream,rolling_mpc,19:A 25:D,0.11002,0
+55,progressive,pursuit_stream,streamingrua,19:A 25:D,0.11002,0
+55,progressive,mpc_stream,pursuit,23:A 25:D,0.10944,0
+55,progressive,mpc_stream,rolling_mpc,23:A 25:D,0.11002,0
+55,progressive,mpc_stream,streamingrua,23:A 25:D,0.11002,0
+55,progressive,streamingrua_stream,pursuit,,0.20746,0
+55,progressive,streamingrua_stream,rolling_mpc,,0.20565,0
+55,progressive,streamingrua_stream,streamingrua,,0.20565,0
+55,progressive,pursuit_stream_500ms_sooner,pursuit,17:A 23:D,0.08305,0
+55,progressive,pursuit_stream_500ms_sooner,rolling_mpc,17:A 23:D,0.0938,0
+55,progressive,pursuit_stream_500ms_sooner,streamingrua,17:A 23:D,0.09476,0
+55,progressive,mpc_stream_500ms_sooner,pursuit,21:A 23:D,0.08305,0
+55,progressive,mpc_stream_500ms_sooner,rolling_mpc,21:A 23:D,0.0938,0
+55,progressive,mpc_stream_500ms_sooner,streamingrua,21:A 23:D,0.09476,0
+55,progressive,streamingrua_stream_500ms_sooner,pursuit,,0.20746,0
+55,progressive,streamingrua_stream_500ms_sooner,rolling_mpc,,0.20565,0
+55,progressive,streamingrua_stream_500ms_sooner,streamingrua,,0.20565,0
+55,progressive,final_at_tick_21,pursuit,21:D,0.05673,0
+55,progressive,final_at_tick_21,rolling_mpc,21:D,0.09381,0
+55,progressive,final_at_tick_21,streamingrua,21:D,0.09477,0
+55,progressive,word_end,pursuit,5:A 21:D,0.05673,0
+55,progressive,word_end,rolling_mpc,5:A 21:D,0.09381,0
+55,progressive,word_end,streamingrua,5:A 21:D,0.09477,0
+56,progressive,pursuit_stream,pursuit,28:D,0.13392,0
+56,progressive,pursuit_stream,rolling_mpc,28:D,0.13457,0
+56,progressive,pursuit_stream,streamingrua,28:D,0.13457,0
+56,progressive,mpc_stream,pursuit,25:D,0.09429,0
+56,progressive,mpc_stream,rolling_mpc,25:D,0.09506,0
+56,progressive,mpc_stream,streamingrua,25:D,0.09506,0
+56,progressive,streamingrua_stream,pursuit,30:A,0.19378,0
+56,progressive,streamingrua_stream,rolling_mpc,30:A,0.19207,0
+56,progressive,streamingrua_stream,streamingrua,30:A,0.19207,0
+56,progressive,pursuit_stream_500ms_sooner,pursuit,26:D,0.10749,0
+56,progressive,pursuit_stream_500ms_sooner,rolling_mpc,26:D,0.10821,0
+56,progressive,pursuit_stream_500ms_sooner,streamingrua,26:D,0.10821,0
+56,progressive,mpc_stream_500ms_sooner,pursuit,23:D,0.06797,0
+56,progressive,mpc_stream_500ms_sooner,rolling_mpc,23:D,0.06881,0
+56,progressive,mpc_stream_500ms_sooner,streamingrua,23:D,0.08966,0
+56,progressive,streamingrua_stream_500ms_sooner,pursuit,28:A,0.19378,0
+56,progressive,streamingrua_stream_500ms_sooner,rolling_mpc,28:A,0.19207,0
+56,progressive,streamingrua_stream_500ms_sooner,streamingrua,28:A,0.19207,0
+56,progressive,final_at_tick_21,pursuit,21:D,0.04176,1
+56,progressive,final_at_tick_21,rolling_mpc,21:D,0.02465,1
+56,progressive,final_at_tick_21,streamingrua,21:D,0.08967,0
+56,progressive,word_end,pursuit,6:A 20:D,0.0287,1
+56,progressive,word_end,rolling_mpc,6:A 20:D,0.02465,1
+56,progressive,word_end,streamingrua,6:A 20:D,0.08967,0
+57,progressive,pursuit_stream,pursuit,19:A 26:D,0.12078,0
+57,progressive,pursuit_stream,rolling_mpc,19:A 26:D,0.12146,0
+57,progressive,pursuit_stream,streamingrua,19:A 26:D,0.12145,0
+57,progressive,mpc_stream,pursuit,20:A 25:D,0.10751,0
+57,progressive,mpc_stream,rolling_mpc,20:A 25:D,0.10829,0
+57,progressive,mpc_stream,streamingrua,20:A 25:D,0.10827,0
+57,progressive,streamingrua_stream,pursuit,23:D,0.08097,0
+57,progressive,streamingrua_stream,rolling_mpc,23:D,0.09854,0
+57,progressive,streamingrua_stream,streamingrua,23:D,0.09851,0
+57,progressive,pursuit_stream_500ms_sooner,pursuit,17:A 24:D,0.09423,0
+57,progressive,pursuit_stream_500ms_sooner,rolling_mpc,17:A 24:D,0.09854,0
+57,progressive,pursuit_stream_500ms_sooner,streamingrua,17:A 24:D,0.09851,0
+57,progressive,mpc_stream_500ms_sooner,pursuit,18:A 23:D,0.08097,0
+57,progressive,mpc_stream_500ms_sooner,rolling_mpc,18:A 23:D,0.09854,0
+57,progressive,mpc_stream_500ms_sooner,streamingrua,18:A 23:D,0.09851,0
+57,progressive,streamingrua_stream_500ms_sooner,pursuit,21:D,0.05447,0
+57,progressive,streamingrua_stream_500ms_sooner,rolling_mpc,21:D,0.09855,0
+57,progressive,streamingrua_stream_500ms_sooner,streamingrua,21:D,0.09853,0
+57,progressive,final_at_tick_21,pursuit,21:D,0.05447,0
+57,progressive,final_at_tick_21,rolling_mpc,21:D,0.09855,0
+57,progressive,final_at_tick_21,streamingrua,21:D,0.09853,0
+57,progressive,word_end,pursuit,5:A 20:D,0.04125,1
+57,progressive,word_end,rolling_mpc,5:A 20:D,0.09885,0
+57,progressive,word_end,streamingrua,5:A 20:D,0.09853,0
+58,repeated,pursuit_stream,pursuit,24:B 26:C,0.26772,0
+58,repeated,pursuit_stream,rolling_mpc,24:B 26:C,0.15055,0
+58,repeated,pursuit_stream,streamingrua,24:B 26:C,0.15055,0
+58,repeated,mpc_stream,pursuit,24:B 27:C,0.27961,0
+58,repeated,mpc_stream,rolling_mpc,24:B 27:C,0.17814,0
+58,repeated,mpc_stream,streamingrua,24:B 27:C,0.17814,0
+58,repeated,streamingrua_stream,pursuit,24:B 29:C,0.3071,0
+58,repeated,streamingrua_stream,rolling_mpc,24:B 29:C,0.23469,0
+58,repeated,streamingrua_stream,streamingrua,24:B 29:C,0.23469,0
+58,repeated,pursuit_stream_500ms_sooner,pursuit,22:B 24:C,0.25457,0
+58,repeated,pursuit_stream_500ms_sooner,rolling_mpc,22:B 24:C,0.11049,0
+58,repeated,pursuit_stream_500ms_sooner,streamingrua,22:B 24:C,0.11049,0
+58,repeated,mpc_stream_500ms_sooner,pursuit,22:B 25:C,0.26552,0
+58,repeated,mpc_stream_500ms_sooner,rolling_mpc,22:B 25:C,0.13765,0
+58,repeated,mpc_stream_500ms_sooner,streamingrua,22:B 25:C,0.13765,0
+58,repeated,streamingrua_stream_500ms_sooner,pursuit,22:B 27:C,0.29127,0
+58,repeated,streamingrua_stream_500ms_sooner,rolling_mpc,22:B 27:C,0.19408,0
+58,repeated,streamingrua_stream_500ms_sooner,streamingrua,22:B 27:C,0.19408,0
+58,repeated,final_at_tick_21,pursuit,21:C,0.22373,0
+58,repeated,final_at_tick_21,rolling_mpc,21:C,0.0239,1
+58,repeated,final_at_tick_21,streamingrua,21:C,0.0239,1
+58,repeated,word_end,pursuit,5:A 14:B 21:C,0.14754,0
+58,repeated,word_end,rolling_mpc,5:A 14:B 21:C,0.04478,1
+58,repeated,word_end,streamingrua,5:A 14:B 21:C,0.04478,1
+59,repeated,pursuit_stream,pursuit,26:B,0.35159,0
+59,repeated,pursuit_stream,rolling_mpc,26:B,0.31483,0
+59,repeated,pursuit_stream,streamingrua,26:B,0.31483,0
+59,repeated,mpc_stream,pursuit,18:A,0.36811,0
+59,repeated,mpc_stream,rolling_mpc,18:A,0.3501,0
+59,repeated,mpc_stream,streamingrua,18:A,0.35025,0
+59,repeated,streamingrua_stream,pursuit,25:C,0.26249,0
+59,repeated,streamingrua_stream,rolling_mpc,25:C,0.14752,0
+59,repeated,streamingrua_stream,streamingrua,25:C,0.14769,0
+59,repeated,pursuit_stream_500ms_sooner,pursuit,24:B,0.35252,0
+59,repeated,pursuit_stream_500ms_sooner,rolling_mpc,24:B,0.33433,0
+59,repeated,pursuit_stream_500ms_sooner,streamingrua,24:B,0.33433,0
+59,repeated,mpc_stream_500ms_sooner,pursuit,16:A,0.36811,0
+59,repeated,mpc_stream_500ms_sooner,rolling_mpc,16:A,0.3501,0
+59,repeated,mpc_stream_500ms_sooner,streamingrua,16:A,0.35025,0
+59,repeated,streamingrua_stream_500ms_sooner,pursuit,23:C,0.24094,0
+59,repeated,streamingrua_stream_500ms_sooner,rolling_mpc,23:C,0.08912,0
+59,repeated,streamingrua_stream_500ms_sooner,streamingrua,23:C,0.09345,0
+59,repeated,final_at_tick_21,pursuit,21:C,0.2326,0
+59,repeated,final_at_tick_21,rolling_mpc,21:C,0.0323,1
+59,repeated,final_at_tick_21,streamingrua,21:C,0.05045,0
+59,repeated,word_end,pursuit,6:A 15:B 20:C,0.14046,0
+59,repeated,word_end,rolling_mpc,6:A 15:B 20:C,0.02664,1
+59,repeated,word_end,streamingrua,6:A 15:B 20:C,0.02664,1
+60,repeated,pursuit_stream,pursuit,24:B,0.29667,0
+60,repeated,pursuit_stream,rolling_mpc,24:B,0.30081,0
+60,repeated,pursuit_stream,streamingrua,24:B,0.3181,0
+60,repeated,mpc_stream,pursuit,24:B 28:D,0.18376,0
+60,repeated,mpc_stream,rolling_mpc,24:B 28:D,0.1858,0
+60,repeated,mpc_stream,streamingrua,24:B 28:D,0.20348,0
+60,repeated,streamingrua_stream,pursuit,24:A,0.18822,0
+60,repeated,streamingrua_stream,rolling_mpc,24:A,0.18598,0
+60,repeated,streamingrua_stream,streamingrua,24:A,0.18598,0
+60,repeated,pursuit_stream_500ms_sooner,pursuit,22:B,0.32673,0
+60,repeated,pursuit_stream_500ms_sooner,rolling_mpc,22:B,0.32519,0
+60,repeated,pursuit_stream_500ms_sooner,streamingrua,22:B,0.36958,0
+60,repeated,mpc_stream_500ms_sooner,pursuit,22:B 26:D,0.15729,0
+60,repeated,mpc_stream_500ms_sooner,rolling_mpc,22:B 26:D,0.15595,0
+60,repeated,mpc_stream_500ms_sooner,streamingrua,22:B 26:D,0.20142,0
+60,repeated,streamingrua_stream_500ms_sooner,pursuit,22:A,0.18822,0
+60,repeated,streamingrua_stream_500ms_sooner,rolling_mpc,22:A,0.18598,0
+60,repeated,streamingrua_stream_500ms_sooner,streamingrua,22:A,0.18598,0
+60,repeated,final_at_tick_21,pursuit,21:D,0.03773,1
+60,repeated,final_at_tick_21,rolling_mpc,21:D,0.0245,1
+60,repeated,final_at_tick_21,streamingrua,21:D,0.09587,0
+60,repeated,word_end,pursuit,6:A 15:B 21:D,0.11755,0
+60,repeated,word_end,rolling_mpc,6:A 15:B 21:D,0.09587,0
+60,repeated,word_end,streamingrua,6:A 15:B 21:D,0.09587,0
+61,repeated,pursuit_stream,pursuit,23:C,0.32963,0
+61,repeated,pursuit_stream,rolling_mpc,23:C,0.34655,0
+61,repeated,pursuit_stream,streamingrua,23:C,0.33839,0
+61,repeated,mpc_stream,pursuit,25:A,0.24828,0
+61,repeated,mpc_stream,rolling_mpc,25:A,0.24025,0
+61,repeated,mpc_stream,streamingrua,25:A,0.23853,0
+61,repeated,streamingrua_stream,pursuit,23:A 26:B,0.14151,0
+61,repeated,streamingrua_stream,rolling_mpc,23:A 26:B,0.12696,0
+61,repeated,streamingrua_stream,streamingrua,23:A 26:B,0.12697,0
+61,repeated,pursuit_stream_500ms_sooner,pursuit,21:C,0.34807,0
+61,repeated,pursuit_stream_500ms_sooner,rolling_mpc,21:C,0.38419,0
+61,repeated,pursuit_stream_500ms_sooner,streamingrua,21:C,0.36038,0
+61,repeated,mpc_stream_500ms_sooner,pursuit,23:A,0.24828,0
+61,repeated,mpc_stream_500ms_sooner,rolling_mpc,23:A,0.24025,0
+61,repeated,mpc_stream_500ms_sooner,streamingrua,23:A,0.23853,0
+61,repeated,streamingrua_stream_500ms_sooner,pursuit,21:A 24:B,0.10751,0
+61,repeated,streamingrua_stream_500ms_sooner,rolling_mpc,21:A 24:B,0.1005,0
+61,repeated,streamingrua_stream_500ms_sooner,streamingrua,21:A 24:B,0.1005,0
+61,repeated,final_at_tick_21,pursuit,21:B,0.06089,0
+61,repeated,final_at_tick_21,rolling_mpc,21:B,0.07309,0
+61,repeated,final_at_tick_21,streamingrua,21:B,0.02416,1
+61,repeated,word_end,pursuit,5:A 15:C 21:B,0.14114,0
+61,repeated,word_end,rolling_mpc,5:A 15:C 21:B,0.06566,0
+61,repeated,word_end,streamingrua,5:A 15:C 21:B,0.06566,0
+62,none,pursuit_stream,pursuit,15:A,0.00156,1
+62,none,pursuit_stream,rolling_mpc,15:A,0.02531,1
+62,none,pursuit_stream,streamingrua,15:A,0.02533,1
+62,none,mpc_stream,pursuit,14:A,0.00156,1
+62,none,mpc_stream,rolling_mpc,14:A,0.02531,1
+62,none,mpc_stream,streamingrua,14:A,0.02533,1
+62,none,streamingrua_stream,pursuit,22:A,0.00156,1
+62,none,streamingrua_stream,rolling_mpc,22:A,0.02531,1
+62,none,streamingrua_stream,streamingrua,22:A,0.02533,1
+62,none,pursuit_stream_500ms_sooner,pursuit,14:A,0.00156,1
+62,none,pursuit_stream_500ms_sooner,rolling_mpc,14:A,0.02531,1
+62,none,pursuit_stream_500ms_sooner,streamingrua,14:A,0.02533,1
+62,none,mpc_stream_500ms_sooner,pursuit,13:A,0.00156,1
+62,none,mpc_stream_500ms_sooner,rolling_mpc,13:A,0.02531,1
+62,none,mpc_stream_500ms_sooner,streamingrua,13:A,0.02533,1
+62,none,streamingrua_stream_500ms_sooner,pursuit,20:A,0.00156,1
+62,none,streamingrua_stream_500ms_sooner,rolling_mpc,20:A,0.02531,1
+62,none,streamingrua_stream_500ms_sooner,streamingrua,20:A,0.02533,1
+62,none,final_at_tick_21,pursuit,21:A,0.00156,1
+62,none,final_at_tick_21,rolling_mpc,21:A,0.02531,1
+62,none,final_at_tick_21,streamingrua,21:A,0.02533,1
+62,none,word_end,pursuit,5:A,0.00156,1
+62,none,word_end,rolling_mpc,5:A,0.02531,1
+62,none,word_end,streamingrua,5:A,0.02533,1
+63,none,pursuit_stream,pursuit,20:A,0.00087,1
+63,none,pursuit_stream,rolling_mpc,20:A,0.01677,1
+63,none,pursuit_stream,streamingrua,20:A,0.01677,1
+63,none,mpc_stream,pursuit,15:A,0.00087,1
+63,none,mpc_stream,rolling_mpc,15:A,0.01677,1
+63,none,mpc_stream,streamingrua,15:A,0.01677,1
+63,none,streamingrua_stream,pursuit,14:A,0.00087,1
+63,none,streamingrua_stream,rolling_mpc,14:A,0.01677,1
+63,none,streamingrua_stream,streamingrua,14:A,0.01677,1
+63,none,pursuit_stream_500ms_sooner,pursuit,18:A,0.00087,1
+63,none,pursuit_stream_500ms_sooner,rolling_mpc,18:A,0.01677,1
+63,none,pursuit_stream_500ms_sooner,streamingrua,18:A,0.01677,1
+63,none,mpc_stream_500ms_sooner,pursuit,13:A,0.00087,1
+63,none,mpc_stream_500ms_sooner,rolling_mpc,13:A,0.01677,1
+63,none,mpc_stream_500ms_sooner,streamingrua,13:A,0.01677,1
+63,none,streamingrua_stream_500ms_sooner,pursuit,13:A,0.00087,1
+63,none,streamingrua_stream_500ms_sooner,rolling_mpc,13:A,0.01677,1
+63,none,streamingrua_stream_500ms_sooner,streamingrua,13:A,0.01677,1
+63,none,final_at_tick_21,pursuit,21:A,0.00087,1
+63,none,final_at_tick_21,rolling_mpc,21:A,0.01677,1
+63,none,final_at_tick_21,streamingrua,21:A,0.01677,1
+63,none,word_end,pursuit,6:A,0.00087,1
+63,none,word_end,rolling_mpc,6:A,0.01677,1
+63,none,word_end,streamingrua,6:A,0.01677,1
+64,changing,pursuit_stream,pursuit,27:B,0.1602,0
+64,changing,pursuit_stream,rolling_mpc,27:B,0.14237,0
+64,changing,pursuit_stream,streamingrua,27:B,0.14237,0
+64,changing,mpc_stream,pursuit,22:A 26:B,0.14294,0
+64,changing,mpc_stream,rolling_mpc,22:A 26:B,0.12915,0
+64,changing,mpc_stream,streamingrua,22:A 26:B,0.12915,0
+64,changing,streamingrua_stream,pursuit,22:A 26:B,0.14294,0
+64,changing,streamingrua_stream,rolling_mpc,22:A 26:B,0.12915,0
+64,changing,streamingrua_stream,streamingrua,22:A 26:B,0.12915,0
+64,changing,pursuit_stream_500ms_sooner,pursuit,25:B,0.12592,0
+64,changing,pursuit_stream_500ms_sooner,rolling_mpc,25:B,0.11592,0
+64,changing,pursuit_stream_500ms_sooner,streamingrua,25:B,0.11592,0
+64,changing,mpc_stream_500ms_sooner,pursuit,20:A 24:B,0.10925,0
+64,changing,mpc_stream_500ms_sooner,rolling_mpc,20:A 24:B,0.10269,0
+64,changing,mpc_stream_500ms_sooner,streamingrua,20:A 24:B,0.10268,0
+64,changing,streamingrua_stream_500ms_sooner,pursuit,20:A 24:B,0.10925,0
+64,changing,streamingrua_stream_500ms_sooner,rolling_mpc,20:A 24:B,0.10269,0
+64,changing,streamingrua_stream_500ms_sooner,streamingrua,20:A 24:B,0.10268,0
+64,changing,final_at_tick_21,pursuit,21:B,0.06268,0
+64,changing,final_at_tick_21,rolling_mpc,21:B,0.09126,0
+64,changing,final_at_tick_21,streamingrua,21:B,0.02426,1
+64,changing,word_end,pursuit,5:A 19:B,0.03465,1
+64,changing,word_end,rolling_mpc,5:A 19:B,0.09127,0
+64,changing,word_end,streamingrua,5:A 19:B,0.02426,1
+65,changing,pursuit_stream,pursuit,21:A,0.20738,0
+65,changing,pursuit_stream,rolling_mpc,21:A,0.20675,0
+65,changing,pursuit_stream,streamingrua,21:A,0.20675,0
+65,changing,mpc_stream,pursuit,13:A 23:D,0.0822,0
+65,changing,mpc_stream,rolling_mpc,13:A 23:D,0.07817,0
+65,changing,mpc_stream,streamingrua,13:A 23:D,0.09469,0
+65,changing,streamingrua_stream,pursuit,20:A,0.20738,0
+65,changing,streamingrua_stream,rolling_mpc,20:A,0.20675,0
+65,changing,streamingrua_stream,streamingrua,20:A,0.20675,0
+65,changing,pursuit_stream_500ms_sooner,pursuit,19:A,0.20738,0
+65,changing,pursuit_stream_500ms_sooner,rolling_mpc,19:A,0.20675,0
+65,changing,pursuit_stream_500ms_sooner,streamingrua,19:A,0.20675,0
+65,changing,mpc_stream_500ms_sooner,pursuit,11:A 21:D,0.05504,0
+65,changing,mpc_stream_500ms_sooner,rolling_mpc,11:A 21:D,0.02628,1
+65,changing,mpc_stream_500ms_sooner,streamingrua,11:A 21:D,0.0947,0
+65,changing,streamingrua_stream_500ms_sooner,pursuit,18:A,0.20738,0
+65,changing,streamingrua_stream_500ms_sooner,rolling_mpc,18:A,0.20675,0
+65,changing,streamingrua_stream_500ms_sooner,streamingrua,18:A,0.20675,0
+65,changing,final_at_tick_21,pursuit,21:D,0.05504,0
+65,changing,final_at_tick_21,rolling_mpc,21:D,0.02628,1
+65,changing,final_at_tick_21,streamingrua,21:D,0.0947,0
+65,changing,word_end,pursuit,5:A 17:D,0.00411,1
+65,changing,word_end,rolling_mpc,5:A 17:D,0.02659,1
+65,changing,word_end,streamingrua,5:A 17:D,0.02536,1
+66,changing,pursuit_stream,pursuit,26:D,0.11673,0
+66,changing,pursuit_stream,rolling_mpc,26:D,0.11774,0
+66,changing,pursuit_stream,streamingrua,26:D,0.11766,0
+66,changing,mpc_stream,pursuit,26:D,0.11673,0
+66,changing,mpc_stream,rolling_mpc,26:D,0.11774,0
+66,changing,mpc_stream,streamingrua,26:D,0.11766,0
+66,changing,streamingrua_stream,pursuit,27:D,0.12992,0
+66,changing,streamingrua_stream,rolling_mpc,27:D,0.13082,0
+66,changing,streamingrua_stream,streamingrua,27:D,0.13076,0
+66,changing,pursuit_stream_500ms_sooner,pursuit,24:D,0.09045,0
+66,changing,pursuit_stream_500ms_sooner,rolling_mpc,24:D,0.0917,0
+66,changing,pursuit_stream_500ms_sooner,streamingrua,24:D,0.09161,0
+66,changing,mpc_stream_500ms_sooner,pursuit,24:D,0.09045,0
+66,changing,mpc_stream_500ms_sooner,rolling_mpc,24:D,0.0917,0
+66,changing,mpc_stream_500ms_sooner,streamingrua,24:D,0.09161,0
+66,changing,streamingrua_stream_500ms_sooner,pursuit,24:D,0.09045,0
+66,changing,streamingrua_stream_500ms_sooner,rolling_mpc,24:D,0.0917,0
+66,changing,streamingrua_stream_500ms_sooner,streamingrua,24:D,0.09161,0
+66,changing,final_at_tick_21,pursuit,21:D,0.05147,0
+66,changing,final_at_tick_21,rolling_mpc,21:D,0.02855,1
+66,changing,final_at_tick_21,streamingrua,21:D,0.07897,0
+66,changing,word_end,pursuit,5:A 18:D,0.01378,1
+66,changing,word_end,rolling_mpc,5:A 18:D,0.02855,1
+66,changing,word_end,streamingrua,5:A 18:D,0.02822,1
+67,changing,pursuit_stream,pursuit,15:A 22:B,0.05668,0
+67,changing,pursuit_stream,rolling_mpc,15:A 22:B,0.07623,0
+67,changing,pursuit_stream,streamingrua,15:A 22:B,0.07623,0
+67,changing,mpc_stream,pursuit,14:A 22:B,0.05668,0
+67,changing,mpc_stream,rolling_mpc,14:A 22:B,0.07623,0
+67,changing,mpc_stream,streamingrua,14:A 22:B,0.07623,0
+67,changing,streamingrua_stream,pursuit,14:A 22:B,0.05668,0
+67,changing,streamingrua_stream,rolling_mpc,14:A 22:B,0.07623,0
+67,changing,streamingrua_stream,streamingrua,14:A 22:B,0.07623,0
+67,changing,pursuit_stream_500ms_sooner,pursuit,13:A 21:B,0.04035,1
+67,changing,pursuit_stream_500ms_sooner,rolling_mpc,13:A 21:B,0.07625,0
+67,changing,pursuit_stream_500ms_sooner,streamingrua,13:A 21:B,0.07625,0
+67,changing,mpc_stream_500ms_sooner,pursuit,12:A 20:B,0.02647,1
+67,changing,mpc_stream_500ms_sooner,rolling_mpc,12:A 20:B,0.07625,0
+67,changing,mpc_stream_500ms_sooner,streamingrua,12:A 20:B,0.07625,0
+67,changing,streamingrua_stream_500ms_sooner,pursuit,12:A 20:B,0.02647,1
+67,changing,streamingrua_stream_500ms_sooner,rolling_mpc,12:A 20:B,0.07625,0
+67,changing,streamingrua_stream_500ms_sooner,streamingrua,12:A 20:B,0.07625,0
+67,changing,final_at_tick_21,pursuit,21:B,0.04035,1
+67,changing,final_at_tick_21,rolling_mpc,21:B,0.07625,0
+67,changing,final_at_tick_21,streamingrua,21:B,0.07625,0
+67,changing,word_end,pursuit,6:A 17:B,0.00084,1
+67,changing,word_end,rolling_mpc,6:A 17:B,0.0241,1
+67,changing,word_end,streamingrua,6:A 17:B,0.0241,1
+68,changing,pursuit_stream,pursuit,20:A 22:C,0.21726,0
+68,changing,pursuit_stream,rolling_mpc,20:A 22:C,0.0537,0
+68,changing,pursuit_stream,streamingrua,20:A 22:C,0.06488,0
+68,changing,mpc_stream,pursuit,19:A,0.36238,0
+68,changing,mpc_stream,rolling_mpc,19:A,0.34531,0
+68,changing,mpc_stream,streamingrua,19:A,0.34528,0
+68,changing,streamingrua_stream,pursuit,23:C,0.23316,0
+68,changing,streamingrua_stream,rolling_mpc,23:C,0.08333,0
+68,changing,streamingrua_stream,streamingrua,23:C,0.08672,0
+68,changing,pursuit_stream_500ms_sooner,pursuit,18:A 20:C,0.18783,0
+68,changing,pursuit_stream_500ms_sooner,rolling_mpc,18:A 20:C,0.02351,1
+68,changing,pursuit_stream_500ms_sooner,streamingrua,18:A 20:C,0.02872,1
+68,changing,mpc_stream_500ms_sooner,pursuit,17:A,0.36238,0
+68,changing,mpc_stream_500ms_sooner,rolling_mpc,17:A,0.34531,0
+68,changing,mpc_stream_500ms_sooner,streamingrua,17:A,0.34528,0
+68,changing,streamingrua_stream_500ms_sooner,pursuit,21:C,0.20203,0
+68,changing,streamingrua_stream_500ms_sooner,rolling_mpc,21:C,0.02351,1
+68,changing,streamingrua_stream_500ms_sooner,streamingrua,21:C,0.04777,1
+68,changing,final_at_tick_21,pursuit,21:C,0.20203,0
+68,changing,final_at_tick_21,rolling_mpc,21:C,0.02351,1
+68,changing,final_at_tick_21,streamingrua,21:C,0.04777,1
+68,changing,word_end,pursuit,5:A 17:C,0.1458,0
+68,changing,word_end,rolling_mpc,5:A 17:C,0.02351,1
+68,changing,word_end,streamingrua,5:A 17:C,0.02037,1
+69,progressive,pursuit_stream,pursuit,24:B,0.10631,0
+69,progressive,pursuit_stream,rolling_mpc,24:B,0.10022,0
+69,progressive,pursuit_stream,streamingrua,24:B,0.10022,0
+69,progressive,mpc_stream,pursuit,,0.24548,0
+69,progressive,mpc_stream,rolling_mpc,,0.2353,0
+69,progressive,mpc_stream,streamingrua,,0.23557,0
+69,progressive,streamingrua_stream,pursuit,,0.24548,0
+69,progressive,streamingrua_stream,rolling_mpc,,0.2353,0
+69,progressive,streamingrua_stream,streamingrua,,0.23557,0
+69,progressive,pursuit_stream_500ms_sooner,pursuit,22:B,0.07447,0
+69,progressive,pursuit_stream_500ms_sooner,rolling_mpc,22:B,0.09246,0
+69,progressive,pursuit_stream_500ms_sooner,streamingrua,22:B,0.05065,0
+69,progressive,mpc_stream_500ms_sooner,pursuit,,0.24548,0
+69,progressive,mpc_stream_500ms_sooner,rolling_mpc,,0.2353,0
+69,progressive,mpc_stream_500ms_sooner,streamingrua,,0.23557,0
+69,progressive,streamingrua_stream_500ms_sooner,pursuit,,0.24548,0
+69,progressive,streamingrua_stream_500ms_sooner,rolling_mpc,,0.2353,0
+69,progressive,streamingrua_stream_500ms_sooner,streamingrua,,0.23557,0
+69,progressive,final_at_tick_21,pursuit,21:B,0.0592,0
+69,progressive,final_at_tick_21,rolling_mpc,21:B,0.09247,0
+69,progressive,final_at_tick_21,streamingrua,21:B,0.02418,1
+69,progressive,word_end,pursuit,5:A 21:B,0.0592,0
+69,progressive,word_end,rolling_mpc,5:A 21:B,0.09247,0
+69,progressive,word_end,streamingrua,5:A 21:B,0.02418,1
+70,progressive,pursuit_stream,pursuit,27:D,0.13058,0
+70,progressive,pursuit_stream,rolling_mpc,27:D,0.13178,0
+70,progressive,pursuit_stream,streamingrua,27:D,0.13178,0
+70,progressive,mpc_stream,pursuit,13:A 25:D,0.10402,0
+70,progressive,mpc_stream,rolling_mpc,13:A 25:D,0.10567,0
+70,progressive,mpc_stream,streamingrua,13:A 25:D,0.10567,0
+70,progressive,streamingrua_stream,pursuit,25:D,0.10402,0
+70,progressive,streamingrua_stream,rolling_mpc,25:D,0.10567,0
+70,progressive,streamingrua_stream,streamingrua,25:D,0.10567,0
+70,progressive,pursuit_stream_500ms_sooner,pursuit,25:D,0.10402,0
+70,progressive,pursuit_stream_500ms_sooner,rolling_mpc,25:D,0.10567,0
+70,progressive,pursuit_stream_500ms_sooner,streamingrua,25:D,0.10567,0
+70,progressive,mpc_stream_500ms_sooner,pursuit,11:A 23:D,0.07754,0
+70,progressive,mpc_stream_500ms_sooner,rolling_mpc,11:A 23:D,0.07911,0
+70,progressive,mpc_stream_500ms_sooner,streamingrua,11:A 23:D,0.09484,0
+70,progressive,streamingrua_stream_500ms_sooner,pursuit,23:D,0.07754,0
+70,progressive,streamingrua_stream_500ms_sooner,rolling_mpc,23:D,0.07911,0
+70,progressive,streamingrua_stream_500ms_sooner,streamingrua,23:D,0.09484,0
+70,progressive,final_at_tick_21,pursuit,21:D,0.05133,0
+70,progressive,final_at_tick_21,rolling_mpc,21:D,0.03027,1
+70,progressive,final_at_tick_21,streamingrua,21:D,0.09485,0
+70,progressive,word_end,pursuit,5:A 20:D,0.03842,1
+70,progressive,word_end,rolling_mpc,5:A 20:D,0.03027,1
+70,progressive,word_end,streamingrua,5:A 20:D,0.09485,0
+71,progressive,pursuit_stream,pursuit,23:A,0.24196,0
+71,progressive,pursuit_stream,rolling_mpc,23:A,0.23359,0
+71,progressive,pursuit_stream,streamingrua,23:A,0.23364,0
+71,progressive,mpc_stream,pursuit,,0.24196,0
+71,progressive,mpc_stream,rolling_mpc,,0.23359,0
+71,progressive,mpc_stream,streamingrua,,0.23364,0
+71,progressive,streamingrua_stream,pursuit,19:A,0.24196,0
+71,progressive,streamingrua_stream,rolling_mpc,19:A,0.23359,0
+71,progressive,streamingrua_stream,streamingrua,19:A,0.23364,0
+71,progressive,pursuit_stream_500ms_sooner,pursuit,22:A,0.24196,0
+71,progressive,pursuit_stream_500ms_sooner,rolling_mpc,22:A,0.23359,0
+71,progressive,pursuit_stream_500ms_sooner,streamingrua,22:A,0.23364,0
+71,progressive,mpc_stream_500ms_sooner,pursuit,,0.24196,0
+71,progressive,mpc_stream_500ms_sooner,rolling_mpc,,0.23359,0
+71,progressive,mpc_stream_500ms_sooner,streamingrua,,0.23364,0
+71,progressive,streamingrua_stream_500ms_sooner,pursuit,17:A,0.24196,0
+71,progressive,streamingrua_stream_500ms_sooner,rolling_mpc,17:A,0.23359,0
+71,progressive,streamingrua_stream_500ms_sooner,streamingrua,17:A,0.23364,0
+71,progressive,final_at_tick_21,pursuit,21:B,0.06455,0
+71,progressive,final_at_tick_21,rolling_mpc,21:B,0.08604,0
+71,progressive,final_at_tick_21,streamingrua,21:B,0.02418,1
+71,progressive,word_end,pursuit,5:A 21:B,0.06455,0
+71,progressive,word_end,rolling_mpc,5:A 21:B,0.08604,0
+71,progressive,word_end,streamingrua,5:A 21:B,0.02418,1
+72,progressive,pursuit_stream,pursuit,22:A,0.24191,0
+72,progressive,pursuit_stream,rolling_mpc,22:A,0.22996,0
+72,progressive,pursuit_stream,streamingrua,22:A,0.23202,0
+72,progressive,mpc_stream,pursuit,28:B,0.16998,0
+72,progressive,mpc_stream,rolling_mpc,28:B,0.14364,0
+72,progressive,mpc_stream,streamingrua,28:B,0.14399,0
+72,progressive,streamingrua_stream,pursuit,19:A 26:B,0.13601,0
+72,progressive,streamingrua_stream,rolling_mpc,19:A 26:B,0.1169,0
+72,progressive,streamingrua_stream,streamingrua,19:A 26:B,0.11689,0
+72,progressive,pursuit_stream_500ms_sooner,pursuit,20:A,0.24191,0
+72,progressive,pursuit_stream_500ms_sooner,rolling_mpc,20:A,0.22996,0
+72,progressive,pursuit_stream_500ms_sooner,streamingrua,20:A,0.23202,0
+72,progressive,mpc_stream_500ms_sooner,pursuit,26:B,0.13601,0
+72,progressive,mpc_stream_500ms_sooner,rolling_mpc,26:B,0.1169,0
+72,progressive,mpc_stream_500ms_sooner,streamingrua,26:B,0.11689,0
+72,progressive,streamingrua_stream_500ms_sooner,pursuit,17:A 24:B,0.10415,0
+72,progressive,streamingrua_stream_500ms_sooner,rolling_mpc,17:A 24:B,0.09044,0
+72,progressive,streamingrua_stream_500ms_sooner,streamingrua,17:A 24:B,0.09044,0
+72,progressive,final_at_tick_21,pursuit,21:B,0.05086,0
+72,progressive,final_at_tick_21,rolling_mpc,21:B,0.06098,0
+72,progressive,final_at_tick_21,streamingrua,21:B,0.02389,1
+72,progressive,word_end,pursuit,6:A 20:B,0.03587,1
+72,progressive,word_end,rolling_mpc,6:A 20:B,0.06098,0
+72,progressive,word_end,streamingrua,6:A 20:B,0.02389,1
+73,progressive,pursuit_stream,pursuit,,0.23571,0
+73,progressive,pursuit_stream,rolling_mpc,,0.22398,0
+73,progressive,pursuit_stream,streamingrua,,0.22398,0
+73,progressive,mpc_stream,pursuit,23:B,0.08208,0
+73,progressive,mpc_stream,rolling_mpc,23:B,0.08165,0
+73,progressive,mpc_stream,streamingrua,23:B,0.08165,0
+73,progressive,streamingrua_stream,pursuit,25:B,0.11509,0
+73,progressive,streamingrua_stream,rolling_mpc,25:B,0.10814,0
+73,progressive,streamingrua_stream,streamingrua,25:B,0.10814,0
+73,progressive,pursuit_stream_500ms_sooner,pursuit,,0.23571,0
+73,progressive,pursuit_stream_500ms_sooner,rolling_mpc,,0.22398,0
+73,progressive,pursuit_stream_500ms_sooner,streamingrua,,0.22398,0
+73,progressive,mpc_stream_500ms_sooner,pursuit,21:B,0.05419,0
+73,progressive,mpc_stream_500ms_sooner,rolling_mpc,21:B,0.07174,0
+73,progressive,mpc_stream_500ms_sooner,streamingrua,21:B,0.07174,0
+73,progressive,streamingrua_stream_500ms_sooner,pursuit,23:B,0.08208,0
+73,progressive,streamingrua_stream_500ms_sooner,rolling_mpc,23:B,0.08165,0
+73,progressive,streamingrua_stream_500ms_sooner,streamingrua,23:B,0.08165,0
+73,progressive,final_at_tick_21,pursuit,21:B,0.05419,0
+73,progressive,final_at_tick_21,rolling_mpc,21:B,0.07174,0
+73,progressive,final_at_tick_21,streamingrua,21:B,0.07174,0
+73,progressive,word_end,pursuit,5:A 21:B,0.05419,0
+73,progressive,word_end,rolling_mpc,5:A 21:B,0.07174,0
+73,progressive,word_end,streamingrua,5:A 21:B,0.07174,0
+74,repeated,pursuit_stream,pursuit,24:D 30:B,0.28807,0
+74,repeated,pursuit_stream,rolling_mpc,24:D 30:B,0.28361,0
+74,repeated,pursuit_stream,streamingrua,24:D 30:B,0.26579,0
+74,repeated,mpc_stream,pursuit,18:A 27:B,0.1706,0
+74,repeated,mpc_stream,rolling_mpc,18:A 27:B,0.16125,0
+74,repeated,mpc_stream,streamingrua,18:A 27:B,0.16125,0
+74,repeated,streamingrua_stream,pursuit,20:A,0.25556,0
+74,repeated,streamingrua_stream,rolling_mpc,20:A,0.24777,0
+74,repeated,streamingrua_stream,streamingrua,20:A,0.24777,0
+74,repeated,pursuit_stream_500ms_sooner,pursuit,22:D 29:B,0.28646,0
+74,repeated,pursuit_stream_500ms_sooner,rolling_mpc,22:D 29:B,0.28101,0
+74,repeated,pursuit_stream_500ms_sooner,streamingrua,22:D 29:B,0.23655,0
+74,repeated,mpc_stream_500ms_sooner,pursuit,16:A 25:B,0.13867,0
+74,repeated,mpc_stream_500ms_sooner,rolling_mpc,16:A 25:B,0.13474,0
+74,repeated,mpc_stream_500ms_sooner,streamingrua,16:A 25:B,0.12992,0
+74,repeated,streamingrua_stream_500ms_sooner,pursuit,18:A,0.25556,0
+74,repeated,streamingrua_stream_500ms_sooner,rolling_mpc,18:A,0.24777,0
+74,repeated,streamingrua_stream_500ms_sooner,streamingrua,18:A,0.24777,0
+74,repeated,final_at_tick_21,pursuit,21:B,0.08076,0
+74,repeated,final_at_tick_21,rolling_mpc,21:B,0.09326,0
+74,repeated,final_at_tick_21,streamingrua,21:B,0.024,1
+74,repeated,word_end,pursuit,5:A 15:D 21:B,0.16248,0
+74,repeated,word_end,rolling_mpc,5:A 15:D 21:B,0.09422,0
+74,repeated,word_end,streamingrua,5:A 15:D 21:B,0.09419,0
+75,repeated,pursuit_stream,pursuit,18:A 23:B 27:D,0.17557,0
+75,repeated,pursuit_stream,rolling_mpc,18:A 23:B 27:D,0.17547,0
+75,repeated,pursuit_stream,streamingrua,18:A 23:B 27:D,0.19331,0
+75,repeated,mpc_stream,pursuit,19:B 27:D,0.22885,0
+75,repeated,mpc_stream,rolling_mpc,19:B 27:D,0.18277,0
+75,repeated,mpc_stream,streamingrua,19:B 27:D,0.24608,0
+75,repeated,streamingrua_stream,pursuit,26:B,0.27016,0
+75,repeated,streamingrua_stream,rolling_mpc,26:B,0.27572,0
+75,repeated,streamingrua_stream,streamingrua,26:B,0.27572,0
+75,repeated,pursuit_stream_500ms_sooner,pursuit,16:A 21:B 25:D,0.14914,0
+75,repeated,pursuit_stream_500ms_sooner,rolling_mpc,16:A 21:B 25:D,0.12988,0
+75,repeated,pursuit_stream_500ms_sooner,streamingrua,16:A 21:B 25:D,0.19315,0
+75,repeated,mpc_stream_500ms_sooner,pursuit,17:B 25:D,0.20244,0
+75,repeated,mpc_stream_500ms_sooner,rolling_mpc,17:B 25:D,0.19316,0
+75,repeated,mpc_stream_500ms_sooner,streamingrua,17:B 25:D,0.19315,0
+75,repeated,streamingrua_stream_500ms_sooner,pursuit,24:B,0.3001,0
+75,repeated,streamingrua_stream_500ms_sooner,rolling_mpc,24:B,0.30157,0
+75,repeated,streamingrua_stream_500ms_sooner,streamingrua,24:B,0.30613,0
+75,repeated,final_at_tick_21,pursuit,21:D,0.04254,1
+75,repeated,final_at_tick_21,rolling_mpc,21:D,0.02476,1
+75,repeated,final_at_tick_21,streamingrua,21:D,0.08769,0
+75,repeated,word_end,pursuit,5:A 14:B 21:D,0.13591,0
+75,repeated,word_end,rolling_mpc,5:A 14:B 21:D,0.08771,0
+75,repeated,word_end,streamingrua,5:A 14:B 21:D,0.08769,0
+76,repeated,pursuit_stream,pursuit,24:D,0.34416,0
+76,repeated,pursuit_stream,rolling_mpc,24:D,0.34332,0
+76,repeated,pursuit_stream,streamingrua,24:D,0.32818,0
+76,repeated,mpc_stream,pursuit,,0.25675,0
+76,repeated,mpc_stream,rolling_mpc,,0.24803,0
+76,repeated,mpc_stream,streamingrua,,0.24803,0
+76,repeated,streamingrua_stream,pursuit,19:A 26:B,0.15497,0
+76,repeated,streamingrua_stream,rolling_mpc,19:A 26:B,0.14605,0
+76,repeated,streamingrua_stream,streamingrua,19:A 26:B,0.14605,0
+76,repeated,pursuit_stream_500ms_sooner,pursuit,22:D,0.36949,0
+76,repeated,pursuit_stream_500ms_sooner,rolling_mpc,22:D,0.36858,0
+76,repeated,pursuit_stream_500ms_sooner,streamingrua,22:D,0.32817,0
+76,repeated,mpc_stream_500ms_sooner,pursuit,,0.25675,0
+76,repeated,mpc_stream_500ms_sooner,rolling_mpc,,0.24803,0
+76,repeated,mpc_stream_500ms_sooner,streamingrua,,0.24803,0
+76,repeated,streamingrua_stream_500ms_sooner,pursuit,17:A 24:B,0.12221,0
+76,repeated,streamingrua_stream_500ms_sooner,rolling_mpc,17:A 24:B,0.11955,0
+76,repeated,streamingrua_stream_500ms_sooner,streamingrua,17:A 24:B,0.10365,0
+76,repeated,final_at_tick_21,pursuit,21:B,0.07728,0
+76,repeated,final_at_tick_21,rolling_mpc,21:B,0.09292,0
+76,repeated,final_at_tick_21,streamingrua,21:B,0.02422,1
+76,repeated,word_end,pursuit,5:A 14:D 20:B,0.14718,0
+76,repeated,word_end,rolling_mpc,5:A 14:D 20:B,0.09298,0
+76,repeated,word_end,streamingrua,5:A 14:D 20:B,0.09292,0
+77,repeated,pursuit_stream,pursuit,19:A 25:B,0.1272,0
+77,repeated,pursuit_stream,rolling_mpc,19:A 25:B,0.12481,0
+77,repeated,pursuit_stream,streamingrua,19:A 25:B,0.12481,0
+77,repeated,mpc_stream,pursuit,27:B,0.15964,0
+77,repeated,mpc_stream,rolling_mpc,27:B,0.15131,0
+77,repeated,mpc_stream,streamingrua,27:B,0.15131,0
+77,repeated,streamingrua_stream,pursuit,23:A,0.24539,0
+77,repeated,streamingrua_stream,rolling_mpc,23:A,0.2353,0
+77,repeated,streamingrua_stream,streamingrua,23:A,0.2353,0
+77,repeated,pursuit_stream_500ms_sooner,pursuit,17:A 23:B,0.09783,0
+77,repeated,pursuit_stream_500ms_sooner,rolling_mpc,17:A 23:B,0.09832,0
+77,repeated,pursuit_stream_500ms_sooner,streamingrua,17:A 23:B,0.07679,0
+77,repeated,mpc_stream_500ms_sooner,pursuit,25:B,0.1272,0
+77,repeated,mpc_stream_500ms_sooner,rolling_mpc,25:B,0.12481,0
+77,repeated,mpc_stream_500ms_sooner,streamingrua,25:B,0.12481,0
+77,repeated,streamingrua_stream_500ms_sooner,pursuit,21:A,0.24539,0
+77,repeated,streamingrua_stream_500ms_sooner,rolling_mpc,21:A,0.2353,0
+77,repeated,streamingrua_stream_500ms_sooner,streamingrua,21:A,0.2353,0
+77,repeated,final_at_tick_21,pursuit,21:B,0.07131,0
+77,repeated,final_at_tick_21,rolling_mpc,21:B,0.09059,0
+77,repeated,final_at_tick_21,streamingrua,21:B,0.02389,1
+77,repeated,word_end,pursuit,6:A 15:D 21:B,0.15222,0
+77,repeated,word_end,rolling_mpc,6:A 15:D 21:B,0.09135,0
+77,repeated,word_end,streamingrua,6:A 15:D 21:B,0.09135,0
+78,none,pursuit_stream,pursuit,,0.0008,1
+78,none,pursuit_stream,rolling_mpc,,0.0194,1
+78,none,pursuit_stream,streamingrua,,0.01939,1
+78,none,mpc_stream,pursuit,21:A,0.0008,1
+78,none,mpc_stream,rolling_mpc,21:A,0.0194,1
+78,none,mpc_stream,streamingrua,21:A,0.01939,1
+78,none,streamingrua_stream,pursuit,17:A,0.0008,1
+78,none,streamingrua_stream,rolling_mpc,17:A,0.0194,1
+78,none,streamingrua_stream,streamingrua,17:A,0.01939,1
+78,none,pursuit_stream_500ms_sooner,pursuit,,0.0008,1
+78,none,pursuit_stream_500ms_sooner,rolling_mpc,,0.0194,1
+78,none,pursuit_stream_500ms_sooner,streamingrua,,0.01939,1
+78,none,mpc_stream_500ms_sooner,pursuit,19:A,0.0008,1
+78,none,mpc_stream_500ms_sooner,rolling_mpc,19:A,0.0194,1
+78,none,mpc_stream_500ms_sooner,streamingrua,19:A,0.01939,1
+78,none,streamingrua_stream_500ms_sooner,pursuit,15:A,0.0008,1
+78,none,streamingrua_stream_500ms_sooner,rolling_mpc,15:A,0.0194,1
+78,none,streamingrua_stream_500ms_sooner,streamingrua,15:A,0.01939,1
+78,none,final_at_tick_21,pursuit,21:A,0.0008,1
+78,none,final_at_tick_21,rolling_mpc,21:A,0.0194,1
+78,none,final_at_tick_21,streamingrua,21:A,0.01939,1
+78,none,word_end,pursuit,6:A,0.0008,1
+78,none,word_end,rolling_mpc,6:A,0.0194,1
+78,none,word_end,streamingrua,6:A,0.01939,1
+79,none,pursuit_stream,pursuit,15:A,0.00122,1
+79,none,pursuit_stream,rolling_mpc,15:A,0.02386,1
+79,none,pursuit_stream,streamingrua,15:A,0.02386,1
+79,none,mpc_stream,pursuit,15:A,0.00122,1
+79,none,mpc_stream,rolling_mpc,15:A,0.02386,1
+79,none,mpc_stream,streamingrua,15:A,0.02386,1
+79,none,streamingrua_stream,pursuit,15:A,0.00122,1
+79,none,streamingrua_stream,rolling_mpc,15:A,0.02386,1
+79,none,streamingrua_stream,streamingrua,15:A,0.02386,1
+79,none,pursuit_stream_500ms_sooner,pursuit,14:A,0.00122,1
+79,none,pursuit_stream_500ms_sooner,rolling_mpc,14:A,0.02386,1
+79,none,pursuit_stream_500ms_sooner,streamingrua,14:A,0.02386,1
+79,none,mpc_stream_500ms_sooner,pursuit,13:A,0.00122,1
+79,none,mpc_stream_500ms_sooner,rolling_mpc,13:A,0.02386,1
+79,none,mpc_stream_500ms_sooner,streamingrua,13:A,0.02386,1
+79,none,streamingrua_stream_500ms_sooner,pursuit,13:A,0.00122,1
+79,none,streamingrua_stream_500ms_sooner,rolling_mpc,13:A,0.02386,1
+79,none,streamingrua_stream_500ms_sooner,streamingrua,13:A,0.02386,1
+79,none,final_at_tick_21,pursuit,21:A,0.00122,1
+79,none,final_at_tick_21,rolling_mpc,21:A,0.02386,1
+79,none,final_at_tick_21,streamingrua,21:A,0.02386,1
+79,none,word_end,pursuit,5:A,0.00122,1
+79,none,word_end,rolling_mpc,5:A,0.02386,1
+79,none,word_end,streamingrua,5:A,0.02386,1
+80,changing,pursuit_stream,pursuit,22:A 27:B,0.16077,0
+80,changing,pursuit_stream,rolling_mpc,22:A 27:B,0.15226,0
+80,changing,pursuit_stream,streamingrua,22:A 27:B,0.15226,0
+80,changing,mpc_stream,pursuit,26:B,0.14453,0
+80,changing,mpc_stream,rolling_mpc,26:B,0.13902,0
+80,changing,mpc_stream,streamingrua,26:B,0.13902,0
+80,changing,streamingrua_stream,pursuit,22:A 27:B,0.16077,0
+80,changing,streamingrua_stream,rolling_mpc,22:A 27:B,0.15226,0
+80,changing,streamingrua_stream,streamingrua,22:A 27:B,0.15226,0
+80,changing,pursuit_stream_500ms_sooner,pursuit,20:A 24:B,0.11348,0
+80,changing,pursuit_stream_500ms_sooner,rolling_mpc,20:A 24:B,0.11252,0
+80,changing,pursuit_stream_500ms_sooner,streamingrua,20:A 24:B,0.10376,0
+80,changing,mpc_stream_500ms_sooner,pursuit,24:B,0.11348,0
+80,changing,mpc_stream_500ms_sooner,rolling_mpc,24:B,0.11252,0
+80,changing,mpc_stream_500ms_sooner,streamingrua,24:B,0.10376,0
+80,changing,streamingrua_stream_500ms_sooner,pursuit,20:A 24:B,0.11348,0
+80,changing,streamingrua_stream_500ms_sooner,rolling_mpc,20:A 24:B,0.11252,0
+80,changing,streamingrua_stream_500ms_sooner,streamingrua,20:A 24:B,0.10376,0
+80,changing,final_at_tick_21,pursuit,21:B,0.0711,0
+80,changing,final_at_tick_21,rolling_mpc,21:B,0.10068,0
+80,changing,final_at_tick_21,streamingrua,21:B,0.02437,1
+80,changing,word_end,pursuit,5:A 19:B,0.04503,1
+80,changing,word_end,rolling_mpc,5:A 19:B,0.1007,0
+80,changing,word_end,streamingrua,5:A 19:B,0.02437,1
+81,changing,pursuit_stream,pursuit,25:C,0.25314,0
+81,changing,pursuit_stream,rolling_mpc,25:C,0.13736,0
+81,changing,pursuit_stream,streamingrua,25:C,0.13464,0
+81,changing,mpc_stream,pursuit,22:C,0.20927,0
+81,changing,mpc_stream,rolling_mpc,22:C,0.04917,1
+81,changing,mpc_stream,streamingrua,22:C,0.04624,1
+81,changing,streamingrua_stream,pursuit,22:C,0.20927,0
+81,changing,streamingrua_stream,rolling_mpc,22:C,0.04917,1
+81,changing,streamingrua_stream,streamingrua,22:C,0.04624,1
+81,changing,pursuit_stream_500ms_sooner,pursuit,23:C,0.2233,0
+81,changing,pursuit_stream_500ms_sooner,rolling_mpc,23:C,0.07898,0
+81,changing,pursuit_stream_500ms_sooner,streamingrua,23:C,0.07619,0
+81,changing,mpc_stream_500ms_sooner,pursuit,20:C,0.1824,0
+81,changing,mpc_stream_500ms_sooner,rolling_mpc,20:C,0.01991,1
+81,changing,mpc_stream_500ms_sooner,streamingrua,20:C,0.01991,1
+81,changing,streamingrua_stream_500ms_sooner,pursuit,20:C,0.1824,0
+81,changing,streamingrua_stream_500ms_sooner,rolling_mpc,20:C,0.01991,1
+81,changing,streamingrua_stream_500ms_sooner,streamingrua,20:C,0.01991,1
+81,changing,final_at_tick_21,pursuit,21:C,0.19571,0
+81,changing,final_at_tick_21,rolling_mpc,21:C,0.02283,1
+81,changing,final_at_tick_21,streamingrua,21:C,0.01991,1
+81,changing,word_end,pursuit,6:A 17:C,0.14194,0
+81,changing,word_end,rolling_mpc,6:A 17:C,0.01991,1
+81,changing,word_end,streamingrua,6:A 17:C,0.01991,1
+82,changing,pursuit_stream,pursuit,22:A,0.242,0
+82,changing,pursuit_stream,rolling_mpc,22:A,0.2337,0
+82,changing,pursuit_stream,streamingrua,22:A,0.2337,0
+82,changing,mpc_stream,pursuit,15:A 24:B,0.10918,0
+82,changing,mpc_stream,rolling_mpc,15:A 24:B,0.10343,0
+82,changing,mpc_stream,streamingrua,15:A 24:B,0.10343,0
+82,changing,streamingrua_stream,pursuit,15:A 25:B,0.12738,0
+82,changing,streamingrua_stream,rolling_mpc,15:A 25:B,0.1185,0
+82,changing,streamingrua_stream,streamingrua,15:A 25:B,0.1185,0
+82,changing,pursuit_stream_500ms_sooner,pursuit,20:A,0.242,0
+82,changing,pursuit_stream_500ms_sooner,rolling_mpc,20:A,0.2337,0
+82,changing,pursuit_stream_500ms_sooner,streamingrua,20:A,0.2337,0
+82,changing,mpc_stream_500ms_sooner,pursuit,14:A 22:B,0.07783,0
+82,changing,mpc_stream_500ms_sooner,rolling_mpc,14:A 22:B,0.05045,0
+82,changing,mpc_stream_500ms_sooner,streamingrua,14:A 22:B,0.05045,0
+82,changing,streamingrua_stream_500ms_sooner,pursuit,13:A 23:B,0.09264,0
+82,changing,streamingrua_stream_500ms_sooner,rolling_mpc,13:A 23:B,0.07693,0
+82,changing,streamingrua_stream_500ms_sooner,streamingrua,13:A 23:B,0.07693,0
+82,changing,final_at_tick_21,pursuit,21:B,0.06458,0
+82,changing,final_at_tick_21,rolling_mpc,21:B,0.024,1
+82,changing,final_at_tick_21,streamingrua,21:B,0.024,1
+82,changing,word_end,pursuit,5:A 18:B,0.02491,1
+82,changing,word_end,rolling_mpc,5:A 18:B,0.024,1
+82,changing,word_end,streamingrua,5:A 18:B,0.024,1
+83,changing,pursuit_stream,pursuit,22:A 24:D,0.09113,0
+83,changing,pursuit_stream,rolling_mpc,22:A 24:D,0.09488,0
+83,changing,pursuit_stream,streamingrua,22:A 24:D,0.09488,0
+83,changing,mpc_stream,pursuit,23:D,0.07811,0
+83,changing,mpc_stream,rolling_mpc,23:D,0.07788,0
+83,changing,mpc_stream,streamingrua,23:D,0.07788,0
+83,changing,streamingrua_stream,pursuit,23:A,0.2009,0
+83,changing,streamingrua_stream,rolling_mpc,23:A,0.20237,0
+83,changing,streamingrua_stream,streamingrua,23:A,0.20237,0
+83,changing,pursuit_stream_500ms_sooner,pursuit,20:A 22:D,0.06521,0
+83,changing,pursuit_stream_500ms_sooner,rolling_mpc,20:A 22:D,0.05415,0
+83,changing,pursuit_stream_500ms_sooner,streamingrua,20:A 22:D,0.05415,0
+83,changing,mpc_stream_500ms_sooner,pursuit,21:D,0.05246,0
+83,changing,mpc_stream_500ms_sooner,rolling_mpc,21:D,0.03451,1
+83,changing,mpc_stream_500ms_sooner,streamingrua,21:D,0.03451,1
+83,changing,streamingrua_stream_500ms_sooner,pursuit,21:A,0.2009,0
+83,changing,streamingrua_stream_500ms_sooner,rolling_mpc,21:A,0.20237,0
+83,changing,streamingrua_stream_500ms_sooner,streamingrua,21:A,0.20237,0
+83,changing,final_at_tick_21,pursuit,21:D,0.05246,0
+83,changing,final_at_tick_21,rolling_mpc,21:D,0.03451,1
+83,changing,final_at_tick_21,streamingrua,21:D,0.03451,1
+83,changing,word_end,pursuit,6:A 18:D,0.01586,1
+83,changing,word_end,rolling_mpc,6:A 18:D,0.03451,1
+83,changing,word_end,streamingrua,6:A 18:D,0.03451,1
+84,changing,pursuit_stream,pursuit,16:A 23:B,0.09656,0
+84,changing,pursuit_stream,rolling_mpc,16:A 23:B,0.08817,0
+84,changing,pursuit_stream,streamingrua,16:A 23:B,0.07737,0
+84,changing,mpc_stream,pursuit,15:A 22:B,0.07883,0
+84,changing,mpc_stream,rolling_mpc,15:A 22:B,0.07495,0
+84,changing,mpc_stream,streamingrua,15:A 22:B,0.05089,0
+84,changing,streamingrua_stream,pursuit,23:B,0.09656,0
+84,changing,streamingrua_stream,rolling_mpc,23:B,0.08817,0
+84,changing,streamingrua_stream,streamingrua,23:B,0.07737,0
+84,changing,pursuit_stream_500ms_sooner,pursuit,14:A 21:B,0.06196,0
+84,changing,pursuit_stream_500ms_sooner,rolling_mpc,14:A 21:B,0.0742,0
+84,changing,pursuit_stream_500ms_sooner,streamingrua,14:A 21:B,0.02443,1
+84,changing,mpc_stream_500ms_sooner,pursuit,13:A 20:B,0.047,1
+84,changing,mpc_stream_500ms_sooner,rolling_mpc,13:A 20:B,0.0742,0
+84,changing,mpc_stream_500ms_sooner,streamingrua,13:A 20:B,0.02443,1
+84,changing,streamingrua_stream_500ms_sooner,pursuit,21:B,0.06196,0
+84,changing,streamingrua_stream_500ms_sooner,rolling_mpc,21:B,0.0742,0
+84,changing,streamingrua_stream_500ms_sooner,streamingrua,21:B,0.02443,1
+84,changing,final_at_tick_21,pursuit,21:B,0.06196,0
+84,changing,final_at_tick_21,rolling_mpc,21:B,0.0742,0
+84,changing,final_at_tick_21,streamingrua,21:B,0.02443,1
+84,changing,word_end,pursuit,6:A 18:B,0.02059,1
+84,changing,word_end,rolling_mpc,6:A 18:B,0.0742,0
+84,changing,word_end,streamingrua,6:A 18:B,0.02443,1
+85,progressive,pursuit_stream,pursuit,27:B,0.15305,0
+85,progressive,pursuit_stream,rolling_mpc,27:B,0.13743,0
+85,progressive,pursuit_stream,streamingrua,27:B,0.13743,0
+85,progressive,mpc_stream,pursuit,24:A,0.23525,0
+85,progressive,mpc_stream,rolling_mpc,24:A,0.22692,0
+85,progressive,mpc_stream,streamingrua,24:A,0.22692,0
+85,progressive,streamingrua_stream,pursuit,19:A 27:B,0.15305,0
+85,progressive,streamingrua_stream,rolling_mpc,19:A 27:B,0.13743,0
+85,progressive,streamingrua_stream,streamingrua,19:A 27:B,0.13743,0
+85,progressive,pursuit_stream_500ms_sooner,pursuit,25:B,0.1189,0
+85,progressive,pursuit_stream_500ms_sooner,rolling_mpc,25:B,0.11095,0
+85,progressive,pursuit_stream_500ms_sooner,streamingrua,25:B,0.11095,0
+85,progressive,mpc_stream_500ms_sooner,pursuit,22:A,0.23525,0
+85,progressive,mpc_stream_500ms_sooner,rolling_mpc,22:A,0.22692,0
+85,progressive,mpc_stream_500ms_sooner,streamingrua,22:A,0.22692,0
+85,progressive,streamingrua_stream_500ms_sooner,pursuit,17:A 25:B,0.1189,0
+85,progressive,streamingrua_stream_500ms_sooner,rolling_mpc,17:A 25:B,0.11095,0
+85,progressive,streamingrua_stream_500ms_sooner,streamingrua,17:A 25:B,0.11095,0
+85,progressive,final_at_tick_21,pursuit,21:B,0.05689,0
+85,progressive,final_at_tick_21,rolling_mpc,21:B,0.08704,0
+85,progressive,final_at_tick_21,streamingrua,21:B,0.02392,1
+85,progressive,word_end,pursuit,5:A 21:B,0.05689,0
+85,progressive,word_end,rolling_mpc,5:A 21:B,0.08704,0
+85,progressive,word_end,streamingrua,5:A 21:B,0.02392,1
+86,progressive,pursuit_stream,pursuit,23:A,0.23819,0
+86,progressive,pursuit_stream,rolling_mpc,23:A,0.22575,0
+86,progressive,pursuit_stream,streamingrua,23:A,0.22575,0
+86,progressive,mpc_stream,pursuit,28:B,0.16605,0
+86,progressive,mpc_stream,rolling_mpc,28:B,0.14411,0
+86,progressive,mpc_stream,streamingrua,28:B,0.14411,0
+86,progressive,streamingrua_stream,pursuit,24:A 28:B,0.16605,0
+86,progressive,streamingrua_stream,rolling_mpc,24:A 28:B,0.14411,0
+86,progressive,streamingrua_stream,streamingrua,24:A 28:B,0.14411,0
+86,progressive,pursuit_stream_500ms_sooner,pursuit,21:A,0.23819,0
+86,progressive,pursuit_stream_500ms_sooner,rolling_mpc,21:A,0.22575,0
+86,progressive,pursuit_stream_500ms_sooner,streamingrua,21:A,0.22575,0
+86,progressive,mpc_stream_500ms_sooner,pursuit,26:B,0.13219,0
+86,progressive,mpc_stream_500ms_sooner,rolling_mpc,26:B,0.11768,0
+86,progressive,mpc_stream_500ms_sooner,streamingrua,26:B,0.11768,0
+86,progressive,streamingrua_stream_500ms_sooner,pursuit,22:A 26:B,0.13219,0
+86,progressive,streamingrua_stream_500ms_sooner,rolling_mpc,22:A 26:B,0.11768,0
+86,progressive,streamingrua_stream_500ms_sooner,streamingrua,22:A 26:B,0.11768,0
+86,progressive,final_at_tick_21,pursuit,21:B,0.05011,0
+86,progressive,final_at_tick_21,rolling_mpc,21:B,0.02392,1
+86,progressive,final_at_tick_21,streamingrua,21:B,0.02392,1
+86,progressive,word_end,pursuit,5:A 21:B,0.05011,0
+86,progressive,word_end,rolling_mpc,5:A 21:B,0.02392,1
+86,progressive,word_end,streamingrua,5:A 21:B,0.02392,1
+87,progressive,pursuit_stream,pursuit,26:B,0.14685,0
+87,progressive,pursuit_stream,rolling_mpc,26:B,0.13147,0
+87,progressive,pursuit_stream,streamingrua,26:B,0.13147,0
+87,progressive,mpc_stream,pursuit,26:A,0.25312,0
+87,progressive,mpc_stream,rolling_mpc,26:A,0.2428,0
+87,progressive,mpc_stream,streamingrua,26:A,0.2428,0
+87,progressive,streamingrua_stream,pursuit,23:B,0.09557,0
+87,progressive,streamingrua_stream,rolling_mpc,23:B,0.09177,0
+87,progressive,streamingrua_stream,streamingrua,23:B,0.09177,0
+87,progressive,pursuit_stream_500ms_sooner,pursuit,24:B,0.11227,0
+87,progressive,pursuit_stream_500ms_sooner,rolling_mpc,24:B,0.10501,0
+87,progressive,pursuit_stream_500ms_sooner,streamingrua,24:B,0.10501,0
+87,progressive,mpc_stream_500ms_sooner,pursuit,24:A,0.25312,0
+87,progressive,mpc_stream_500ms_sooner,rolling_mpc,24:A,0.2428,0
+87,progressive,mpc_stream_500ms_sooner,streamingrua,24:A,0.2428,0
+87,progressive,streamingrua_stream_500ms_sooner,pursuit,22:B,0.07994,0
+87,progressive,streamingrua_stream_500ms_sooner,rolling_mpc,22:B,0.08599,0
+87,progressive,streamingrua_stream_500ms_sooner,streamingrua,22:B,0.08599,0
+87,progressive,final_at_tick_21,pursuit,21:B,0.06447,0
+87,progressive,final_at_tick_21,rolling_mpc,21:B,0.086,0
+87,progressive,final_at_tick_21,streamingrua,21:B,0.086,0
+87,progressive,word_end,pursuit,5:A 21:B,0.06447,0
+87,progressive,word_end,rolling_mpc,5:A 21:B,0.086,0
+87,progressive,word_end,streamingrua,5:A 21:B,0.086,0
+88,progressive,pursuit_stream,pursuit,23:A,0.20086,0
+88,progressive,pursuit_stream,rolling_mpc,23:A,0.20229,0
+88,progressive,pursuit_stream,streamingrua,23:A,0.20229,0
+88,progressive,mpc_stream,pursuit,,0.20086,0
+88,progressive,mpc_stream,rolling_mpc,,0.20229,0
+88,progressive,mpc_stream,streamingrua,,0.20229,0
+88,progressive,streamingrua_stream,pursuit,25:D,0.10613,0
+88,progressive,streamingrua_stream,rolling_mpc,25:D,0.10885,0
+88,progressive,streamingrua_stream,streamingrua,25:D,0.10885,0
+88,progressive,pursuit_stream_500ms_sooner,pursuit,22:A,0.20086,0
+88,progressive,pursuit_stream_500ms_sooner,rolling_mpc,22:A,0.20229,0
+88,progressive,pursuit_stream_500ms_sooner,streamingrua,22:A,0.20229,0
+88,progressive,mpc_stream_500ms_sooner,pursuit,,0.20086,0
+88,progressive,mpc_stream_500ms_sooner,rolling_mpc,,0.20229,0
+88,progressive,mpc_stream_500ms_sooner,streamingrua,,0.20229,0
+88,progressive,streamingrua_stream_500ms_sooner,pursuit,23:D,0.08006,0
+88,progressive,streamingrua_stream_500ms_sooner,rolling_mpc,23:D,0.07926,0
+88,progressive,streamingrua_stream_500ms_sooner,streamingrua,23:D,0.07926,0
+88,progressive,final_at_tick_21,pursuit,21:D,0.05444,0
+88,progressive,final_at_tick_21,rolling_mpc,21:D,0.03466,1
+88,progressive,final_at_tick_21,streamingrua,21:D,0.03466,1
+88,progressive,word_end,pursuit,5:A 20:D,0.04191,1
+88,progressive,word_end,rolling_mpc,5:A 20:D,0.03466,1
+88,progressive,word_end,streamingrua,5:A 20:D,0.03466,1
+89,progressive,pursuit_stream,pursuit,26:C,0.26889,0
+89,progressive,pursuit_stream,rolling_mpc,26:C,0.18023,0
+89,progressive,pursuit_stream,streamingrua,26:C,0.18023,0
+89,progressive,mpc_stream,pursuit,26:C,0.26889,0
+89,progressive,mpc_stream,rolling_mpc,26:C,0.18023,0
+89,progressive,mpc_stream,streamingrua,26:C,0.18023,0
+89,progressive,streamingrua_stream,pursuit,23:A,0.36476,0
+89,progressive,streamingrua_stream,rolling_mpc,23:A,0.35353,0
+89,progressive,streamingrua_stream,streamingrua,23:A,0.35353,0
+89,progressive,pursuit_stream_500ms_sooner,pursuit,24:C,0.23655,0
+89,progressive,pursuit_stream_500ms_sooner,rolling_mpc,24:C,0.12161,0
+89,progressive,pursuit_stream_500ms_sooner,streamingrua,24:C,0.12161,0
+89,progressive,mpc_stream_500ms_sooner,pursuit,23:C,0.22079,0
+89,progressive,mpc_stream_500ms_sooner,rolling_mpc,23:C,0.09165,0
+89,progressive,mpc_stream_500ms_sooner,streamingrua,23:C,0.09165,0
+89,progressive,streamingrua_stream_500ms_sooner,pursuit,21:A,0.36476,0
+89,progressive,streamingrua_stream_500ms_sooner,rolling_mpc,21:A,0.35353,0
+89,progressive,streamingrua_stream_500ms_sooner,streamingrua,21:A,0.35353,0
+89,progressive,final_at_tick_21,pursuit,21:C,0.19057,0
+89,progressive,final_at_tick_21,rolling_mpc,21:C,0.024,1
+89,progressive,final_at_tick_21,streamingrua,21:C,0.024,1
+89,progressive,word_end,pursuit,6:A 20:C,0.17631,0
+89,progressive,word_end,rolling_mpc,6:A 20:C,0.024,1
+89,progressive,word_end,streamingrua,6:A 20:C,0.024,1
+90,repeated,pursuit_stream,pursuit,19:A,0.23849,0
+90,repeated,pursuit_stream,rolling_mpc,19:A,0.22858,0
+90,repeated,pursuit_stream,streamingrua,19:A,0.22858,0
+90,repeated,mpc_stream,pursuit,23:C,0.32226,0
+90,repeated,mpc_stream,rolling_mpc,23:C,0.34012,0
+90,repeated,mpc_stream,streamingrua,23:C,0.34012,0
+90,repeated,streamingrua_stream,pursuit,20:C 27:B,0.23058,0
+90,repeated,streamingrua_stream,rolling_mpc,20:C 27:B,0.20833,0
+90,repeated,streamingrua_stream,streamingrua,20:C 27:B,0.20833,0
+90,repeated,pursuit_stream_500ms_sooner,pursuit,17:A,0.23849,0
+90,repeated,pursuit_stream_500ms_sooner,rolling_mpc,17:A,0.22858,0
+90,repeated,pursuit_stream_500ms_sooner,streamingrua,17:A,0.22858,0
+90,repeated,mpc_stream_500ms_sooner,pursuit,21:C,0.34787,0
+90,repeated,mpc_stream_500ms_sooner,rolling_mpc,21:C,0.36278,0
+90,repeated,mpc_stream_500ms_sooner,streamingrua,21:C,0.36278,0
+90,repeated,streamingrua_stream_500ms_sooner,pursuit,18:C 24:B,0.17493,0
+90,repeated,streamingrua_stream_500ms_sooner,rolling_mpc,18:C 24:B,0.1389,0
+90,repeated,streamingrua_stream_500ms_sooner,streamingrua,18:C 24:B,0.1389,0
+90,repeated,final_at_tick_21,pursuit,21:B,0.05235,0
+90,repeated,final_at_tick_21,rolling_mpc,21:B,0.02428,1
+90,repeated,final_at_tick_21,streamingrua,21:B,0.02428,1
+90,repeated,word_end,pursuit,5:A 15:C 21:B,0.13476,0
+90,repeated,word_end,rolling_mpc,5:A 15:C 21:B,0.06951,0
+90,repeated,word_end,streamingrua,5:A 15:C 21:B,0.06951,0
+91,repeated,pursuit_stream,pursuit,23:B 28:D,0.19404,0
+91,repeated,pursuit_stream,rolling_mpc,23:B 28:D,0.20795,0
+91,repeated,pursuit_stream,streamingrua,23:B 28:D,0.21581,0
+91,repeated,mpc_stream,pursuit,19:B 25:D,0.1682,0
+91,repeated,mpc_stream,rolling_mpc,19:B 25:D,0.17944,0
+91,repeated,mpc_stream,streamingrua,19:B 25:D,0.17944,0
+91,repeated,streamingrua_stream,pursuit,25:B,0.28476,0
+91,repeated,streamingrua_stream,rolling_mpc,25:B,0.3017,0
+91,repeated,streamingrua_stream,streamingrua,25:B,0.3017,0
+91,repeated,pursuit_stream_500ms_sooner,pursuit,21:B 26:D,0.16777,0
+91,repeated,pursuit_stream_500ms_sooner,rolling_mpc,21:B 26:D,0.16396,0
+91,repeated,pursuit_stream_500ms_sooner,streamingrua,21:B 26:D,0.20807,0
+91,repeated,mpc_stream_500ms_sooner,pursuit,17:B 23:D,0.14125,0
+91,repeated,mpc_stream_500ms_sooner,rolling_mpc,17:B 23:D,0.1241,0
+91,repeated,mpc_stream_500ms_sooner,streamingrua,17:B 23:D,0.1241,0
+91,repeated,streamingrua_stream_500ms_sooner,pursuit,23:B,0.31706,0
+91,repeated,streamingrua_stream_500ms_sooner,rolling_mpc,23:B,0.32589,0
+91,repeated,streamingrua_stream_500ms_sooner,streamingrua,23:B,0.33367,0
+91,repeated,final_at_tick_21,pursuit,21:D,0.03651,1
+91,repeated,final_at_tick_21,rolling_mpc,21:D,0.0319,1
+91,repeated,final_at_tick_21,streamingrua,21:D,0.07269,0
+91,repeated,word_end,pursuit,5:A 14:B 20:D,0.10135,0
+91,repeated,word_end,rolling_mpc,5:A 14:B 20:D,0.07269,0
+91,repeated,word_end,streamingrua,5:A 14:B 20:D,0.07269,0
+92,repeated,pursuit_stream,pursuit,23:D 26:C,0.24876,0
+92,repeated,pursuit_stream,rolling_mpc,23:D 26:C,0.1665,0
+92,repeated,pursuit_stream,streamingrua,23:D 26:C,0.16767,0
+92,repeated,mpc_stream,pursuit,19:D 26:C,0.24853,0
+92,repeated,mpc_stream,rolling_mpc,19:D 26:C,0.16316,0
+92,repeated,mpc_stream,streamingrua,19:D 26:C,0.16765,0
+92,repeated,streamingrua_stream,pursuit,19:D 25:C,0.23557,0
+92,repeated,streamingrua_stream,rolling_mpc,19:D 25:C,0.13698,0
+92,repeated,streamingrua_stream,streamingrua,19:D 25:C,0.14169,0
+92,repeated,pursuit_stream_500ms_sooner,pursuit,22:D 24:C,0.22497,0
+92,repeated,pursuit_stream_500ms_sooner,rolling_mpc,22:D 24:C,0.1141,0
+92,repeated,pursuit_stream_500ms_sooner,streamingrua,22:D 24:C,0.11578,0
+92,repeated,mpc_stream_500ms_sooner,pursuit,17:D 24:C,0.22307,0
+92,repeated,mpc_stream_500ms_sooner,rolling_mpc,17:D 24:C,0.11076,0
+92,repeated,mpc_stream_500ms_sooner,streamingrua,17:D 24:C,0.11408,0
+92,repeated,streamingrua_stream_500ms_sooner,pursuit,17:D 23:C,0.21,0
+92,repeated,streamingrua_stream_500ms_sooner,rolling_mpc,17:D 23:C,0.0845,0
+92,repeated,streamingrua_stream_500ms_sooner,streamingrua,17:D 23:C,0.08782,0
+92,repeated,final_at_tick_21,pursuit,21:C,0.20514,0
+92,repeated,final_at_tick_21,rolling_mpc,21:C,0.0352,1
+92,repeated,final_at_tick_21,streamingrua,21:C,0.04027,1
+92,repeated,word_end,pursuit,5:A 14:D 20:C,0.17136,0
+92,repeated,word_end,rolling_mpc,5:A 14:D 20:C,0.02189,1
+92,repeated,word_end,streamingrua,5:A 14:D 20:C,0.02189,1
+93,repeated,pursuit_stream,pursuit,23:B 28:D,0.20595,0
+93,repeated,pursuit_stream,rolling_mpc,23:B 28:D,0.21314,0
+93,repeated,pursuit_stream,streamingrua,23:B 28:D,0.22031,0
+93,repeated,mpc_stream,pursuit,23:B 30:D,0.26354,0
+93,repeated,mpc_stream,rolling_mpc,23:B 30:D,0.27134,0
+93,repeated,mpc_stream,streamingrua,23:B 30:D,0.27844,0
+93,repeated,streamingrua_stream,pursuit,24:A,0.1968,0
+93,repeated,streamingrua_stream,rolling_mpc,24:A,0.19713,0
+93,repeated,streamingrua_stream,streamingrua,24:A,0.19713,0
+93,repeated,pursuit_stream_500ms_sooner,pursuit,21:B 26:D,0.1794,0
+93,repeated,pursuit_stream_500ms_sooner,rolling_mpc,21:B 26:D,0.15842,0
+93,repeated,pursuit_stream_500ms_sooner,streamingrua,21:B 26:D,0.21502,0
+93,repeated,mpc_stream_500ms_sooner,pursuit,21:B 28:D,0.23371,0
+93,repeated,mpc_stream_500ms_sooner,rolling_mpc,21:B 28:D,0.21579,0
+93,repeated,mpc_stream_500ms_sooner,streamingrua,21:B 28:D,0.27174,0
+93,repeated,streamingrua_stream_500ms_sooner,pursuit,22:A,0.1968,0
+93,repeated,streamingrua_stream_500ms_sooner,rolling_mpc,22:A,0.19713,0
+93,repeated,streamingrua_stream_500ms_sooner,streamingrua,22:A,0.19713,0
+93,repeated,final_at_tick_21,pursuit,21:D,0.04643,1
+93,repeated,final_at_tick_21,rolling_mpc,21:D,0.02822,1
+93,repeated,final_at_tick_21,streamingrua,21:D,0.08212,0
+93,repeated,word_end,pursuit,5:A 14:B 21:D,0.1396,0
+93,repeated,word_end,rolling_mpc,5:A 14:B 21:D,0.08273,0
+93,repeated,word_end,streamingrua,5:A 14:B 21:D,0.08212,0
+94,none,pursuit_stream,pursuit,15:A,0.00121,1
+94,none,pursuit_stream,rolling_mpc,15:A,0.02457,1
+94,none,pursuit_stream,streamingrua,15:A,0.01787,1
+94,none,mpc_stream,pursuit,14:A,0.00121,1
+94,none,mpc_stream,rolling_mpc,14:A,0.02457,1
+94,none,mpc_stream,streamingrua,14:A,0.01787,1
+94,none,streamingrua_stream,pursuit,19:A,0.00121,1
+94,none,streamingrua_stream,rolling_mpc,19:A,0.02457,1
+94,none,streamingrua_stream,streamingrua,19:A,0.01787,1
+94,none,pursuit_stream_500ms_sooner,pursuit,13:A,0.00121,1
+94,none,pursuit_stream_500ms_sooner,rolling_mpc,13:A,0.02457,1
+94,none,pursuit_stream_500ms_sooner,streamingrua,13:A,0.01787,1
+94,none,mpc_stream_500ms_sooner,pursuit,13:A,0.00121,1
+94,none,mpc_stream_500ms_sooner,rolling_mpc,13:A,0.02457,1
+94,none,mpc_stream_500ms_sooner,streamingrua,13:A,0.01787,1
+94,none,streamingrua_stream_500ms_sooner,pursuit,17:A,0.00121,1
+94,none,streamingrua_stream_500ms_sooner,rolling_mpc,17:A,0.02457,1
+94,none,streamingrua_stream_500ms_sooner,streamingrua,17:A,0.01787,1
+94,none,final_at_tick_21,pursuit,21:A,0.00121,1
+94,none,final_at_tick_21,rolling_mpc,21:A,0.02457,1
+94,none,final_at_tick_21,streamingrua,21:A,0.01787,1
+94,none,word_end,pursuit,5:A,0.00121,1
+94,none,word_end,rolling_mpc,5:A,0.02457,1
+94,none,word_end,streamingrua,5:A,0.01787,1
+95,none,pursuit_stream,pursuit,15:A,0.00076,1
+95,none,pursuit_stream,rolling_mpc,15:A,0.01877,1
+95,none,pursuit_stream,streamingrua,15:A,0.01877,1
+95,none,mpc_stream,pursuit,16:A,0.00076,1
+95,none,mpc_stream,rolling_mpc,16:A,0.01877,1
+95,none,mpc_stream,streamingrua,16:A,0.01877,1
+95,none,streamingrua_stream,pursuit,15:A,0.00076,1
+95,none,streamingrua_stream,rolling_mpc,15:A,0.01877,1
+95,none,streamingrua_stream,streamingrua,15:A,0.01877,1
+95,none,pursuit_stream_500ms_sooner,pursuit,14:A,0.00076,1
+95,none,pursuit_stream_500ms_sooner,rolling_mpc,14:A,0.01877,1
+95,none,pursuit_stream_500ms_sooner,streamingrua,14:A,0.01877,1
+95,none,mpc_stream_500ms_sooner,pursuit,14:A,0.00076,1
+95,none,mpc_stream_500ms_sooner,rolling_mpc,14:A,0.01877,1
+95,none,mpc_stream_500ms_sooner,streamingrua,14:A,0.01877,1
+95,none,streamingrua_stream_500ms_sooner,pursuit,13:A,0.00076,1
+95,none,streamingrua_stream_500ms_sooner,rolling_mpc,13:A,0.01877,1
+95,none,streamingrua_stream_500ms_sooner,streamingrua,13:A,0.01877,1
+95,none,final_at_tick_21,pursuit,21:A,0.00076,1
+95,none,final_at_tick_21,rolling_mpc,21:A,0.01877,1
+95,none,final_at_tick_21,streamingrua,21:A,0.01877,1
+95,none,word_end,pursuit,6:A,0.00076,1
+95,none,word_end,rolling_mpc,6:A,0.01877,1
+95,none,word_end,streamingrua,6:A,0.01877,1
+96,changing,pursuit_stream,pursuit,23:C,0.2434,0
+96,changing,pursuit_stream,rolling_mpc,23:C,0.08607,0
+96,changing,pursuit_stream,streamingrua,23:C,0.08862,0
+96,changing,mpc_stream,pursuit,15:A 23:C,0.2434,0
+96,changing,mpc_stream,rolling_mpc,15:A 23:C,0.08607,0
+96,changing,mpc_stream,streamingrua,15:A 23:C,0.08862,0
+96,changing,streamingrua_stream,pursuit,15:A 22:C,0.24088,0
+96,changing,streamingrua_stream,rolling_mpc,15:A 22:C,0.05974,0
+96,changing,streamingrua_stream,streamingrua,15:A 22:C,0.06339,0
+96,changing,pursuit_stream_500ms_sooner,pursuit,21:C,0.23153,0
+96,changing,pursuit_stream_500ms_sooner,rolling_mpc,21:C,0.03341,1
+96,changing,pursuit_stream_500ms_sooner,streamingrua,21:C,0.03956,1
+96,changing,mpc_stream_500ms_sooner,pursuit,14:A 21:C,0.23153,0
+96,changing,mpc_stream_500ms_sooner,rolling_mpc,14:A 21:C,0.03341,1
+96,changing,mpc_stream_500ms_sooner,streamingrua,14:A 21:C,0.03956,1
+96,changing,streamingrua_stream_500ms_sooner,pursuit,13:A 21:C,0.23153,0
+96,changing,streamingrua_stream_500ms_sooner,rolling_mpc,13:A 21:C,0.03341,1
+96,changing,streamingrua_stream_500ms_sooner,streamingrua,13:A 21:C,0.03956,1
+96,changing,final_at_tick_21,pursuit,21:C,0.23153,0
+96,changing,final_at_tick_21,rolling_mpc,21:C,0.03341,1
+96,changing,final_at_tick_21,streamingrua,21:C,0.03956,1
+96,changing,word_end,pursuit,5:A 18:C,0.17427,0
+96,changing,word_end,rolling_mpc,5:A 18:C,0.02242,1
+96,changing,word_end,streamingrua,5:A 18:C,0.02851,1
+97,changing,pursuit_stream,pursuit,14:A 22:C,0.22849,0
+97,changing,pursuit_stream,rolling_mpc,14:A 22:C,0.05736,0
+97,changing,pursuit_stream,streamingrua,14:A 22:C,0.07072,0
+97,changing,mpc_stream,pursuit,20:A,0.36306,0
+97,changing,mpc_stream,rolling_mpc,20:A,0.34438,0
+97,changing,mpc_stream,streamingrua,20:A,0.3444,0
+97,changing,streamingrua_stream,pursuit,22:C,0.22849,0
+97,changing,streamingrua_stream,rolling_mpc,22:C,0.05736,0
+97,changing,streamingrua_stream,streamingrua,22:C,0.07072,0
+97,changing,pursuit_stream_500ms_sooner,pursuit,12:A 20:C,0.22521,0
+97,changing,pursuit_stream_500ms_sooner,rolling_mpc,12:A 20:C,0.02221,1
+97,changing,pursuit_stream_500ms_sooner,streamingrua,12:A 20:C,0.0268,1
+97,changing,mpc_stream_500ms_sooner,pursuit,18:A,0.36306,0
+97,changing,mpc_stream_500ms_sooner,rolling_mpc,18:A,0.34438,0
+97,changing,mpc_stream_500ms_sooner,streamingrua,18:A,0.3444,0
+97,changing,streamingrua_stream_500ms_sooner,pursuit,20:C,0.22521,0
+97,changing,streamingrua_stream_500ms_sooner,rolling_mpc,20:C,0.02221,1
+97,changing,streamingrua_stream_500ms_sooner,streamingrua,20:C,0.0268,1
+97,changing,final_at_tick_21,pursuit,21:C,0.22631,0
+97,changing,final_at_tick_21,rolling_mpc,21:C,0.03088,1
+97,changing,final_at_tick_21,streamingrua,21:C,0.05179,0
+97,changing,word_end,pursuit,5:A 17:C,0.1702,0
+97,changing,word_end,rolling_mpc,5:A 17:C,0.02221,1
+97,changing,word_end,streamingrua,5:A 17:C,0.02221,1
+98,changing,pursuit_stream,pursuit,15:A 23:C,0.25029,0
+98,changing,pursuit_stream,rolling_mpc,15:A 23:C,0.10138,0
+98,changing,pursuit_stream,streamingrua,15:A 23:C,0.10139,0
+98,changing,mpc_stream,pursuit,22:A 24:C,0.26107,0
+98,changing,mpc_stream,rolling_mpc,22:A 24:C,0.12765,0
+98,changing,mpc_stream,streamingrua,22:A 24:C,0.12765,0
+98,changing,streamingrua_stream,pursuit,22:A,0.36615,0
+98,changing,streamingrua_stream,rolling_mpc,22:A,0.34667,0
+98,changing,streamingrua_stream,streamingrua,22:A,0.34666,0
+98,changing,pursuit_stream_500ms_sooner,pursuit,13:A 21:C,0.24517,0
+98,changing,pursuit_stream_500ms_sooner,rolling_mpc,13:A 21:C,0.04874,1
+98,changing,pursuit_stream_500ms_sooner,streamingrua,13:A 21:C,0.04877,1
+98,changing,mpc_stream_500ms_sooner,pursuit,20:A 22:C,0.24666,0
+98,changing,mpc_stream_500ms_sooner,rolling_mpc,20:A 22:C,0.07508,0
+98,changing,mpc_stream_500ms_sooner,streamingrua,20:A 22:C,0.0751,0
+98,changing,streamingrua_stream_500ms_sooner,pursuit,20:A,0.36615,0
+98,changing,streamingrua_stream_500ms_sooner,rolling_mpc,20:A,0.34667,0
+98,changing,streamingrua_stream_500ms_sooner,streamingrua,20:A,0.34666,0
+98,changing,final_at_tick_21,pursuit,21:C,0.24517,0
+98,changing,final_at_tick_21,rolling_mpc,21:C,0.04874,1
+98,changing,final_at_tick_21,streamingrua,21:C,0.04877,1
+98,changing,word_end,pursuit,5:A 19:C,0.23904,0
+98,changing,word_end,rolling_mpc,5:A 19:C,0.0219,1
+98,changing,word_end,streamingrua,5:A 19:C,0.02193,1
+99,changing,pursuit_stream,pursuit,15:A 23:D,0.07107,0
+99,changing,pursuit_stream,rolling_mpc,15:A 23:D,0.08485,0
+99,changing,pursuit_stream,streamingrua,15:A 23:D,0.08538,0
+99,changing,mpc_stream,pursuit,18:A,0.19408,0
+99,changing,mpc_stream,rolling_mpc,18:A,0.19302,0
+99,changing,mpc_stream,streamingrua,18:A,0.19302,0
+99,changing,streamingrua_stream,pursuit,13:A 25:D,0.09741,0
+99,changing,streamingrua_stream,rolling_mpc,13:A 25:D,0.098,0
+99,changing,streamingrua_stream,streamingrua,13:A 25:D,0.098,0
+99,changing,pursuit_stream_500ms_sooner,pursuit,13:A 21:D,0.04485,1
+99,changing,pursuit_stream_500ms_sooner,rolling_mpc,13:A 21:D,0.08485,0
+99,changing,pursuit_stream_500ms_sooner,streamingrua,13:A 21:D,0.08538,0
+99,changing,mpc_stream_500ms_sooner,pursuit,16:A,0.19408,0
+99,changing,mpc_stream_500ms_sooner,rolling_mpc,16:A,0.19302,0
+99,changing,mpc_stream_500ms_sooner,streamingrua,16:A,0.19302,0
+99,changing,streamingrua_stream_500ms_sooner,pursuit,11:A 23:D,0.07107,0
+99,changing,streamingrua_stream_500ms_sooner,rolling_mpc,11:A 23:D,0.08485,0
+99,changing,streamingrua_stream_500ms_sooner,streamingrua,11:A 23:D,0.08538,0
+99,changing,final_at_tick_21,pursuit,21:D,0.04485,1
+99,changing,final_at_tick_21,rolling_mpc,21:D,0.08485,0
+99,changing,final_at_tick_21,streamingrua,21:D,0.08538,0
+99,changing,word_end,pursuit,5:A 19:D,0.01869,1
+99,changing,word_end,rolling_mpc,5:A 19:D,0.08485,0
+99,changing,word_end,streamingrua,5:A 19:D,0.08538,0
+100,changing,pursuit_stream,pursuit,22:D,0.05612,0
+100,changing,pursuit_stream,rolling_mpc,22:D,0.05194,0
+100,changing,pursuit_stream,streamingrua,22:D,0.05304,0
+100,changing,mpc_stream,pursuit,19:A,0.1935,0
+100,changing,mpc_stream,rolling_mpc,19:A,0.19444,0
+100,changing,mpc_stream,streamingrua,19:A,0.19475,0
+100,changing,streamingrua_stream,pursuit,15:A 22:D,0.05612,0
+100,changing,streamingrua_stream,rolling_mpc,15:A 22:D,0.05194,0
+100,changing,streamingrua_stream,streamingrua,15:A 22:D,0.05304,0
+100,changing,pursuit_stream_500ms_sooner,pursuit,21:D,0.04337,1
+100,changing,pursuit_stream_500ms_sooner,rolling_mpc,21:D,0.03032,1
+100,changing,pursuit_stream_500ms_sooner,streamingrua,21:D,0.03221,1
+100,changing,mpc_stream_500ms_sooner,pursuit,17:A,0.1935,0
+100,changing,mpc_stream_500ms_sooner,rolling_mpc,17:A,0.19444,0
+100,changing,mpc_stream_500ms_sooner,streamingrua,17:A,0.19475,0
+100,changing,streamingrua_stream_500ms_sooner,pursuit,13:A 20:D,0.03085,1
+100,changing,streamingrua_stream_500ms_sooner,rolling_mpc,13:A 20:D,0.03032,1
+100,changing,streamingrua_stream_500ms_sooner,streamingrua,13:A 20:D,0.03221,1
+100,changing,final_at_tick_21,pursuit,21:D,0.04337,1
+100,changing,final_at_tick_21,rolling_mpc,21:D,0.03032,1
+100,changing,final_at_tick_21,streamingrua,21:D,0.03221,1
+100,changing,word_end,pursuit,5:A 17:D,0.00512,1
+100,changing,word_end,rolling_mpc,5:A 17:D,0.03032,1
+100,changing,word_end,streamingrua,5:A 17:D,0.03221,1
+101,progressive,pursuit_stream,pursuit,25:A,0.24243,0
+101,progressive,pursuit_stream,rolling_mpc,25:A,0.23353,0
+101,progressive,pursuit_stream,streamingrua,25:A,0.23353,0
+101,progressive,mpc_stream,pursuit,23:A,0.24243,0
+101,progressive,mpc_stream,rolling_mpc,23:A,0.23353,0
+101,progressive,mpc_stream,streamingrua,23:A,0.23353,0
+101,progressive,streamingrua_stream,pursuit,29:B,0.18979,0
+101,progressive,streamingrua_stream,rolling_mpc,29:B,0.17076,0
+101,progressive,streamingrua_stream,streamingrua,29:B,0.17076,0
+101,progressive,pursuit_stream_500ms_sooner,pursuit,23:A,0.24243,0
+101,progressive,pursuit_stream_500ms_sooner,rolling_mpc,23:A,0.23353,0
+101,progressive,pursuit_stream_500ms_sooner,streamingrua,23:A,0.23353,0
+101,progressive,mpc_stream_500ms_sooner,pursuit,21:A,0.24243,0
+101,progressive,mpc_stream_500ms_sooner,rolling_mpc,21:A,0.23353,0
+101,progressive,mpc_stream_500ms_sooner,streamingrua,21:A,0.23353,0
+101,progressive,streamingrua_stream_500ms_sooner,pursuit,27:B,0.15531,0
+101,progressive,streamingrua_stream_500ms_sooner,rolling_mpc,27:B,0.14307,0
+101,progressive,streamingrua_stream_500ms_sooner,streamingrua,27:B,0.14307,0
+101,progressive,final_at_tick_21,pursuit,21:B,0.06135,0
+101,progressive,final_at_tick_21,rolling_mpc,21:B,0.0807,0
+101,progressive,final_at_tick_21,streamingrua,21:B,0.02356,1
+101,progressive,word_end,pursuit,5:A 20:B,0.04758,1
+101,progressive,word_end,rolling_mpc,5:A 20:B,0.08077,0
+101,progressive,word_end,streamingrua,5:A 20:B,0.02356,1
+102,progressive,pursuit_stream,pursuit,25:B,0.12007,0
+102,progressive,pursuit_stream,rolling_mpc,25:B,0.11171,0
+102,progressive,pursuit_stream,streamingrua,25:B,0.11171,0
+102,progressive,mpc_stream,pursuit,28:B,0.17247,0
+102,progressive,mpc_stream,rolling_mpc,28:B,0.15143,0
+102,progressive,mpc_stream,streamingrua,28:B,0.15143,0
+102,progressive,streamingrua_stream,pursuit,31:B,0.22321,0
+102,progressive,streamingrua_stream,rolling_mpc,31:B,0.20786,0
+102,progressive,streamingrua_stream,streamingrua,31:B,0.20786,0
+102,progressive,pursuit_stream_500ms_sooner,pursuit,23:B,0.08698,0
+102,progressive,pursuit_stream_500ms_sooner,rolling_mpc,23:B,0.07714,0
+102,progressive,pursuit_stream_500ms_sooner,streamingrua,23:B,0.07669,0
+102,progressive,mpc_stream_500ms_sooner,pursuit,26:B,0.13733,0
+102,progressive,mpc_stream_500ms_sooner,rolling_mpc,26:B,0.12495,0
+102,progressive,mpc_stream_500ms_sooner,streamingrua,26:B,0.12495,0
+102,progressive,streamingrua_stream_500ms_sooner,pursuit,29:B,0.18987,0
+102,progressive,streamingrua_stream_500ms_sooner,rolling_mpc,29:B,0.16722,0
+102,progressive,streamingrua_stream_500ms_sooner,streamingrua,29:B,0.16722,0
+102,progressive,final_at_tick_21,pursuit,21:B,0.05621,0
+102,progressive,final_at_tick_21,rolling_mpc,21:B,0.02418,1
+102,progressive,final_at_tick_21,streamingrua,21:B,0.02374,1
+102,progressive,word_end,pursuit,5:A 20:B,0.04121,1
+102,progressive,word_end,rolling_mpc,5:A 20:B,0.02418,1
+102,progressive,word_end,streamingrua,5:A 20:B,0.02374,1
+103,progressive,pursuit_stream,pursuit,23:A 25:B,0.13052,0
+103,progressive,pursuit_stream,rolling_mpc,23:A 25:B,0.12705,0
+103,progressive,pursuit_stream,streamingrua,23:A 25:B,0.12705,0
+103,progressive,mpc_stream,pursuit,27:B,0.16231,0
+103,progressive,mpc_stream,rolling_mpc,27:B,0.15355,0
+103,progressive,mpc_stream,streamingrua,27:B,0.15355,0
+103,progressive,streamingrua_stream,pursuit,29:B,0.19538,0
+103,progressive,streamingrua_stream,rolling_mpc,29:B,0.18052,0
+103,progressive,streamingrua_stream,streamingrua,29:B,0.18052,0
+103,progressive,pursuit_stream_500ms_sooner,pursuit,21:A 23:B,0.10082,0
+103,progressive,pursuit_stream_500ms_sooner,rolling_mpc,21:A 23:B,0.07654,0
+103,progressive,pursuit_stream_500ms_sooner,streamingrua,21:A 23:B,0.07654,0
+103,progressive,mpc_stream_500ms_sooner,pursuit,25:B,0.13052,0
+103,progressive,mpc_stream_500ms_sooner,rolling_mpc,25:B,0.12705,0
+103,progressive,mpc_stream_500ms_sooner,streamingrua,25:B,0.12705,0
+103,progressive,streamingrua_stream_500ms_sooner,pursuit,27:B,0.16231,0
+103,progressive,streamingrua_stream_500ms_sooner,rolling_mpc,27:B,0.15355,0
+103,progressive,streamingrua_stream_500ms_sooner,streamingrua,27:B,0.15355,0
+103,progressive,final_at_tick_21,pursuit,21:B,0.07305,0
+103,progressive,final_at_tick_21,rolling_mpc,21:B,0.02363,1
+103,progressive,final_at_tick_21,streamingrua,21:B,0.02363,1
+103,progressive,word_end,pursuit,5:A 20:B,0.06008,0
+103,progressive,word_end,rolling_mpc,5:A 20:B,0.02364,1
+103,progressive,word_end,streamingrua,5:A 20:B,0.02363,1
+104,progressive,pursuit_stream,pursuit,19:A 27:D,0.12319,0
+104,progressive,pursuit_stream,rolling_mpc,19:A 27:D,0.12417,0
+104,progressive,pursuit_stream,streamingrua,19:A 27:D,0.12405,0
+104,progressive,mpc_stream,pursuit,19:A,0.1951,0
+104,progressive,mpc_stream,rolling_mpc,19:A,0.19545,0
+104,progressive,mpc_stream,streamingrua,19:A,0.19537,0
+104,progressive,streamingrua_stream,pursuit,,0.1951,0
+104,progressive,streamingrua_stream,rolling_mpc,,0.19545,0
+104,progressive,streamingrua_stream,streamingrua,,0.19537,0
+104,progressive,pursuit_stream_500ms_sooner,pursuit,17:A 24:D,0.08372,0
+104,progressive,pursuit_stream_500ms_sooner,rolling_mpc,17:A 24:D,0.0851,0
+104,progressive,pursuit_stream_500ms_sooner,streamingrua,17:A 24:D,0.08493,0
+104,progressive,mpc_stream_500ms_sooner,pursuit,17:A,0.1951,0
+104,progressive,mpc_stream_500ms_sooner,rolling_mpc,17:A,0.19545,0
+104,progressive,mpc_stream_500ms_sooner,streamingrua,17:A,0.19537,0
+104,progressive,streamingrua_stream_500ms_sooner,pursuit,,0.1951,0
+104,progressive,streamingrua_stream_500ms_sooner,rolling_mpc,,0.19545,0
+104,progressive,streamingrua_stream_500ms_sooner,streamingrua,,0.19537,0
+104,progressive,final_at_tick_21,pursuit,21:D,0.04483,1
+104,progressive,final_at_tick_21,rolling_mpc,21:D,0.02753,1
+104,progressive,final_at_tick_21,streamingrua,21:D,0.07173,0
+104,progressive,word_end,pursuit,5:A 21:D,0.04483,1
+104,progressive,word_end,rolling_mpc,5:A 21:D,0.02753,1
+104,progressive,word_end,streamingrua,5:A 21:D,0.07173,0
+105,progressive,pursuit_stream,pursuit,26:A,0.23713,0
+105,progressive,pursuit_stream,rolling_mpc,26:A,0.22944,0
+105,progressive,pursuit_stream,streamingrua,26:A,0.22944,0
+105,progressive,mpc_stream,pursuit,25:B,0.121,0
+105,progressive,mpc_stream,rolling_mpc,25:B,0.11697,0
+105,progressive,mpc_stream,streamingrua,25:B,0.11697,0
+105,progressive,streamingrua_stream,pursuit,25:A,0.23713,0
+105,progressive,streamingrua_stream,rolling_mpc,25:A,0.22944,0
+105,progressive,streamingrua_stream,streamingrua,25:A,0.22944,0
+105,progressive,pursuit_stream_500ms_sooner,pursuit,24:A,0.23713,0
+105,progressive,pursuit_stream_500ms_sooner,rolling_mpc,24:A,0.22944,0
+105,progressive,pursuit_stream_500ms_sooner,streamingrua,24:A,0.22944,0
+105,progressive,mpc_stream_500ms_sooner,pursuit,23:B,0.08985,0
+105,progressive,mpc_stream_500ms_sooner,rolling_mpc,23:B,0.0766,0
+105,progressive,mpc_stream_500ms_sooner,streamingrua,23:B,0.0766,0
+105,progressive,streamingrua_stream_500ms_sooner,pursuit,23:A,0.23713,0
+105,progressive,streamingrua_stream_500ms_sooner,rolling_mpc,23:A,0.22944,0
+105,progressive,streamingrua_stream_500ms_sooner,streamingrua,23:A,0.22944,0
+105,progressive,final_at_tick_21,pursuit,21:B,0.06325,0
+105,progressive,final_at_tick_21,rolling_mpc,21:B,0.02369,1
+105,progressive,final_at_tick_21,streamingrua,21:B,0.02369,1
+105,progressive,word_end,pursuit,5:A 20:B,0.05001,0
+105,progressive,word_end,rolling_mpc,5:A 20:B,0.0237,1
+105,progressive,word_end,streamingrua,5:A 20:B,0.02369,1
+106,repeated,pursuit_stream,pursuit,25:B,0.29444,0
+106,repeated,pursuit_stream,rolling_mpc,25:B,0.31415,0
+106,repeated,pursuit_stream,streamingrua,25:B,0.31415,0
+106,repeated,mpc_stream,pursuit,18:A,0.19417,0
+106,repeated,mpc_stream,rolling_mpc,18:A,0.19473,0
+106,repeated,mpc_stream,streamingrua,18:A,0.19473,0
+106,repeated,streamingrua_stream,pursuit,17:A 24:B,0.31059,0
+106,repeated,streamingrua_stream,rolling_mpc,17:A 24:B,0.32619,0
+106,repeated,streamingrua_stream,streamingrua,17:A 24:B,0.32619,0
+106,repeated,pursuit_stream_500ms_sooner,pursuit,23:B,0.32696,0
+106,repeated,pursuit_stream_500ms_sooner,rolling_mpc,23:B,0.33823,0
+106,repeated,pursuit_stream_500ms_sooner,streamingrua,23:B,0.33823,0
+106,repeated,mpc_stream_500ms_sooner,pursuit,16:A,0.19417,0
+106,repeated,mpc_stream_500ms_sooner,rolling_mpc,16:A,0.19473,0
+106,repeated,mpc_stream_500ms_sooner,streamingrua,16:A,0.19473,0
+106,repeated,streamingrua_stream_500ms_sooner,pursuit,15:A 22:B,0.34304,0
+106,repeated,streamingrua_stream_500ms_sooner,rolling_mpc,15:A 22:B,0.33822,0
+106,repeated,streamingrua_stream_500ms_sooner,streamingrua,15:A 22:B,0.33822,0
+106,repeated,final_at_tick_21,pursuit,21:D,0.04707,1
+106,repeated,final_at_tick_21,rolling_mpc,21:D,0.02726,1
+106,repeated,final_at_tick_21,streamingrua,21:D,0.02726,1
+106,repeated,word_end,pursuit,5:A 15:B 20:D,0.09956,0
+106,repeated,word_end,rolling_mpc,5:A 15:B 20:D,0.06021,0
+106,repeated,word_end,streamingrua,5:A 15:B 20:D,0.07954,0
+107,repeated,pursuit_stream,pursuit,18:A 19:B 25:C,0.26191,0
+107,repeated,pursuit_stream,rolling_mpc,18:A 19:B 25:C,0.15145,0
+107,repeated,pursuit_stream,streamingrua,18:A 19:B 25:C,0.19317,0
+107,repeated,mpc_stream,pursuit,19:A,0.3717,0
+107,repeated,mpc_stream,rolling_mpc,19:A,0.3529,0
+107,repeated,mpc_stream,streamingrua,19:A,0.35289,0
+107,repeated,streamingrua_stream,pursuit,18:A 26:C,0.28373,0
+107,repeated,streamingrua_stream,rolling_mpc,18:A 26:C,0.18091,0
+107,repeated,streamingrua_stream,streamingrua,18:A 26:C,0.18091,0
+107,repeated,pursuit_stream_500ms_sooner,pursuit,16:A 18:B 23:C,0.24772,0
+107,repeated,pursuit_stream_500ms_sooner,rolling_mpc,16:A 18:B 23:C,0.09403,0
+107,repeated,pursuit_stream_500ms_sooner,streamingrua,16:A 18:B 23:C,0.12604,0
+107,repeated,mpc_stream_500ms_sooner,pursuit,17:A,0.3717,0
+107,repeated,mpc_stream_500ms_sooner,rolling_mpc,17:A,0.3529,0
+107,repeated,mpc_stream_500ms_sooner,streamingrua,17:A,0.35289,0
+107,repeated,streamingrua_stream_500ms_sooner,pursuit,16:A 24:C,0.25452,0
+107,repeated,streamingrua_stream_500ms_sooner,rolling_mpc,16:A 24:C,0.12299,0
+107,repeated,streamingrua_stream_500ms_sooner,streamingrua,16:A 24:C,0.12313,0
+107,repeated,final_at_tick_21,pursuit,21:C,0.23506,0
+107,repeated,final_at_tick_21,rolling_mpc,21:C,0.03988,1
+107,repeated,final_at_tick_21,streamingrua,21:C,0.05142,0
+107,repeated,word_end,pursuit,6:A 15:B 20:C,0.14724,0
+107,repeated,word_end,rolling_mpc,6:A 15:B 20:C,0.02706,1
+107,repeated,word_end,streamingrua,6:A 15:B 20:C,0.02706,1
+108,repeated,pursuit_stream,pursuit,19:C 25:D,0.02341,1
+108,repeated,pursuit_stream,rolling_mpc,19:C 25:D,0.13932,0
+108,repeated,pursuit_stream,streamingrua,19:C 25:D,0.13932,0
+108,repeated,mpc_stream,pursuit,19:A 25:D,0.10087,0
+108,repeated,mpc_stream,rolling_mpc,19:A 25:D,0.10327,0
+108,repeated,mpc_stream,streamingrua,19:A 25:D,0.10335,0
+108,repeated,streamingrua_stream,pursuit,23:C 27:D,0.0756,0
+108,repeated,streamingrua_stream,rolling_mpc,23:C 27:D,0.13793,0
+108,repeated,streamingrua_stream,streamingrua,23:C 27:D,0.13916,0
+108,repeated,pursuit_stream_500ms_sooner,pursuit,17:C 23:D,0.0012,1
+108,repeated,pursuit_stream_500ms_sooner,rolling_mpc,17:C 23:D,0.06264,0
+108,repeated,pursuit_stream_500ms_sooner,streamingrua,17:C 23:D,0.10399,0
+108,repeated,mpc_stream_500ms_sooner,pursuit,17:A 23:D,0.07546,0
+108,repeated,mpc_stream_500ms_sooner,rolling_mpc,17:A 23:D,0.08701,0
+108,repeated,mpc_stream_500ms_sooner,streamingrua,17:A 23:D,0.08711,0
+108,repeated,streamingrua_stream_500ms_sooner,pursuit,21:C 25:D,0.04935,1
+108,repeated,streamingrua_stream_500ms_sooner,rolling_mpc,21:C 25:D,0.13808,0
+108,repeated,streamingrua_stream_500ms_sooner,streamingrua,21:C 25:D,0.13932,0
+108,repeated,final_at_tick_21,pursuit,21:D,0.04921,1
+108,repeated,final_at_tick_21,rolling_mpc,21:D,0.08702,0
+108,repeated,final_at_tick_21,streamingrua,21:D,0.08712,0
+108,repeated,word_end,pursuit,5:A 14:C 21:D,0.00078,1
+108,repeated,word_end,rolling_mpc,5:A 14:C 21:D,0.02588,1
+108,repeated,word_end,streamingrua,5:A 14:C 21:D,0.08712,0
+109,repeated,pursuit_stream,pursuit,24:D 29:B,0.24352,0
+109,repeated,pursuit_stream,rolling_mpc,24:D 29:B,0.22054,0
+109,repeated,pursuit_stream,streamingrua,24:D 29:B,0.2203,0
+109,repeated,mpc_stream,pursuit,17:A,0.241,0
+109,repeated,mpc_stream,rolling_mpc,17:A,0.22921,0
+109,repeated,mpc_stream,streamingrua,17:A,0.2287,0
+109,repeated,streamingrua_stream,pursuit,22:D,0.34967,0
+109,repeated,streamingrua_stream,rolling_mpc,22:D,0.35808,0
+109,repeated,streamingrua_stream,streamingrua,22:D,0.35779,0
+109,repeated,pursuit_stream_500ms_sooner,pursuit,22:D 27:B,0.20883,0
+109,repeated,pursuit_stream_500ms_sooner,rolling_mpc,22:D 27:B,0.20408,0
+109,repeated,pursuit_stream_500ms_sooner,streamingrua,22:D 27:B,0.20408,0
+109,repeated,mpc_stream_500ms_sooner,pursuit,15:A,0.241,0
+109,repeated,mpc_stream_500ms_sooner,rolling_mpc,15:A,0.22921,0
+109,repeated,mpc_stream_500ms_sooner,streamingrua,15:A,0.2287,0
+109,repeated,streamingrua_stream_500ms_sooner,pursuit,21:D,0.36101,0
+109,repeated,streamingrua_stream_500ms_sooner,rolling_mpc,21:D,0.3824,0
+109,repeated,streamingrua_stream_500ms_sooner,streamingrua,21:D,0.38215,0
+109,repeated,final_at_tick_21,pursuit,21:B,0.04587,1
+109,repeated,final_at_tick_21,rolling_mpc,21:B,0.07156,0
+109,repeated,final_at_tick_21,streamingrua,21:B,0.07156,0
+109,repeated,word_end,pursuit,5:A 14:D 21:B,0.13867,0
+109,repeated,word_end,rolling_mpc,5:A 14:D 21:B,0.07156,0
+109,repeated,word_end,streamingrua,5:A 14:D 21:B,0.07156,0
+110,none,pursuit_stream,pursuit,22:A,0.00178,1
+110,none,pursuit_stream,rolling_mpc,22:A,0.02329,1
+110,none,pursuit_stream,streamingrua,22:A,0.02202,1
+110,none,mpc_stream,pursuit,16:A,0.00178,1
+110,none,mpc_stream,rolling_mpc,16:A,0.02329,1
+110,none,mpc_stream,streamingrua,16:A,0.02202,1
+110,none,streamingrua_stream,pursuit,15:A,0.00178,1
+110,none,streamingrua_stream,rolling_mpc,15:A,0.02329,1
+110,none,streamingrua_stream,streamingrua,15:A,0.02202,1
+110,none,pursuit_stream_500ms_sooner,pursuit,20:A,0.00178,1
+110,none,pursuit_stream_500ms_sooner,rolling_mpc,20:A,0.02329,1
+110,none,pursuit_stream_500ms_sooner,streamingrua,20:A,0.02202,1
+110,none,mpc_stream_500ms_sooner,pursuit,14:A,0.00178,1
+110,none,mpc_stream_500ms_sooner,rolling_mpc,14:A,0.02329,1
+110,none,mpc_stream_500ms_sooner,streamingrua,14:A,0.02202,1
+110,none,streamingrua_stream_500ms_sooner,pursuit,13:A,0.00178,1
+110,none,streamingrua_stream_500ms_sooner,rolling_mpc,13:A,0.02329,1
+110,none,streamingrua_stream_500ms_sooner,streamingrua,13:A,0.02202,1
+110,none,final_at_tick_21,pursuit,21:A,0.00178,1
+110,none,final_at_tick_21,rolling_mpc,21:A,0.02329,1
+110,none,final_at_tick_21,streamingrua,21:A,0.02202,1
+110,none,word_end,pursuit,5:A,0.00178,1
+110,none,word_end,rolling_mpc,5:A,0.02329,1
+110,none,word_end,streamingrua,5:A,0.02202,1
+111,none,pursuit_stream,pursuit,15:A,0.00191,1
+111,none,pursuit_stream,rolling_mpc,15:A,0.02225,1
+111,none,pursuit_stream,streamingrua,15:A,0.02225,1
+111,none,mpc_stream,pursuit,,0.00191,1
+111,none,mpc_stream,rolling_mpc,,0.02225,1
+111,none,mpc_stream,streamingrua,,0.02225,1
+111,none,streamingrua_stream,pursuit,17:A,0.00191,1
+111,none,streamingrua_stream,rolling_mpc,17:A,0.02225,1
+111,none,streamingrua_stream,streamingrua,17:A,0.02225,1
+111,none,pursuit_stream_500ms_sooner,pursuit,14:A,0.00191,1
+111,none,pursuit_stream_500ms_sooner,rolling_mpc,14:A,0.02225,1
+111,none,pursuit_stream_500ms_sooner,streamingrua,14:A,0.02225,1
+111,none,mpc_stream_500ms_sooner,pursuit,,0.00191,1
+111,none,mpc_stream_500ms_sooner,rolling_mpc,,0.02225,1
+111,none,mpc_stream_500ms_sooner,streamingrua,,0.02225,1
+111,none,streamingrua_stream_500ms_sooner,pursuit,15:A,0.00191,1
+111,none,streamingrua_stream_500ms_sooner,rolling_mpc,15:A,0.02225,1
+111,none,streamingrua_stream_500ms_sooner,streamingrua,15:A,0.02225,1
+111,none,final_at_tick_21,pursuit,21:A,0.00191,1
+111,none,final_at_tick_21,rolling_mpc,21:A,0.02225,1
+111,none,final_at_tick_21,streamingrua,21:A,0.02225,1
+111,none,word_end,pursuit,5:A,0.00191,1
+111,none,word_end,rolling_mpc,5:A,0.02225,1
+111,none,word_end,streamingrua,5:A,0.02225,1
+112,changing,pursuit_stream,pursuit,21:A,0.24272,0
+112,changing,pursuit_stream,rolling_mpc,21:A,0.23608,0
+112,changing,pursuit_stream,streamingrua,21:A,0.23608,0
+112,changing,mpc_stream,pursuit,14:A 22:B,0.08648,0
+112,changing,mpc_stream,rolling_mpc,14:A 22:B,0.05065,0
+112,changing,mpc_stream,streamingrua,14:A 22:B,0.05065,0
+112,changing,streamingrua_stream,pursuit,16:A,0.24272,0
+112,changing,streamingrua_stream,rolling_mpc,16:A,0.23608,0
+112,changing,streamingrua_stream,streamingrua,16:A,0.23608,0
+112,changing,pursuit_stream_500ms_sooner,pursuit,19:A,0.24272,0
+112,changing,pursuit_stream_500ms_sooner,rolling_mpc,19:A,0.23608,0
+112,changing,pursuit_stream_500ms_sooner,streamingrua,19:A,0.23608,0
+112,changing,mpc_stream_500ms_sooner,pursuit,12:A 21:B,0.07323,0
+112,changing,mpc_stream_500ms_sooner,rolling_mpc,12:A 21:B,0.02423,1
+112,changing,mpc_stream_500ms_sooner,streamingrua,12:A 21:B,0.02423,1
+112,changing,streamingrua_stream_500ms_sooner,pursuit,14:A,0.24272,0
+112,changing,streamingrua_stream_500ms_sooner,rolling_mpc,14:A,0.23608,0
+112,changing,streamingrua_stream_500ms_sooner,streamingrua,14:A,0.23608,0
+112,changing,final_at_tick_21,pursuit,21:B,0.07323,0
+112,changing,final_at_tick_21,rolling_mpc,21:B,0.02423,1
+112,changing,final_at_tick_21,streamingrua,21:B,0.02423,1
+112,changing,word_end,pursuit,5:A 18:B,0.03347,1
+112,changing,word_end,rolling_mpc,5:A 18:B,0.02425,1
+112,changing,word_end,streamingrua,5:A 18:B,0.02423,1
+113,changing,pursuit_stream,pursuit,15:A 23:B,0.08859,0
+113,changing,pursuit_stream,rolling_mpc,15:A 23:B,0.08719,0
+113,changing,pursuit_stream,streamingrua,15:A 23:B,0.08719,0
+113,changing,mpc_stream,pursuit,14:A 22:B,0.07471,0
+113,changing,mpc_stream,rolling_mpc,14:A 22:B,0.08721,0
+113,changing,mpc_stream,streamingrua,14:A 22:B,0.08721,0
+113,changing,streamingrua_stream,pursuit,14:A 22:B,0.07471,0
+113,changing,streamingrua_stream,rolling_mpc,14:A 22:B,0.08721,0
+113,changing,streamingrua_stream,streamingrua,14:A 22:B,0.08721,0
+113,changing,pursuit_stream_500ms_sooner,pursuit,13:A 21:B,0.05685,0
+113,changing,pursuit_stream_500ms_sooner,rolling_mpc,13:A 21:B,0.08722,0
+113,changing,pursuit_stream_500ms_sooner,streamingrua,13:A 21:B,0.08722,0
+113,changing,mpc_stream_500ms_sooner,pursuit,13:A 21:B,0.05685,0
+113,changing,mpc_stream_500ms_sooner,rolling_mpc,13:A 21:B,0.08722,0
+113,changing,mpc_stream_500ms_sooner,streamingrua,13:A 21:B,0.08722,0
+113,changing,streamingrua_stream_500ms_sooner,pursuit,13:A 21:B,0.05685,0
+113,changing,streamingrua_stream_500ms_sooner,rolling_mpc,13:A 21:B,0.08722,0
+113,changing,streamingrua_stream_500ms_sooner,streamingrua,13:A 21:B,0.08722,0
+113,changing,final_at_tick_21,pursuit,21:B,0.05685,0
+113,changing,final_at_tick_21,rolling_mpc,21:B,0.08722,0
+113,changing,final_at_tick_21,streamingrua,21:B,0.08722,0
+113,changing,word_end,pursuit,6:A 18:B,0.01611,1
+113,changing,word_end,rolling_mpc,6:A 18:B,0.08722,0
+113,changing,word_end,streamingrua,6:A 18:B,0.08722,0
+114,changing,pursuit_stream,pursuit,16:A 27:B,0.15758,0
+114,changing,pursuit_stream,rolling_mpc,16:A 27:B,0.12711,0
+114,changing,pursuit_stream,streamingrua,16:A 27:B,0.12711,0
+114,changing,mpc_stream,pursuit,14:A 23:B,0.08522,0
+114,changing,mpc_stream,rolling_mpc,14:A 23:B,0.07741,0
+114,changing,mpc_stream,streamingrua,14:A 23:B,0.07741,0
+114,changing,streamingrua_stream,pursuit,17:A 25:B,0.12127,0
+114,changing,streamingrua_stream,rolling_mpc,17:A 25:B,0.10068,0
+114,changing,streamingrua_stream,streamingrua,17:A 25:B,0.10069,0
+114,changing,pursuit_stream_500ms_sooner,pursuit,14:A 24:B,0.10318,0
+114,changing,pursuit_stream_500ms_sooner,rolling_mpc,14:A 24:B,0.08747,0
+114,changing,pursuit_stream_500ms_sooner,streamingrua,14:A 24:B,0.08747,0
+114,changing,mpc_stream_500ms_sooner,pursuit,13:A 21:B,0.05274,0
+114,changing,mpc_stream_500ms_sooner,rolling_mpc,13:A 21:B,0.07745,0
+114,changing,mpc_stream_500ms_sooner,streamingrua,13:A 21:B,0.07745,0
+114,changing,streamingrua_stream_500ms_sooner,pursuit,15:A 23:B,0.08522,0
+114,changing,streamingrua_stream_500ms_sooner,rolling_mpc,15:A 23:B,0.07741,0
+114,changing,streamingrua_stream_500ms_sooner,streamingrua,15:A 23:B,0.07741,0
+114,changing,final_at_tick_21,pursuit,21:B,0.05274,0
+114,changing,final_at_tick_21,rolling_mpc,21:B,0.07745,0
+114,changing,final_at_tick_21,streamingrua,21:B,0.07745,0
+114,changing,word_end,pursuit,5:A 19:B,0.0214,1
+114,changing,word_end,rolling_mpc,5:A 19:B,0.07745,0
+114,changing,word_end,streamingrua,5:A 19:B,0.07745,0
+115,changing,pursuit_stream,pursuit,15:A,0.3647,0
+115,changing,pursuit_stream,rolling_mpc,15:A,0.34828,0
+115,changing,pursuit_stream,streamingrua,15:A,0.34829,0
+115,changing,mpc_stream,pursuit,20:A,0.3647,0
+115,changing,mpc_stream,rolling_mpc,20:A,0.34828,0
+115,changing,mpc_stream,streamingrua,20:A,0.34829,0
+115,changing,streamingrua_stream,pursuit,20:A,0.3647,0
+115,changing,streamingrua_stream,rolling_mpc,20:A,0.34828,0
+115,changing,streamingrua_stream,streamingrua,20:A,0.34829,0
+115,changing,pursuit_stream_500ms_sooner,pursuit,13:A,0.3647,0
+115,changing,pursuit_stream_500ms_sooner,rolling_mpc,13:A,0.34828,0
+115,changing,pursuit_stream_500ms_sooner,streamingrua,13:A,0.34829,0
+115,changing,mpc_stream_500ms_sooner,pursuit,18:A,0.3647,0
+115,changing,mpc_stream_500ms_sooner,rolling_mpc,18:A,0.34828,0
+115,changing,mpc_stream_500ms_sooner,streamingrua,18:A,0.34829,0
+115,changing,streamingrua_stream_500ms_sooner,pursuit,18:A,0.3647,0
+115,changing,streamingrua_stream_500ms_sooner,rolling_mpc,18:A,0.34828,0
+115,changing,streamingrua_stream_500ms_sooner,streamingrua,18:A,0.34829,0
+115,changing,final_at_tick_21,pursuit,21:C,0.20819,0
+115,changing,final_at_tick_21,rolling_mpc,21:C,0.03773,1
+115,changing,final_at_tick_21,streamingrua,21:C,0.0443,1
+115,changing,word_end,pursuit,5:A 17:C,0.15565,0
+115,changing,word_end,rolling_mpc,5:A 17:C,0.02416,1
+115,changing,word_end,streamingrua,5:A 17:C,0.03116,1
+116,changing,pursuit_stream,pursuit,20:A,0.36816,0
+116,changing,pursuit_stream,rolling_mpc,20:A,0.34903,0
+116,changing,pursuit_stream,streamingrua,20:A,0.34903,0
+116,changing,mpc_stream,pursuit,13:A 21:C,0.24624,0
+116,changing,mpc_stream,rolling_mpc,13:A 21:C,0.04826,1
+116,changing,mpc_stream,streamingrua,13:A 21:C,0.0492,1
+116,changing,streamingrua_stream,pursuit,19:A,0.36816,0
+116,changing,streamingrua_stream,rolling_mpc,19:A,0.34903,0
+116,changing,streamingrua_stream,streamingrua,19:A,0.34903,0
+116,changing,pursuit_stream_500ms_sooner,pursuit,18:A,0.36816,0
+116,changing,pursuit_stream_500ms_sooner,rolling_mpc,18:A,0.34903,0
+116,changing,pursuit_stream_500ms_sooner,streamingrua,18:A,0.34903,0
+116,changing,mpc_stream_500ms_sooner,pursuit,11:A 19:C,0.24459,0
+116,changing,mpc_stream_500ms_sooner,rolling_mpc,11:A 19:C,0.0221,1
+116,changing,mpc_stream_500ms_sooner,streamingrua,11:A 19:C,0.02407,1
+116,changing,streamingrua_stream_500ms_sooner,pursuit,17:A,0.36816,0
+116,changing,streamingrua_stream_500ms_sooner,rolling_mpc,17:A,0.34903,0
+116,changing,streamingrua_stream_500ms_sooner,streamingrua,17:A,0.34903,0
+116,changing,final_at_tick_21,pursuit,21:C,0.24624,0
+116,changing,final_at_tick_21,rolling_mpc,21:C,0.04826,1
+116,changing,final_at_tick_21,streamingrua,21:C,0.0492,1
+116,changing,word_end,pursuit,5:A 17:C,0.17922,0
+116,changing,word_end,rolling_mpc,5:A 17:C,0.02196,1
+116,changing,word_end,streamingrua,5:A 17:C,0.02394,1
+117,progressive,pursuit_stream,pursuit,25:A 28:B,0.17707,0
+117,progressive,pursuit_stream,rolling_mpc,25:A 28:B,0.15316,0
+117,progressive,pursuit_stream,streamingrua,25:A 28:B,0.15309,0
+117,progressive,mpc_stream,pursuit,26:B,0.14948,0
+117,progressive,mpc_stream,rolling_mpc,26:B,0.1266,0
+117,progressive,mpc_stream,streamingrua,26:B,0.12661,0
+117,progressive,streamingrua_stream,pursuit,23:A,0.24421,0
+117,progressive,streamingrua_stream,rolling_mpc,23:A,0.23514,0
+117,progressive,streamingrua_stream,streamingrua,23:A,0.2342,0
+117,progressive,pursuit_stream_500ms_sooner,pursuit,23:A 26:B,0.14948,0
+117,progressive,pursuit_stream_500ms_sooner,rolling_mpc,23:A 26:B,0.1266,0
+117,progressive,pursuit_stream_500ms_sooner,streamingrua,23:A 26:B,0.12661,0
+117,progressive,mpc_stream_500ms_sooner,pursuit,24:B,0.10899,0
+117,progressive,mpc_stream_500ms_sooner,rolling_mpc,24:B,0.10012,0
+117,progressive,mpc_stream_500ms_sooner,streamingrua,24:B,0.10013,0
+117,progressive,streamingrua_stream_500ms_sooner,pursuit,21:A,0.24421,0
+117,progressive,streamingrua_stream_500ms_sooner,rolling_mpc,21:A,0.23514,0
+117,progressive,streamingrua_stream_500ms_sooner,streamingrua,21:A,0.2342,0
+117,progressive,final_at_tick_21,pursuit,21:B,0.05931,0
+117,progressive,final_at_tick_21,rolling_mpc,21:B,0.07748,0
+117,progressive,final_at_tick_21,streamingrua,21:B,0.07748,0
+117,progressive,word_end,pursuit,5:A 20:B,0.04609,1
+117,progressive,word_end,rolling_mpc,5:A 20:B,0.07748,0
+117,progressive,word_end,streamingrua,5:A 20:B,0.07748,0
+118,progressive,pursuit_stream,pursuit,19:A 25:D,0.09606,0
+118,progressive,pursuit_stream,rolling_mpc,19:A 25:D,0.09672,0
+118,progressive,pursuit_stream,streamingrua,19:A 25:D,0.09666,0
+118,progressive,mpc_stream,pursuit,15:A 23:D,0.06979,0
+118,progressive,mpc_stream,rolling_mpc,15:A 23:D,0.07056,0
+118,progressive,mpc_stream,streamingrua,15:A 23:D,0.07747,0
+118,progressive,streamingrua_stream,pursuit,13:A 23:D,0.06979,0
+118,progressive,streamingrua_stream,rolling_mpc,13:A 23:D,0.07056,0
+118,progressive,streamingrua_stream,streamingrua,13:A 23:D,0.07747,0
+118,progressive,pursuit_stream_500ms_sooner,pursuit,17:A 23:D,0.06979,0
+118,progressive,pursuit_stream_500ms_sooner,rolling_mpc,17:A 23:D,0.07056,0
+118,progressive,pursuit_stream_500ms_sooner,streamingrua,17:A 23:D,0.07747,0
+118,progressive,mpc_stream_500ms_sooner,pursuit,13:A 21:D,0.04374,1
+118,progressive,mpc_stream_500ms_sooner,rolling_mpc,13:A 21:D,0.02446,1
+118,progressive,mpc_stream_500ms_sooner,streamingrua,13:A 21:D,0.07747,0
+118,progressive,streamingrua_stream_500ms_sooner,pursuit,11:A 21:D,0.04374,1
+118,progressive,streamingrua_stream_500ms_sooner,rolling_mpc,11:A 21:D,0.02446,1
+118,progressive,streamingrua_stream_500ms_sooner,streamingrua,11:A 21:D,0.07747,0
+118,progressive,final_at_tick_21,pursuit,21:D,0.04374,1
+118,progressive,final_at_tick_21,rolling_mpc,21:D,0.02446,1
+118,progressive,final_at_tick_21,streamingrua,21:D,0.07747,0
+118,progressive,word_end,pursuit,5:A 20:D,0.03082,1
+118,progressive,word_end,rolling_mpc,5:A 20:D,0.02446,1
+118,progressive,word_end,streamingrua,5:A 20:D,0.07747,0
+119,progressive,pursuit_stream,pursuit,23:A,0.35667,0
+119,progressive,pursuit_stream,rolling_mpc,23:A,0.33855,0
+119,progressive,pursuit_stream,streamingrua,23:A,0.33855,0
+119,progressive,mpc_stream,pursuit,26:C,0.2801,0
+119,progressive,mpc_stream,rolling_mpc,26:C,0.17229,0
+119,progressive,mpc_stream,streamingrua,26:C,0.17229,0
+119,progressive,streamingrua_stream,pursuit,23:A,0.35667,0
+119,progressive,streamingrua_stream,rolling_mpc,23:A,0.33855,0
+119,progressive,streamingrua_stream,streamingrua,23:A,0.33855,0
+119,progressive,pursuit_stream_500ms_sooner,pursuit,22:A,0.35667,0
+119,progressive,pursuit_stream_500ms_sooner,rolling_mpc,22:A,0.33855,0
+119,progressive,pursuit_stream_500ms_sooner,streamingrua,22:A,0.33855,0
+119,progressive,mpc_stream_500ms_sooner,pursuit,24:C,0.2614,0
+119,progressive,mpc_stream_500ms_sooner,rolling_mpc,24:C,0.11936,0
+119,progressive,mpc_stream_500ms_sooner,streamingrua,24:C,0.11937,0
+119,progressive,streamingrua_stream_500ms_sooner,pursuit,21:A,0.35667,0
+119,progressive,streamingrua_stream_500ms_sooner,rolling_mpc,21:A,0.33855,0
+119,progressive,streamingrua_stream_500ms_sooner,streamingrua,21:A,0.33855,0
+119,progressive,final_at_tick_21,pursuit,21:C,0.22526,0
+119,progressive,final_at_tick_21,rolling_mpc,21:C,0.04048,1
+119,progressive,final_at_tick_21,streamingrua,21:C,0.04048,1
+119,progressive,word_end,pursuit,6:A 20:C,0.20916,0
+119,progressive,word_end,rolling_mpc,6:A 20:C,0.02336,1
+119,progressive,word_end,streamingrua,6:A 20:C,0.02336,1
+120,progressive,pursuit_stream,pursuit,19:A 26:C,0.28521,0
+120,progressive,pursuit_stream,rolling_mpc,19:A 26:C,0.18359,0
+120,progressive,pursuit_stream,streamingrua,19:A 26:C,0.1844,0
+120,progressive,mpc_stream,pursuit,20:A 26:C,0.28521,0
+120,progressive,mpc_stream,rolling_mpc,20:A 26:C,0.18359,0
+120,progressive,mpc_stream,streamingrua,20:A 26:C,0.1844,0
+120,progressive,streamingrua_stream,pursuit,26:C,0.28521,0
+120,progressive,streamingrua_stream,rolling_mpc,26:C,0.18359,0
+120,progressive,streamingrua_stream,streamingrua,26:C,0.1844,0
+120,progressive,pursuit_stream_500ms_sooner,pursuit,17:A 24:C,0.25534,0
+120,progressive,pursuit_stream_500ms_sooner,rolling_mpc,17:A 24:C,0.12508,0
+120,progressive,pursuit_stream_500ms_sooner,streamingrua,17:A 24:C,0.12591,0
+120,progressive,mpc_stream_500ms_sooner,pursuit,18:A 24:C,0.25534,0
+120,progressive,mpc_stream_500ms_sooner,rolling_mpc,18:A 24:C,0.12508,0
+120,progressive,mpc_stream_500ms_sooner,streamingrua,18:A 24:C,0.12591,0
+120,progressive,streamingrua_stream_500ms_sooner,pursuit,24:C,0.25534,0
+120,progressive,streamingrua_stream_500ms_sooner,rolling_mpc,24:C,0.12508,0
+120,progressive,streamingrua_stream_500ms_sooner,streamingrua,24:C,0.12591,0
+120,progressive,final_at_tick_21,pursuit,21:C,0.23674,0
+120,progressive,final_at_tick_21,rolling_mpc,21:C,0.03854,1
+120,progressive,final_at_tick_21,streamingrua,21:C,0.04855,1
+120,progressive,word_end,pursuit,5:A 21:C,0.23674,0
+120,progressive,word_end,rolling_mpc,5:A 21:C,0.03854,1
+120,progressive,word_end,streamingrua,5:A 21:C,0.04855,1
+121,progressive,pursuit_stream,pursuit,19:A 26:C,0.27869,0
+121,progressive,pursuit_stream,rolling_mpc,19:A 26:C,0.18757,0
+121,progressive,pursuit_stream,streamingrua,19:A 26:C,0.18176,0
+121,progressive,mpc_stream,pursuit,,0.37266,0
+121,progressive,mpc_stream,rolling_mpc,,0.36055,0
+121,progressive,mpc_stream,streamingrua,,0.35536,0
+121,progressive,streamingrua_stream,pursuit,19:A,0.37266,0
+121,progressive,streamingrua_stream,rolling_mpc,19:A,0.36055,0
+121,progressive,streamingrua_stream,streamingrua,19:A,0.35536,0
+121,progressive,pursuit_stream_500ms_sooner,pursuit,17:A 24:C,0.25032,0
+121,progressive,pursuit_stream_500ms_sooner,rolling_mpc,17:A 24:C,0.12879,0
+121,progressive,pursuit_stream_500ms_sooner,streamingrua,17:A 24:C,0.12299,0
+121,progressive,mpc_stream_500ms_sooner,pursuit,,0.37266,0
+121,progressive,mpc_stream_500ms_sooner,rolling_mpc,,0.36055,0
+121,progressive,mpc_stream_500ms_sooner,streamingrua,,0.35536,0
+121,progressive,streamingrua_stream_500ms_sooner,pursuit,18:A,0.37266,0
+121,progressive,streamingrua_stream_500ms_sooner,rolling_mpc,18:A,0.36055,0
+121,progressive,streamingrua_stream_500ms_sooner,streamingrua,18:A,0.35536,0
+121,progressive,final_at_tick_21,pursuit,21:C,0.23314,0
+121,progressive,final_at_tick_21,rolling_mpc,21:C,0.0354,1
+121,progressive,final_at_tick_21,streamingrua,21:C,0.05946,0
+121,progressive,word_end,pursuit,5:A 21:C,0.23314,0
+121,progressive,word_end,rolling_mpc,5:A 21:C,0.0354,1
+121,progressive,word_end,streamingrua,5:A 21:C,0.05946,0
+122,repeated,pursuit_stream,pursuit,23:B,0.32711,0
+122,repeated,pursuit_stream,rolling_mpc,23:B,0.34128,0
+122,repeated,pursuit_stream,streamingrua,23:B,0.34128,0
+122,repeated,mpc_stream,pursuit,23:B 28:D,0.20758,0
+122,repeated,mpc_stream,rolling_mpc,23:B 28:D,0.22316,0
+122,repeated,mpc_stream,streamingrua,23:B 28:D,0.22317,0
+122,repeated,streamingrua_stream,pursuit,18:A 26:B,0.28121,0
+122,repeated,streamingrua_stream,rolling_mpc,18:A 26:B,0.30539,0
+122,repeated,streamingrua_stream,streamingrua,18:A 26:B,0.30539,0
+122,repeated,pursuit_stream_500ms_sooner,pursuit,21:B,0.36301,0
+122,repeated,pursuit_stream_500ms_sooner,rolling_mpc,21:B,0.34406,0
+122,repeated,pursuit_stream_500ms_sooner,streamingrua,21:B,0.38651,0
+122,repeated,mpc_stream_500ms_sooner,pursuit,21:B 26:D,0.18036,0
+122,repeated,mpc_stream_500ms_sooner,rolling_mpc,21:B 26:D,0.16724,0
+122,repeated,mpc_stream_500ms_sooner,streamingrua,21:B 26:D,0.21056,0
+122,repeated,streamingrua_stream_500ms_sooner,pursuit,16:A 24:B,0.31089,0
+122,repeated,streamingrua_stream_500ms_sooner,rolling_mpc,16:A 24:B,0.32922,0
+122,repeated,streamingrua_stream_500ms_sooner,streamingrua,16:A 24:B,0.32922,0
+122,repeated,final_at_tick_21,pursuit,21:D,0.04904,1
+122,repeated,final_at_tick_21,rolling_mpc,21:D,0.03665,1
+122,repeated,final_at_tick_21,streamingrua,21:D,0.07543,0
+122,repeated,word_end,pursuit,6:A 15:B 21:D,0.12707,0
+122,repeated,word_end,rolling_mpc,6:A 15:B 21:D,0.07543,0
+122,repeated,word_end,streamingrua,6:A 15:B 21:D,0.07543,0
+123,repeated,pursuit_stream,pursuit,18:A 26:C,0.28288,0
+123,repeated,pursuit_stream,rolling_mpc,18:A 26:C,0.1775,0
+123,repeated,pursuit_stream,streamingrua,18:A 26:C,0.1775,0
+123,repeated,mpc_stream,pursuit,24:B 30:C,0.29777,0
+123,repeated,mpc_stream,rolling_mpc,24:B 30:C,0.27834,0
+123,repeated,mpc_stream,streamingrua,24:B 30:C,0.27889,0
+123,repeated,streamingrua_stream,pursuit,24:B,0.32734,0
+123,repeated,streamingrua_stream,rolling_mpc,24:B,0.33172,0
+123,repeated,streamingrua_stream,streamingrua,24:B,0.33232,0
+123,repeated,pursuit_stream_500ms_sooner,pursuit,16:A 24:C,0.25766,0
+123,repeated,pursuit_stream_500ms_sooner,rolling_mpc,16:A 24:C,0.12459,0
+123,repeated,pursuit_stream_500ms_sooner,streamingrua,16:A 24:C,0.12463,0
+123,repeated,mpc_stream_500ms_sooner,pursuit,22:B 28:C,0.28102,0
+123,repeated,mpc_stream_500ms_sooner,rolling_mpc,22:B 28:C,0.25812,0
+123,repeated,mpc_stream_500ms_sooner,streamingrua,22:B 28:C,0.25871,0
+123,repeated,streamingrua_stream_500ms_sooner,pursuit,22:B,0.3379,0
+123,repeated,streamingrua_stream_500ms_sooner,rolling_mpc,22:B,0.36859,0
+123,repeated,streamingrua_stream_500ms_sooner,streamingrua,22:B,0.36926,0
+123,repeated,final_at_tick_21,pursuit,21:C,0.24327,0
+123,repeated,final_at_tick_21,rolling_mpc,21:C,0.04591,1
+123,repeated,final_at_tick_21,streamingrua,21:C,0.04602,1
+123,repeated,word_end,pursuit,5:A 14:B 21:C,0.13436,0
+123,repeated,word_end,rolling_mpc,5:A 14:B 21:C,0.0258,1
+123,repeated,word_end,streamingrua,5:A 14:B 21:C,0.04602,1
+124,repeated,pursuit_stream,pursuit,23:B 27:C,0.26507,0
+124,repeated,pursuit_stream,rolling_mpc,23:B 27:C,0.17733,0
+124,repeated,pursuit_stream,streamingrua,23:B 27:C,0.17733,0
+124,repeated,mpc_stream,pursuit,19:B 26:C,0.23365,0
+124,repeated,mpc_stream,rolling_mpc,19:B 26:C,0.15096,0
+124,repeated,mpc_stream,streamingrua,19:B 26:C,0.15096,0
+124,repeated,streamingrua_stream,pursuit,26:B,0.35251,0
+124,repeated,streamingrua_stream,rolling_mpc,26:B,0.29041,0
+124,repeated,streamingrua_stream,streamingrua,26:B,0.29041,0
+124,repeated,pursuit_stream_500ms_sooner,pursuit,21:B 24:C,0.21473,0
+124,repeated,pursuit_stream_500ms_sooner,rolling_mpc,21:B 24:C,0.09671,0
+124,repeated,pursuit_stream_500ms_sooner,streamingrua,21:B 24:C,0.09671,0
+124,repeated,mpc_stream_500ms_sooner,pursuit,17:B 24:C,0.19473,0
+124,repeated,mpc_stream_500ms_sooner,rolling_mpc,17:B 24:C,0.13809,0
+124,repeated,mpc_stream_500ms_sooner,streamingrua,17:B 24:C,0.13809,0
+124,repeated,streamingrua_stream_500ms_sooner,pursuit,24:B,0.35266,0
+124,repeated,streamingrua_stream_500ms_sooner,rolling_mpc,24:B,0.31125,0
+124,repeated,streamingrua_stream_500ms_sooner,streamingrua,24:B,0.31125,0
+124,repeated,final_at_tick_21,pursuit,21:C,0.1995,0
+124,repeated,final_at_tick_21,rolling_mpc,21:C,0.0246,1
+124,repeated,final_at_tick_21,streamingrua,21:C,0.0246,1
+124,repeated,word_end,pursuit,5:A 14:B 20:C,0.11903,0
+124,repeated,word_end,rolling_mpc,5:A 14:B 20:C,0.02462,1
+124,repeated,word_end,streamingrua,5:A 14:B 20:C,0.02462,1
+125,repeated,pursuit_stream,pursuit,24:C 28:D,0.09289,0
+125,repeated,pursuit_stream,rolling_mpc,24:C 28:D,0.15341,0
+125,repeated,pursuit_stream,streamingrua,24:C 28:D,0.15391,0
+125,repeated,mpc_stream,pursuit,24:C 27:D,0.09289,0
+125,repeated,mpc_stream,rolling_mpc,24:C 27:D,0.13372,0
+125,repeated,mpc_stream,streamingrua,24:C 27:D,0.13417,0
+125,repeated,streamingrua_stream,pursuit,24:C,0.14079,0
+125,repeated,streamingrua_stream,rolling_mpc,24:C,0.24519,0
+125,repeated,streamingrua_stream,streamingrua,24:C,0.24577,0
+125,repeated,pursuit_stream_500ms_sooner,pursuit,22:C 26:D,0.06696,0
+125,repeated,pursuit_stream_500ms_sooner,rolling_mpc,22:C 26:D,0.13165,0
+125,repeated,pursuit_stream_500ms_sooner,streamingrua,22:C 26:D,0.13222,0
+125,repeated,mpc_stream_500ms_sooner,pursuit,22:C 24:D,0.06718,0
+125,repeated,mpc_stream_500ms_sooner,rolling_mpc,22:C 24:D,0.08584,0
+125,repeated,mpc_stream_500ms_sooner,streamingrua,22:C 24:D,0.08634,0
+125,repeated,streamingrua_stream_500ms_sooner,pursuit,22:C,0.14733,0
+125,repeated,streamingrua_stream_500ms_sooner,rolling_mpc,22:C,0.28374,0
+125,repeated,streamingrua_stream_500ms_sooner,streamingrua,22:C,0.28436,0
+125,repeated,final_at_tick_21,pursuit,21:D,0.05442,0
+125,repeated,final_at_tick_21,rolling_mpc,21:D,0.03205,1
+125,repeated,final_at_tick_21,streamingrua,21:D,0.03242,1
+125,repeated,word_end,pursuit,5:A 15:C 21:D,0.00651,1
+125,repeated,word_end,rolling_mpc,5:A 15:C 21:D,0.03242,1
+125,repeated,word_end,streamingrua,5:A 15:C 21:D,0.03242,1
+126,none,pursuit_stream,pursuit,16:A,0.00093,1
+126,none,pursuit_stream,rolling_mpc,16:A,0.02374,1
+126,none,pursuit_stream,streamingrua,16:A,0.02374,1
+126,none,mpc_stream,pursuit,18:A,0.00093,1
+126,none,mpc_stream,rolling_mpc,18:A,0.02374,1
+126,none,mpc_stream,streamingrua,18:A,0.02374,1
+126,none,streamingrua_stream,pursuit,15:A,0.00093,1
+126,none,streamingrua_stream,rolling_mpc,15:A,0.02374,1
+126,none,streamingrua_stream,streamingrua,15:A,0.02374,1
+126,none,pursuit_stream_500ms_sooner,pursuit,14:A,0.00093,1
+126,none,pursuit_stream_500ms_sooner,rolling_mpc,14:A,0.02374,1
+126,none,pursuit_stream_500ms_sooner,streamingrua,14:A,0.02374,1
+126,none,mpc_stream_500ms_sooner,pursuit,16:A,0.00093,1
+126,none,mpc_stream_500ms_sooner,rolling_mpc,16:A,0.02374,1
+126,none,mpc_stream_500ms_sooner,streamingrua,16:A,0.02374,1
+126,none,streamingrua_stream_500ms_sooner,pursuit,13:A,0.00093,1
+126,none,streamingrua_stream_500ms_sooner,rolling_mpc,13:A,0.02374,1
+126,none,streamingrua_stream_500ms_sooner,streamingrua,13:A,0.02374,1
+126,none,final_at_tick_21,pursuit,21:A,0.00093,1
+126,none,final_at_tick_21,rolling_mpc,21:A,0.02374,1
+126,none,final_at_tick_21,streamingrua,21:A,0.02374,1
+126,none,word_end,pursuit,5:A,0.00093,1
+126,none,word_end,rolling_mpc,5:A,0.02374,1
+126,none,word_end,streamingrua,5:A,0.02374,1
+127,none,pursuit_stream,pursuit,13:A,0.00072,1
+127,none,pursuit_stream,rolling_mpc,13:A,0.01911,1
+127,none,pursuit_stream,streamingrua,13:A,0.01911,1
+127,none,mpc_stream,pursuit,13:A,0.00072,1
+127,none,mpc_stream,rolling_mpc,13:A,0.01911,1
+127,none,mpc_stream,streamingrua,13:A,0.01911,1
+127,none,streamingrua_stream,pursuit,12:A,0.00072,1
+127,none,streamingrua_stream,rolling_mpc,12:A,0.01911,1
+127,none,streamingrua_stream,streamingrua,12:A,0.01911,1
+127,none,pursuit_stream_500ms_sooner,pursuit,11:A,0.00072,1
+127,none,pursuit_stream_500ms_sooner,rolling_mpc,11:A,0.01911,1
+127,none,pursuit_stream_500ms_sooner,streamingrua,11:A,0.01911,1
+127,none,mpc_stream_500ms_sooner,pursuit,11:A,0.00072,1
+127,none,mpc_stream_500ms_sooner,rolling_mpc,11:A,0.01911,1
+127,none,mpc_stream_500ms_sooner,streamingrua,11:A,0.01911,1
+127,none,streamingrua_stream_500ms_sooner,pursuit,10:A,0.00072,1
+127,none,streamingrua_stream_500ms_sooner,rolling_mpc,10:A,0.01911,1
+127,none,streamingrua_stream_500ms_sooner,streamingrua,10:A,0.01911,1
+127,none,final_at_tick_21,pursuit,21:A,0.00072,1
+127,none,final_at_tick_21,rolling_mpc,21:A,0.01911,1
+127,none,final_at_tick_21,streamingrua,21:A,0.01911,1
+127,none,word_end,pursuit,5:A,0.00072,1
+127,none,word_end,rolling_mpc,5:A,0.01911,1
+127,none,word_end,streamingrua,5:A,0.01911,1
