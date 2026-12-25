@@ -44,7 +44,7 @@ The limit belongs to the robot, not to the model. A faster model brings the answ
 
 ## How it works
 
-![StreamingRUA overview: turn-based and streaming agents, what a motion leaves open, the two ways of losing a choice, and the control loop](figures/streaming_overview.png)
+![StreamingRUA overview: turn-based and streaming agents, what a motion leaves open, the two ways of losing a choice, and the control loop](figures/how_it_works.png)
 
 A robot's **physical choices** are the sets of requests that a single policy can still keep achievable. They shrink in two ways.
 
