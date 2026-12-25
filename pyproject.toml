@@ -10,7 +10,7 @@ authors = [{ name = "Ruotong Wang" }]
 keywords = ["robotics", "llm", "streaming", "robot-use-agent", "full-duplex", "full-duplex-streaming", "asynchronous-inference", "real-time-control", "embodied-ai", "latency", "reachability", "mpc"]
 requires-python = ">=3.11"
 readme = "README.md"
-license = "LicenseRef-MIT-NC"
+license = "LicenseRef-MITNC-1.1"
 license-files = ["LICENSE", "NOTICE", "LICENSES/*"]
 dependencies = ["numpy>=1.26"]
 

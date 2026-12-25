@@ -6,7 +6,7 @@
   <a href="https://arxiv.org/pdf/2612.37232"><img src="https://img.shields.io/badge/Paper-PDF-b31b1b" alt="Paper PDF"></a>
   <a href="https://github.com/mikamikasuki/StreamingRUA/actions/workflows/ci.yml"><img src="https://github.com/mikamikasuki/StreamingRUA/actions/workflows/ci.yml/badge.svg?branch=main" alt="CI"></a>
   <a href="pyproject.toml"><img src="https://img.shields.io/badge/Python-3.11%2B-3776ab?logo=python&logoColor=white" alt="Python 3.11+"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT--NC-2ea44f" alt="License MIT-NC"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MITNC--1.1-red" alt="License MITNC-1.1"></a>
 </p>
 
 <p align="center">
@@ -154,6 +154,6 @@ Records are in [`data/streaming/`](data/streaming), one row per layout, session 
 }
 ```
 
-Code is under [MIT-NC](LICENSE), free for research, teaching and other noncommercial use. Data and figures are under [CC BY 4.0](LICENSES/CC-BY-4.0.txt).
+Code is under [MITNC-1.1](LICENSE). Data and figures are under [CC BY 4.0](LICENSES/CC-BY-4.0.txt).
 
 <sub>Keywords: full-duplex streaming, streaming robot-use agents, full-duplex robot control, full-duplex language models, streaming LLM, LLM robot control, real-time robot control, language model latency, asynchronous inference, mid-motion instruction change, interruption and replanning, goal uncertainty, delayed commitment, embodied AI, physical AI, reachability, model predictive control, human-robot interaction, MuJoCo, Gemini Live</sub>
