@@ -91,20 +91,23 @@ def rollout(s,a,h,m):
     return [int(hit),err,sec, None if pred is None else int(pred),mass]
 def evaluate_chunk(start):
     path=OUT/'chunks'/f'{start}.json'
-    if path.exists():return
-    rows=[]
-    for seed in range(start,min(start+16,SEEDS.stop)):
+    # Changing LAYOUTS can shorten or extend the last cached chunk.
+    count=min(16,SEEDS.stop-start)
+    rows=json.loads(path.read_text()) if path.exists() else []
+    if len(rows)>=count:return rows[:count]
+    for seed in range(start+len(rows),start+count):
         s=layout(seed)
         h=int(np.random.default_rng(991000000+seed).choice(len(s['p']),p=s['p']))
         rows.append([[rollout(s,shifted(s,d),h,m) for m in METHODS] for d in DELAYS])
     tmp=path.with_suffix('.tmp')
     tmp.write_text(json.dumps(rows,separators=(',',':')))
     tmp.replace(path)
+    return rows
 def evaluate():
     (OUT/'chunks').mkdir(parents=True,exist_ok=True)
     with ProcessPoolExecutor(WORKERS) as pool:
-        list(pool.map(evaluate_chunk,STARTS))
-    hit=np.array([row for q in STARTS for row in json.loads((OUT/'chunks'/f'{q}.json').read_text())],dtype=object)[:,:,:,0].astype(float).mean(0)
+        rows=[r for chunk in pool.map(evaluate_chunk,STARTS) for r in chunk]
+    hit=np.array(rows,dtype=object)[:,:,:,0].astype(float).mean(0)
     print('delay  mean pursuit  StreamingRUA  +reserve  rolling MPC')
     for d,v in zip(DELAYS,hit):print(f'{d:5}'+''.join(f'{100*x:13.1f}' for x in v))
 if __name__=='__main__':
