@@ -138,7 +138,7 @@ Records are in [`data/streaming/`](data/streaming), one row per layout, session 
 
 **How do I handle LLM latency in robot control?** Ask when each request stops being reachable, not how long the model takes on average. The *last reversible moment* of a request is the deadline a model has to meet. A faster model helps only if its answer more often arrives before it, and a better motion moves it back.
 
-**Does it replace my VLA or MPC?** It sits on top. Any planner that finds several equally good plans can adopt the margin rule. Added to rolling MPC, it gained 2.68 points on Panda and 1.74 on Fetch when the targets jumped.
+**Does it replace my VLA or MPC?** It sits on top. Any planner that finds several equally good plans can adopt the margin rule. Added to rolling MPC, it cut failures by 22% on Panda (12.3% to 9.7%) and by 26% on Fetch (6.6% to 4.9%) when the targets jumped.
 
 **Which models does it work with?** Any model that names a request, in text or speech. The paper uses Gemini Live, Gemini Live Duplex 1, GPT-6.3 Astra, Qwen2.5, OLMo 2 and SmolLM2.
 
