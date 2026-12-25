@@ -27,13 +27,13 @@ The limit belongs to the robot, not to the model. A faster model brings the answ
 
 ## Results
 
-| | Baseline | StreamingRUA |
-|---|---:|---:|
-| Spoken correction, replayed with the command at the end of the deciding word, against following the latest command | 37.5% | **62.5%** |
-| Live camera and Qwen2.5-0.5B, 512 late instructions, against immediate pursuit | 126 | **318** |
-| One of two messages goes missing, against MPC | 81.08% | **89.93%** |
-| Same predicted optimum on Panda, against exhaustive rolling MPC | 91.18% | **93.92%** |
-| Contact pushing, correction at tick 42 of 50, against timing alone | 74.41% | **83.34%** |
+| | Baseline | StreamingRUA | Fewer failures |
+|---|---:|---:|---:|
+| Spoken correction, replayed with the command at the end of the deciding word, against following the latest command | 37.5% | **62.5%** | **40%** |
+| Live camera and Qwen2.5-0.5B, 512 late instructions, against immediate pursuit | 126 | **318** | **50%** |
+| One of two messages goes missing, against MPC | 81.08% | **89.93%** | **47%** |
+| Same predicted optimum on Panda, against exhaustive rolling MPC | 91.18% | **93.92%** | **31%** |
+| Contact pushing, correction at tick 42 of 50, against timing alone | 74.41% | **83.34%** | **35%** |
 
 * **One law, seven arms.** On Fetch, Sawyer, Panda, UR5e, IIWA, Kinova3 and Jaco, one motion serves two requests in 92.5% of cases on one side of the predicted boundary and in 2.4% on the other.
 * **Margin decides the outcome.** Its sign when the report arrives classifies 98.9% of 14,195 outcomes across five controllers.
