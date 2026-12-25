@@ -10,7 +10,7 @@ authors:
     alias: mikamikasuki
     affiliation: "Rutgers University"
 repository-code: "https://github.com/mikamikasuki/StreamingRUA"
-license: Apache-2.0
+license-url: "https://github.com/mikamikasuki/StreamingRUA/blob/main/LICENSE"
 keywords:
   - full-duplex streaming
   - streaming robot-use agents
