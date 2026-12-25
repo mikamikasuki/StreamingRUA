@@ -5,9 +5,9 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "streamingrua"
 version = "0.2.0"
-description = "Streaming robot-use agents: control for robots that move while a language model is still answering"
+description = "Full-duplex streaming robot-use agents: control for robots that move while a language model is still answering"
 authors = [{ name = "Ruotong Wang" }]
-keywords = ["robotics", "llm", "streaming", "robot-use-agent", "full-duplex", "real-time-control", "embodied-ai", "latency", "reachability", "mpc"]
+keywords = ["robotics", "llm", "streaming", "robot-use-agent", "full-duplex", "full-duplex-streaming", "asynchronous-inference", "real-time-control", "embodied-ai", "latency", "reachability", "mpc"]
 requires-python = ">=3.11"
 readme = "README.md"
 license = "Apache-2.0"

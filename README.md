@@ -1,5 +1,5 @@
-<h1 align="center">StreamingRUA</h1>
-<p align="center"><b>Physical Choices Are All You Need for Streaming Robot-Use Agents</b></p>
+<h1 align="center">StreamingRUA: Physical Choices Are All You Need for Streaming Robot-Use Agents</h1>
+<p align="center"><b>Theory and real-time control for full-duplex streaming LLM robots</b></p>
 
 <p align="center">
   <a href="https://arxiv.org/abs/2612.37232"><img src="https://img.shields.io/badge/arXiv-2612.37232-b31b1b?logo=arxiv&logoColor=white" alt="arXiv 2612.37232"></a>
@@ -17,7 +17,13 @@
 
 A large language model needs time to answer, and a robot keeps moving while it waits. The answer can be right and still useless, because the motion has already used up the robot's ability to carry it out.
 
-**StreamingRUA** is a theory and a controller for **streaming robot-use agents**: robots that move while an LLM is still thinking, listening or speaking. At every command it computes which requests one motion can still serve, keeps the most probable set, and leaves the widest margin for the answer to come. It works with any model, needs no training, and plans a Panda episode in 0.52 ms.
+**StreamingRUA** is a theory and a controller for **full-duplex streaming robot-use agents**: robots that move while an LLM is still thinking, listening or speaking, and whose motion can still change when a new instruction arrives. At every command it computes which requests one motion can still serve, keeps the most probable set, and leaves the widest margin for the answer to come. It works with any model, needs no training, and plans a Panda episode in 0.52 ms.
+
+## Why it matters
+
+Full-duplex streaming lets a model hear a correction in the middle of a motion. Whether the robot can still act on it is decided by physics: the time left, the reach left and the path already taken. StreamingRUA turns that into an exact test. It tells you which requests are still open, when each one closes, and how to move so that the right one stays open longest.
+
+The limit belongs to the robot, not to the model. A faster model brings the answer forward, a better motion moves the deadline back, and an agent succeeds when the two meet. The same test therefore applies to today's models and to the ones that replace them.
 
 ## Results
 
@@ -46,6 +52,16 @@ A robot's **physical choices** are the sets of requests that a single policy can
 2. **Motion removes targets.** A single request survives while $|y_t-z_i|\le h_i+R_t$.
 
 Here $z$ is a target, $h$ its tolerance, $y_t$ the arm, $R_t$ the reach left and $Q_{ij}$ the reach left after the reports that tell the two requests apart. For independently bounded axes the two tests are exact. The controller keeps the most probable set that passes both and steers to the center of the region that preserves it.
+
+## Full-duplex streaming with a live model
+
+We connected Gemini Live Duplex 1, a full-duplex speech model, to a moving Fetch arm in simulation. Over 112 layouts a caller changed or narrowed the request mid-motion, with a separate live session for each controller. In 251 of 336 sessions the model was still speaking when the deciding word arrived.
+
+* **The theory predicts the gain in advance.** It forecast that the final request would stay reachable 0.84 s longer than when following the latest command. The live sessions measured 0.78 s.
+* **It matches exhaustive MPC at an eighth of the planning time.** The last reversible moment agrees to within 0.03 s, with 7.5 ms of planning per episode against 61.9 ms.
+* **It sets the target for the next full-duplex models.** When the spoken command lands at the end of the deciding word, StreamingRUA completes 62.5% of layouts, against 37.5% for following the latest command. Today's live commands land later, and no controller finishes more than 3 of 112.
+
+Code is in [`duplex/`](experiments/streaming/duplex), with every session and replay in [`data/streaming/`](data/streaming).
 
 ## Quick start
 
@@ -114,15 +130,17 @@ Records are in [`data/streaming/`](data/streaming), one row per layout, session 
 
 **What is a streaming robot-use agent?** A robot-use agent (RUA) is an LLM that operates a robot. It is streaming when the arm moves while information is still arriving and that information can still change the motion under way. An agent that only sends out its plan piece by piece streams its output.
 
+**What does full-duplex streaming mean for a robot?** The model takes in new speech, images or robot state while it is producing output, and the arm keeps moving throughout. StreamingRUA decides how to move during that overlap.
+
+**What happens when a new instruction arrives mid-motion?** The robot can follow it only if the motion so far has kept it in reach. StreamingRUA plans for the interruption before it comes, so replanning starts from a state where the likely corrections are still achievable.
+
+**How does it relate to asynchronous inference?** Asynchronous inference removes the pause while a model computes. StreamingRUA chooses the motion that fills that time, delaying commitment for as long as the goal is uncertain and the reach allows.
+
 **How do I handle LLM latency in robot control?** Ask when each request stops being reachable, not how long the model takes on average. The *last reversible moment* of a request is the deadline a model has to meet. A faster model helps only if its answer more often arrives before it, and a better motion moves it back.
 
 **Does it replace my VLA or MPC?** It sits on top. Any planner that finds several equally good plans can adopt the margin rule. Added to rolling MPC, it gained 2.68 points on Panda and 1.74 on Fetch when the targets jumped.
 
 **Which models does it work with?** Any model that names a request, in text or speech. The paper uses Gemini Live, Gemini Live Duplex 1, GPT-6.3 Astra, Qwen2.5, OLMo 2 and SmolLM2.
-
-## Also in this repository
-
-[**Just Because You're Too Late**](docs/too_late.md): how physics shapes the value of information in streaming robot-use agents ([Zenodo](https://zenodo.org/records/25306657)). It adds exact physical choice trees, a tight bound on what a late forecast costs, and the Panda insertion, catching and contact-board experiments, in the `srua` package.
 
 ## Citation
 
@@ -138,4 +156,4 @@ Records are in [`data/streaming/`](data/streaming), one row per layout, session 
 
 Code is under [Apache-2.0](LICENSE). Data and figures are under [CC BY 4.0](LICENSES/CC-BY-4.0.txt).
 
-<sub>Keywords: streaming robot-use agents, LLM robot control, real-time robot control, language model latency, full-duplex language models, embodied AI, physical AI, reachability, model predictive control, human-robot interaction, MuJoCo, Gemini Live</sub>
+<sub>Keywords: full-duplex streaming, streaming robot-use agents, full-duplex robot control, full-duplex language models, streaming LLM, LLM robot control, real-time robot control, language model latency, asynchronous inference, mid-motion instruction change, interruption and replanning, goal uncertainty, delayed commitment, embodied AI, physical AI, reachability, model predictive control, human-robot interaction, MuJoCo, Gemini Live</sub>

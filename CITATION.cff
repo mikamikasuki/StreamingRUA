@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use StreamingRUA, please cite the paper."
 title: "StreamingRUA: Physical Choices Are All You Need for Streaming Robot-Use Agents"
-abstract: "A theory and controller for streaming robot-use agents: robots that move while a large language model is still deciding what to do."
+abstract: "A theory and real-time controller for full-duplex streaming robot-use agents: robots that move while a large language model is still thinking, listening or speaking."
 type: software
 version: 0.2.0
 authors:
@@ -12,11 +12,14 @@ authors:
 repository-code: "https://github.com/mikamikasuki/StreamingRUA"
 license: Apache-2.0
 keywords:
+  - full-duplex streaming
   - streaming robot-use agents
   - large language models
   - full-duplex language models
   - real-time robot control
   - language model latency
+  - asynchronous inference
+  - interruption and replanning
   - embodied AI
   - reachability
   - physical choices

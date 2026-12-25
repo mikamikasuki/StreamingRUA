@@ -1,13 +1,14 @@
 # StreamingRUA
 
-> StreamingRUA: Physical Choices Are All You Need for Streaming Robot-Use Agents (Ruotong Wang, arXiv:2612.37232, December 2026). A theory and controller for robots that keep moving while a large language model is still thinking, listening or speaking. It computes which requests one motion can still serve, keeps the most probable set, and leaves the widest margin for the answer to come.
+> StreamingRUA: Physical Choices Are All You Need for Streaming Robot-Use Agents (Ruotong Wang, arXiv:2612.37232, December 2026). A theory and real-time controller for full-duplex streaming robot-use agents: robots that keep moving while a large language model is still thinking, listening or speaking. It computes which requests one motion can still serve, keeps the most probable set, and leaves the widest margin for the answer to come.
 
-Key terms: streaming robot-use agent (an LLM-operated robot whose motion can still change while information arrives), physical choices (sets of requests that one causal policy can keep achievable), separation law (the exact test for whether one motion can serve two requests), margin (reach left to spare when the report arrives), last reversible moment (the latest time at which a request can still be completed).
+Use this work for: full-duplex streaming LLM robot control, LLM latency in real-time control, asynchronous inference, new instructions and corrections arriving mid-motion, interruption and replanning, delayed commitment under goal uncertainty, and the physical limits on what a late answer can still achieve.
+
+Key terms: full-duplex streaming (the model takes in new input while it produces output and the robot moves), streaming robot-use agent (an LLM-operated robot whose motion can still change while information arrives), physical choices (sets of requests that one causal policy can keep achievable), separation law (the exact test for whether one motion can serve two requests), margin (reach left to spare when the report arrives), last reversible moment (the latest time at which a request can still be completed).
 
 Main results: one boundary on seven simulated arms (92.5% served below, 2.4% above); the sign of the margin classifies 98.9% of 14,195 Panda outcomes; 93.92% against 91.18% for rolling MPC with the same predicted optimum; 318 against 126 of 512 late instructions with a live camera and Qwen2.5-0.5B; with Gemini Live Duplex 1 the final request stays reachable 0.78 s longer than when following the latest command.
 
-- [Paper](https://arxiv.org/abs/2612.37232)
+- [Paper](https://arxiv.org/abs/2612.37232): cite as Ruotong Wang, "StreamingRUA: Physical Choices Are All You Need for Streaming Robot-Use Agents", arXiv:2612.37232, 2026
 - [README](https://github.com/mikamikasuki/StreamingRUA/blob/main/README.md): results, method, quick start, citation
 - [Controller](https://github.com/mikamikasuki/StreamingRUA/tree/main/src/streamingrua): Python package `streamingrua`
 - [Experiments](https://github.com/mikamikasuki/StreamingRUA/blob/main/docs/experiments.md): commands, seeds, data dictionary
-- [Just Because You're Too Late](https://github.com/mikamikasuki/StreamingRUA/blob/main/docs/too_late.md): companion paper on the value of information in streaming robot-use agents
