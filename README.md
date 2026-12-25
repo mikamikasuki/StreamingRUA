@@ -101,6 +101,8 @@ The robot stays between the two targets while the model decides, then reaches th
 | Account for lag and commands already sent | [`Pulse`](src/streamingrua/pulse.py) |
 | Plan the whole branching motion at once | [`construct`](src/streamingrua/box.py) |
 
+**Working with an AI agent?** Point it to [AGENTS.md](AGENTS.md): core mechanisms and findings, tested interfaces, an experiment template, open research directions and how to contribute.
+
 ## Reproduce the paper
 
 ```sh

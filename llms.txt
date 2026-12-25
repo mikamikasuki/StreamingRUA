@@ -10,5 +10,6 @@ Main results: one boundary on seven simulated arms (92.5% served below, 2.4% abo
 
 - [Paper](https://arxiv.org/abs/2612.37232): cite as Ruotong Wang, "StreamingRUA: Physical Choices Are All You Need for Streaming Robot-Use Agents", arXiv:2612.37232, 2026
 - [README](https://github.com/mikamikasuki/StreamingRUA/blob/main/README.md): results, method, quick start, citation
+- [AGENTS.md](https://github.com/mikamikasuki/StreamingRUA/blob/main/AGENTS.md): guide for AI agents, with core mechanisms, findings, interfaces, experiment template and open directions
 - [Controller](https://github.com/mikamikasuki/StreamingRUA/tree/main/src/streamingrua): Python package `streamingrua`
 - [Experiments](https://github.com/mikamikasuki/StreamingRUA/blob/main/docs/experiments.md): commands, seeds, data dictionary
